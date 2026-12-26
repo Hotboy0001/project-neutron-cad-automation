@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 3103" width="1600" height="3103" style="background-color: #0F172A; font-family: monospace;">
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.8"/></filter>
+</defs>
+<g id="wall-assemblies" opacity="0.65">
+  <line x1="334.2" y1="2059.2" x2="611.8" y2="2059.2" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="334.2" y1="2059.2" x2="611.8" y2="2059.2" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="334.2" y1="1738.3" x2="466.0" y2="1738.3" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="334.2" y1="1738.3" x2="466.0" y2="1738.3" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1273.6" y1="2260.0" x2="1273.6" y2="2385.5" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="2260.0" x2="1273.6" y2="2385.5" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1147.9" y1="1739.9" x2="1265.8" y2="1739.9" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1147.9" y1="1739.9" x2="1265.8" y2="1739.9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="944.7" y1="2673.4" x2="1046.2" y2="2673.4" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="944.7" y1="2673.4" x2="1046.2" y2="2673.4" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="326.4" y1="1386.9" x2="326.4" y2="1479.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="1386.9" x2="326.4" y2="1479.0" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1273.6" y1="1409.6" x2="1273.6" y2="1496.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="1409.6" x2="1273.6" y2="1496.0" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="326.4" y1="437.8" x2="326.4" y2="616.7" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="437.8" x2="326.4" y2="616.7" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1273.6" y1="437.8" x2="1273.6" y2="616.7" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="437.8" x2="1273.6" y2="616.7" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1109.6" y1="430.0" x2="1265.8" y2="430.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1109.6" y1="430.0" x2="1265.8" y2="430.0" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="334.2" y1="430.0" x2="473.4" y2="430.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="334.2" y1="430.0" x2="473.4" y2="430.0" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1273.6" y1="2552.1" x2="1273.6" y2="2665.6" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="2552.1" x2="1273.6" y2="2665.6" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="619.6" y1="2403.6" x2="619.6" y2="2483.5" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="619.6" y1="2403.6" x2="619.6" y2="2483.5" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1212.8" y1="2673.4" x2="1265.8" y2="2673.4" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1212.8" y1="2673.4" x2="1265.8" y2="2673.4" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="326.4" y1="1746.1" x2="326.4" y2="1857.5" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="1746.1" x2="326.4" y2="1857.5" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="1273.6" y1="1662.5" x2="1273.6" y2="1732.1" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="1662.5" x2="1273.6" y2="1732.1" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="326.4" y1="1986.3" x2="326.4" y2="2051.4" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="1986.3" x2="326.4" y2="2051.4" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="516.3" y1="2491.3" x2="611.8" y2="2491.3" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="516.3" y1="2491.3" x2="611.8" y2="2491.3" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="619.6" y1="2067.1" x2="619.6" y2="2146.9" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="619.6" y1="2067.1" x2="619.6" y2="2146.9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <line x1="619.6" y1="1393.5" x2="619.6" y2="1005.1" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="619.6" y1="1393.5" x2="619.6" y2="1005.1" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+</g>
+<g id="association-connections">
+  <line x1="882.3" y1="2617.7" x2="944.7" y2="2673.4" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="944.7" cy="2673.4" r="3" fill="#F59E0B"/>
+  <line x1="1095.8" y1="1795.6" x2="1147.9" y2="1740.0" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="1147.9" cy="1740.0" r="3" fill="#F59E0B"/>
+  <line x1="326.4" y1="1898.9" x2="326.4" y2="1857.5" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="326.4" cy="1857.5" r="3" fill="#F59E0B"/>
+  <line x1="326.4" y1="1562.0" x2="326.4" y2="1479.0" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="326.4" cy="1479.0" r="3" fill="#F59E0B"/>
+  <line x1="326.4" y1="699.7" x2="326.4" y2="616.7" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="326.4" cy="616.7" r="3" fill="#F59E0B"/>
+  <line x1="1273.7" y1="2468.5" x2="1273.7" y2="2385.5" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="1273.7" cy="2385.5" r="3" fill="#F59E0B"/>
+  <line x1="1273.7" y1="699.7" x2="1273.7" y2="616.7" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="1273.7" cy="616.7" r="3" fill="#F59E0B"/>
+  <line x1="556.7" y1="430.0" x2="473.4" y2="430.0" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="473.4" cy="430.0" r="3" fill="#F59E0B"/>
+  <line x1="1026.3" y1="430.0" x2="1109.6" y2="430.0" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="1109.6" cy="430.0" r="3" fill="#F59E0B"/>
+  <line x1="1273.7" y1="1579.0" x2="1273.7" y2="1496.0" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3" opacity="0.85"/>
+  <circle cx="1273.7" cy="1496.0" r="3" fill="#F59E0B"/>
+</g>
+<g id="opening-associations">
+  <line x1="840.5" y1="2647.4" x2="819.9" y2="2597.4" stroke="#EF4444" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="803.9" cy="2639.3" r="4" fill="#EF4444" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="809.9" y="2633.3" fill="#EF4444" font-size="9" font-weight="bold" filter="url(#shadow)">5DD0CD64 → NONE [REVIEW 0.50]</text>
+  <line x1="824.9" y1="2668.0" x2="937.9" y2="2649.9" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="882.3" cy="2617.7" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="888.3" y="2611.7" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">6264E427 → 91D75C47 [PROVISIONAL 0.75]</text>
+  <line x1="840.6" y1="1059.7" x2="953.5" y2="1041.6" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="904.5" cy="1009.3" r="4" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="910.5" y="1003.3" fill="#94A3B8" font-size="9" font-weight="bold" filter="url(#shadow)">D0EB6D75 → NONE [UNHOSTED 0.00]</text>
+  <line x1="985.8" y1="958.1" x2="1003.9" y2="1050.2" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1036.1" cy="1005.2" r="4" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1042.1" y="999.2" fill="#94A3B8" font-size="9" font-weight="bold" filter="url(#shadow)">B286295C → NONE [UNHOSTED 0.00]</text>
+  <line x1="471.0" y1="1743.6" x2="482.7" y2="1857.4" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="528.5" cy="1793.9" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="534.5" y="1787.9" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">69B6B179 → NONE [MISMATCH 0.00]</text>
+  <line x1="503.1" y1="2598.2" x2="485.1" y2="2506.0" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="452.8" cy="2551.1" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="458.8" y="2545.1" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">9D7CB3FA → NONE [MISMATCH 0.00]</text>
+  <line x1="614.2" y1="1398.6" x2="500.4" y2="1410.3" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="563.9" cy="1456.0" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="569.9" y="1450.0" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">CF82FF57 → NONE [MISMATCH 0.00]</text>
+  <line x1="967.6" y1="1734.6" x2="956.0" y2="1620.8" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="910.2" cy="1684.3" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="916.2" y="1678.3" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">A5A1281C → NONE [MISMATCH 0.00]</text>
+  <line x1="1048.8" y1="1745.3" x2="1140.9" y2="1763.4" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1095.8" cy="1795.6" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1101.8" y="1789.6" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">216C7A8A → FBF175A4 [PROVISIONAL 0.80]</text>
+  <line x1="614.2" y1="885.2" x2="500.4" y2="896.8" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="563.9" cy="942.7" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="569.9" y="936.7" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">3301C152 → NONE [MISMATCH 0.00]</text>
+  <line x1="455.2" y1="1035.6" x2="363.1" y2="1053.7" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="408.1" cy="1085.9" r="4" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="414.1" y="1079.9" fill="#94A3B8" font-size="9" font-weight="bold" filter="url(#shadow)">EFDD232D → NONE [UNHOSTED 0.00]</text>
+  <line x1="331.7" y1="1381.9" x2="445.5" y2="1370.2" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="382.0" cy="1324.4" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="388.0" y="1318.4" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">27DC1DCA → NONE [MISMATCH 0.00]</text>
+  <line x1="326.4" y1="2625.0" x2="326.4" y2="2541.2" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="326.4" cy="2583.1" r="4" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="332.4" y="2577.1" fill="#94A3B8" font-size="9" font-weight="bold" filter="url(#shadow)">EC862C6C → NONE [UNHOSTED 0.00]</text>
+  <line x1="326.4" y1="2266.8" x2="326.4" y2="2099.7" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="326.4" cy="2183.2" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="332.4" y="2177.2" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">B87BE43E → NONE [MISMATCH 0.00]</text>
+  <line x1="326.4" y1="1940.8" x2="326.4" y2="1857.0" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="326.4" cy="1898.9" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="332.4" y="1892.9" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">4FA42B65 → 732AF5C2 [PROVISIONAL 0.80]</text>
+  <line x1="326.4" y1="1645.5" x2="326.4" y2="1478.4" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="326.4" cy="1562.0" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="332.4" y="1556.0" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">A0C09B7C → 91D0A883 [PROVISIONAL 0.80]</text>
+  <line x1="326.4" y1="1183.5" x2="326.4" y2="1099.7" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="326.4" cy="1141.6" r="4" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="332.4" y="1135.6" fill="#94A3B8" font-size="9" font-weight="bold" filter="url(#shadow)">8C98AF93 → NONE [UNHOSTED 0.00]</text>
+  <line x1="326.4" y1="783.2" x2="326.4" y2="616.1" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="326.4" cy="699.7" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="332.4" y="693.7" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">10D7B59F → 123E3377 [PROVISIONAL 0.80]</text>
+  <line x1="1046.2" y1="2673.4" x2="1212.8" y2="2673.4" stroke="#A855F7" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1129.5" cy="2673.4" r="4" fill="#A855F7" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1135.5" y="2667.4" fill="#A855F7" font-size="9" font-weight="bold" filter="url(#shadow)">581C2A07 → NONE [AMBIGUOUS 0.70]</text>
+  <line x1="1273.6" y1="2552.1" x2="1273.6" y2="2385.0" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="2468.5" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="2462.5" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">B29710D2 → 2E745B7D [PROVISIONAL 0.80]</text>
+  <line x1="1273.6" y1="2260.0" x2="1273.6" y2="2092.9" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="2176.4" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="2170.4" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">F5C2DE6F → NONE [MISMATCH 0.00]</text>
+  <line x1="1273.6" y1="1892.2" x2="1273.6" y2="1808.3" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="1850.3" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="1844.3" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">61774476 → NONE [MISMATCH 0.00]</text>
+  <line x1="1273.6" y1="1409.6" x2="1273.6" y2="1242.5" stroke="#F43F5E" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="1326.0" r="4" fill="#F43F5E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="1320.0" fill="#F43F5E" font-size="9" font-weight="bold" filter="url(#shadow)">05E20792 → NONE [MISMATCH 0.00]</text>
+  <line x1="1273.6" y1="783.2" x2="1273.6" y2="616.1" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="699.7" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="693.7" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">851A3F7D → C4BFABDA [PROVISIONAL 0.80]</text>
+  <line x1="473.4" y1="430.0" x2="640.0" y2="430.0" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="556.7" cy="430.0" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="562.7" y="424.0" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">AFE6CD09 → EF5B561F [PROVISIONAL 0.80]</text>
+  <line x1="943.1" y1="430.0" x2="1109.6" y2="430.0" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1026.3" cy="430.0" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1032.3" y="424.0" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">7952E1A3 → 23602D5F [PROVISIONAL 0.80]</text>
+  <line x1="1273.6" y1="1662.5" x2="1273.6" y2="1495.4" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="1579.0" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="1573.0" fill="#F59E0B" font-size="9" font-weight="bold" filter="url(#shadow)">E9B1A295 → F923B338 [PROVISIONAL 0.80]</text>
+  <line x1="1273.6" y1="1098.0" x2="1273.6" y2="1014.1" stroke="#94A3B8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="1273.7" cy="1056.0" r="4" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="1279.7" y="1050.0" fill="#94A3B8" font-size="9" font-weight="bold" filter="url(#shadow)">709122E9 → NONE [UNHOSTED 0.00]</text>
+</g>
+  <g id="header-box">
+    <rect x="20" y="20" width="700" height="95" rx="6" fill="#1E293B" opacity="0.92" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="45" fill="#F8FAFC" font-size="14" font-weight="bold">Phase 1.5D2: Opening-to-Wall Host Associations (Shadow Mode)</text>
+    <text x="35" y="65" fill="#94A3B8" font-size="10">File: holdout_plan_03.dxf | Total Openings: 28 (Doors: 12, Windows: 16)</text>
+    <text x="35" y="82" fill="#E2E8F0" font-size="10">Confirmed: 0 | Provisional: 10 | Ambiguous: 1 | Unhosted: 6 | Review/Mismatch: 11</text>
+    <text x="35" y="99" fill="#38BDF8" font-size="9.5">Note: Low hosting rate accurately reflects conservative shadow wall network.</text>
+  </g>
+  <g id="legend-box">
+    <rect x="20" y="2963" width="480" height="120" rx="6" fill="#1E293B" opacity="0.92" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="2983" fill="#F8FAFC" font-size="11" font-weight="bold">HOST ASSOCIATION STATUS LEGEND</text>
+    <circle cx="45" cy="3003" r="5" fill="#22C55E"/>
+    <text x="60" y="3007" fill="#CBD5E1" font-size="9.5">CONFIRMED_HOST (0) - Strong corridor, angle &amp; span agreement</text>
+    <circle cx="45" cy="3023" r="5" fill="#F59E0B"/>
+    <text x="60" y="3027" fill="#CBD5E1" font-size="9.5">PROVISIONAL_HOST (10) - Credible geometry at endpoint/gap</text>
+    <circle cx="45" cy="3043" r="5" fill="#A855F7"/>
+    <text x="60" y="3047" fill="#CBD5E1" font-size="9.5">AMBIGUOUS_HOST (1) - Two competitive wall candidates</text>
+    <circle cx="45" cy="3063" r="5" fill="#94A3B8"/>
+    <text x="60" y="3067" fill="#CBD5E1" font-size="9.5">UNHOSTED_NETWORK_COVERAGE (6) - Outside wall network</text>
+    <circle cx="45" cy="3083" r="5" fill="#EF4444"/>
+    <text x="60" y="3087" fill="#CBD5E1" font-size="9.5">REJECTED_REVIEW / MISMATCH (11) - Quarantined review or perpendicular</text>
+  </g>
+</svg>

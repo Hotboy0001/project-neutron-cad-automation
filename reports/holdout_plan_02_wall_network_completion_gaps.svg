@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1059" width="1200" height="1059" style="background-color: #0F172A; font-family: monospace;">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.8"/></filter>
+  </defs>
+  <text x="25" y="35" font-size="20" font-weight="bold" fill="#F8FAFC">Phase 1.5E2C2R: Opening Gap Geometry & Longitudinal Bracketing Diagnostics</text>
+  <text x="25" y="58" font-size="12" fill="#94A3B8">Accepted (Green/Cyan) | Failed Bracketing (Orange) | Ambiguous Host (Amber) | Review/Quarantine (Purple) | Rejected Geometry (Red) | Unhosted (Slate)</text>
+  <g id="wall-centerlines" opacity="0.35">
+    <line x1="593.5" y1="674.0" x2="593.5" y2="925.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="593.5" y1="353.9" x2="593.5" y2="533.3" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1046.4" y1="445.0" x2="908.6" y2="445.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="291.4" y1="445.0" x2="153.6" y2="445.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="593.5" y1="208.9" x2="593.5" y2="341.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="593.5" y1="546.2" x2="593.5" y2="661.1" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="706.9" y1="539.8" x2="600.0" y2="539.8" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="967.8" y1="539.8" x2="1046.4" y2="539.8" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="967.8" y1="347.4" x2="1046.4" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="153.6" y1="539.8" x2="225.8" y2="539.8" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="153.6" y1="347.4" x2="225.8" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="593.5" y1="134.3" x2="593.5" y2="196.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="412.7" y1="202.5" x2="472.7" y2="202.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="727.6" y1="202.5" x2="787.6" y2="202.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="272.8" x2="147.1" y2="212.8" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="227.2" y1="140.7" x2="287.2" y2="140.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="914.0" y1="140.7" x2="974.0" y2="140.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="640.3" y1="347.4" x2="600.0" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="227.0" x2="1052.9" y2="257.6" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="665.0" x2="147.1" y2="634.3" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="651.7" y1="202.5" x2="710.4" y2="202.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="490.0" y1="202.5" x2="535.4" y2="202.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="143.9" y1="925.2" x2="143.9" y2="765.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1056.1" y1="765.9" x2="1056.1" y2="925.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="839.7" y1="140.7" x2="896.8" y2="140.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="153.6" y1="140.7" x2="210.0" y2="140.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="304.4" y1="140.7" x2="360.3" y2="140.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="195.6" x2="147.1" y2="147.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="771.5" y1="347.4" x2="826.8" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="274.8" x2="1052.9" y2="302.1" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="709.5" x2="147.1" y2="682.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="183.8" x2="1052.9" y2="209.8" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="617.1" x2="147.1" y2="591.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="373.2" y1="202.5" x2="395.5" y2="202.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="804.8" y1="202.5" x2="826.8" y2="202.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="752.9" x2="147.1" y2="726.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="147.2" x2="1052.9" y2="166.6" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="480.1" y1="539.8" x2="587.1" y2="539.8" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="548.2" y1="347.4" x2="587.1" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="991.3" y1="140.7" x2="1046.4" y2="140.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="341.0" x2="147.1" y2="290.1" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="147.1" y1="574.0" x2="147.1" y2="546.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="319.3" x2="1052.9" y2="341.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="833.3" y1="341.0" x2="833.3" y2="208.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="366.7" y1="341.0" x2="366.7" y2="208.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="415.6" y1="347.4" x2="373.2" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="473.7" y1="661.1" x2="473.7" y2="546.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="546.2" x2="1052.9" y2="574.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="591.2" x2="1052.9" y2="617.1" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="634.3" x2="1052.9" y2="665.0" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="682.2" x2="1052.9" y2="709.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="1052.9" y1="726.7" x2="1052.9" y2="752.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="713.4" y1="533.3" x2="713.4" y2="353.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="706.9" y1="347.4" x2="692.0" y2="347.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="977.5" y1="759.4" x2="1046.4" y2="759.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="971.1" y1="781.9" x2="971.1" y2="765.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="971.1" y1="826.4" x2="971.1" y2="799.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="153.6" y1="759.4" x2="209.6" y2="759.4" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="216.0" y1="781.9" x2="216.0" y2="765.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="216.0" y1="823.5" x2="216.0" y2="799.2" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="216.0" y1="856.3" x2="216.0" y2="840.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="140.7" y1="931.7" x2="1059.3" y2="931.7" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="706.9" y1="667.5" x2="480.1" y2="667.5" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="902.2" y1="533.3" x2="902.2" y2="353.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <line x1="297.8" y1="533.3" x2="297.8" y2="353.9" stroke="#64748B" stroke-width="2.0" stroke-dasharray="6,3"/>
+  </g>
+  <g id="accepted-gap-flanks" opacity="0.9">
+  </g>
+  <g id="preserved-gaps">
+    <rect x="910.0" y="841.3" width="82.5" height="98.9" rx="6" fill="#581C87" fill-opacity="0.3" stroke="#A855F7" stroke-width="2.0" stroke-dasharray="4,2"/>
+    <text x="951.3" y="835.3" font-size="10" font-weight="bold" fill="#C084FC" text-anchor="middle">MULTI-CANDIDATE DOOR REVIEW ZONE</text>
+    <rect x="194.6" y="841.3" width="82.5" height="98.9" rx="6" fill="#581C87" fill-opacity="0.3" stroke="#A855F7" stroke-width="2.0" stroke-dasharray="4,2"/>
+    <text x="235.8" y="835.3" font-size="10" font-weight="bold" fill="#C084FC" text-anchor="middle">MULTI-CANDIDATE DOOR REVIEW ZONE</text>
+    <line x1="893.9" y1="539.8" x2="846.6" y2="539.8" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="893.9" cy="539.8" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="846.6" cy="539.8" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="870.3" y="534.8" font-size="9" fill="#EF4444" text-anchor="middle">824mm</text>
+    <line x1="297.8" y1="586.0" x2="297.8" y2="538.6" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="297.8" cy="586.0" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="297.8" cy="538.6" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="297.8" y="557.3" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="498.6" y1="346.4" x2="503.5" y2="393.5" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="498.6" cy="346.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="503.5" cy="393.5" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="501.0" y="364.9" font-size="9" fill="#EF4444" text-anchor="middle">824mm</text>
+    <line x1="642.4" y1="346.4" x2="647.2" y2="393.5" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="642.4" cy="346.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="647.2" cy="393.5" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="644.8" y="364.9" font-size="9" fill="#EF4444" text-anchor="middle">824mm</text>
+    <line x1="769.5" y1="348.4" x2="764.6" y2="301.4" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="769.5" cy="348.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="764.6" cy="301.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="767.1" y="319.9" font-size="9" fill="#EF4444" text-anchor="middle">824mm</text>
+    <line x1="464.6" y1="347.4" x2="417.3" y2="347.4" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="464.6" cy="347.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="417.3" cy="347.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="441.0" y="342.4" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="923.0" y1="347.4" x2="970.3" y2="347.4" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="923.0" cy="347.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="970.3" cy="347.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="946.7" y="342.4" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="923.0" y1="539.8" x2="970.3" y2="539.8" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="923.0" cy="539.8" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="970.3" cy="539.8" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="946.7" y="534.8" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="223.3" y1="347.4" x2="270.6" y2="347.4" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="223.3" cy="347.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="270.6" cy="347.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="246.9" y="342.4" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="223.3" y1="539.8" x2="270.6" y2="539.8" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="223.3" cy="539.8" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="270.6" cy="539.8" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="246.9" y="534.8" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="306.1" y1="347.4" x2="353.4" y2="347.4" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="306.1" cy="347.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="353.4" cy="347.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="329.7" y="342.4" font-size="9" fill="#EF4444" text-anchor="middle">824mm</text>
+    <line x1="902.2" y1="348.6" x2="902.2" y2="301.2" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="902.2" cy="348.6" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="902.2" cy="301.2" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="902.2" y="319.9" font-size="9" fill="#FB923C" text-anchor="middle">824mm</text>
+    <line x1="537.5" y1="202.5" x2="649.6" y2="202.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="537.5" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="649.6" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="593.5" y="197.5" font-size="9" fill="#F59E0B" text-anchor="middle">1953mm</text>
+    <line x1="147.1" y1="726.7" x2="147.1" y2="709.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="147.1" cy="726.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="709.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="713.1" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="682.2" x2="147.1" y2="665.0" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="147.1" cy="682.2" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="665.0" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="668.6" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="634.3" x2="147.1" y2="617.1" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="147.1" cy="634.3" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="617.1" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="620.7" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="591.2" x2="147.1" y2="574.0" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="147.1" cy="591.2" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="574.0" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="577.6" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="523.5" x2="147.1" y2="506.3" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="147.1" cy="523.5" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="506.3" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="509.9" font-size="9" fill="#FB923C" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="480.4" x2="147.1" y2="463.1" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="147.1" cy="480.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="463.1" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="466.7" font-size="9" fill="#EF4444" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="426.1" x2="147.1" y2="408.8" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="147.1" cy="426.1" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="408.8" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="412.5" font-size="9" fill="#EF4444" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="382.9" x2="147.1" y2="365.7" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="147.1" cy="382.9" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="365.7" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="369.3" font-size="9" fill="#FB923C" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="290.1" x2="147.1" y2="272.8" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="147.1" cy="290.1" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="272.8" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="276.4" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="147.1" y1="212.8" x2="147.1" y2="195.6" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="147.1" cy="212.8" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="147.1" cy="195.6" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="147.1" y="199.2" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="216.0" y1="840.7" x2="216.0" y2="823.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="216.0" cy="840.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="216.0" cy="823.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="216.0" y="827.1" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="216.0" y1="799.2" x2="216.0" y2="781.9" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="216.0" cy="799.2" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="216.0" cy="781.9" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="216.0" y="785.6" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="210.0" y1="140.7" x2="227.9" y2="140.7" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="210.0" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="227.9" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="218.9" y="135.7" font-size="9" fill="#F59E0B" text-anchor="middle">312mm</text>
+    <line x1="287.2" y1="140.7" x2="304.4" y2="140.7" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="287.2" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="304.4" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="295.8" y="135.7" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="971.1" y1="843.7" x2="971.1" y2="826.4" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="971.1" cy="843.7" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="971.1" cy="826.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="971.1" y="830.0" font-size="9" fill="#FB923C" text-anchor="middle">300mm</text>
+    <line x1="971.1" y1="799.2" x2="971.1" y2="781.9" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="971.1" cy="799.2" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="971.1" cy="781.9" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="971.1" y="785.6" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="787.6" y1="202.5" x2="804.8" y2="202.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="787.6" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="804.8" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="796.2" y="197.5" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="395.5" y1="202.5" x2="412.7" y2="202.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="395.5" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="412.7" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="404.1" y="197.5" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="472.7" y1="202.5" x2="490.0" y2="202.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="472.7" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="490.0" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="481.3" y="197.5" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="710.4" y1="202.5" x2="727.6" y2="202.5" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="710.4" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="727.6" cy="202.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="719.0" y="197.5" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="896.8" y1="140.7" x2="914.0" y2="140.7" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="896.8" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="914.0" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="905.4" y="135.7" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="709.5" x2="1052.9" y2="726.7" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="709.5" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="726.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="713.1" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="665.0" x2="1052.9" y2="682.2" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="665.0" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="682.2" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="668.6" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="617.1" x2="1052.9" y2="634.3" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="617.1" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="634.3" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="620.7" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="574.0" x2="1052.9" y2="591.2" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="574.0" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="591.2" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="577.6" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="506.4" x2="1052.9" y2="523.6" stroke="#FB923C" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <circle cx="1052.9" cy="506.4" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="523.6" r="3.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="510.0" font-size="9" fill="#FB923C" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="463.2" x2="1052.9" y2="480.4" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="1052.9" cy="463.2" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="480.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="466.8" font-size="9" fill="#EF4444" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="410.3" x2="1052.9" y2="427.6" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="1052.9" cy="410.3" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="427.6" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="414.0" font-size="9" fill="#EF4444" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="367.2" x2="1052.9" y2="384.4" stroke="#EF4444" stroke-width="2.0" stroke-dasharray="2,2"/>
+    <circle cx="1052.9" cy="367.2" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="384.4" r="3.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="370.8" font-size="9" fill="#EF4444" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="302.1" x2="1052.9" y2="319.3" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="302.1" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="319.3" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="305.7" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="257.6" x2="1052.9" y2="274.8" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="257.6" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="274.8" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="261.2" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="209.8" x2="1052.9" y2="227.0" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="209.8" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="227.0" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="213.4" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="1052.9" y1="166.6" x2="1052.9" y2="183.8" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="1052.9" cy="166.6" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="1052.9" cy="183.8" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="1052.9" y="170.2" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+    <line x1="974.0" y1="140.7" x2="991.3" y2="140.7" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <circle cx="974.0" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <circle cx="991.3" cy="140.7" r="3.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
+    <text x="982.7" y="135.7" font-size="9" fill="#F59E0B" text-anchor="middle">300mm</text>
+  </g>
+  <g id="legend" filter="url(#shadow)">
+    <rect x="860" y="25" width="315" height="195" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="875" y="49" font-size="13" font-weight="bold" fill="#F8FAFC">OPENING GAP STATUSES</text>
+    <line x1="875" y1="70" x2="905" y2="70" stroke="#10B981" stroke-width="4"/>
+    <text x="915" y="74" font-size="12" fill="#E2E8F0">Verified Accepted Gaps: 0</text>
+    <line x1="875" y1="95" x2="905" y2="95" stroke="#FB923C" stroke-width="3" stroke-dasharray="5,3"/>
+    <text x="915" y="99" font-size="12" fill="#E2E8F0">Failed Bracketing: 11</text>
+    <line x1="875" y1="120" x2="905" y2="120" stroke="#F59E0B" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="915" y="124" font-size="12" fill="#E2E8F0">Ambiguous Host: 26</text>
+    <line x1="875" y1="145" x2="905" y2="145" stroke="#A855F7" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="915" y="149" font-size="12" fill="#E2E8F0">Review / Quarantined: 2</text>
+    <line x1="875" y1="170" x2="905" y2="170" stroke="#EF4444" stroke-width="2" stroke-dasharray="2,2"/>
+    <text x="915" y="174" font-size="12" fill="#E2E8F0">Rejected Geometry: 10</text>
+    <line x1="875" y1="195" x2="905" y2="195" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3,3"/>
+    <text x="915" y="199" font-size="12" fill="#E2E8F0">Unhosted Network: 0</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "validation_status": "PENDING_HUMAN_REVIEW",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "panel_count": 14,
+  "answered_panel_ids": [],
+  "pending_panel_ids": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14"
+  ],
+  "errors": [],
+  "source_dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+  "packet_manifest_sha256": "E94D2BFFC614B3A8A416D1A19BF0DAAB261BB3190CC5FC730B777F521DC346BF",
+  "decision_ledger_sha256": "5FE0A5037ECCB0E2BBEEEEC423BF2F4C007C70195946A14C67D08F3EE9B26981"
+}

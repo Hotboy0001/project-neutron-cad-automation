@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "kind": "PENDING_HUMAN_REVIEW_DECISION_INTAKE",
+  "created_utc": "2026-12-05T21:16:40.603434+00:00",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "scope": "Read-only capture of explicit human engineering decisions; completing this file does not promote CAD geometry or production readiness.",
+  "source_bindings": {
+    "dxf": {
+      "path": "input/holdout_plan_03.dxf",
+      "sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2"
+    },
+    "packet_manifest": {
+      "path": "reports/holdout_02_manual_review_packet_v2/manifest.json",
+      "sha256": "E94D2BFFC614B3A8A416D1A19BF0DAAB261BB3190CC5FC730B777F521DC346BF"
+    },
+    "two_flank_evidence": {
+      "path": "reports/holdout_02_two_flank_engine_evaluation_v2/two_flank_aperture_shadow.json",
+      "sha256": "553856503A03CC14303D820115E91DF311846089FF820B42D680C94CB2DA8533"
+    },
+    "codex_proposal": {
+      "path": "reports/holdout_02_codex_review_proposal_2026-12-04.md",
+      "sha256": "C5E3C7BD1A1EEFCA769EC0B8689C94634B71651F0BCA08A8C598C626DADC1FF1"
+    }
+  },
+  "items": [
+    {
+      "panel_id": "P01",
+      "subject_ids": [
+        "E16",
+        "E22"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P01.svg",
+      "panel_svg_sha256": "5603A9A8F8F5DCCDDD13B47B787AD15BCDE9CFBD61FCB4B10C92D193C9829F11",
+      "decision_required": "Confirm preserving unresolved status for E16/E22 rather than synthesizing a single-line span along unpaired 1849.0mm DXF line FF, or direct CAD source check for missing companion wall face.",
+      "allowed_responses": [
+        "KEEP_UNRESOLVED",
+        "SOURCE_CHECK_MISSING_WALL_FACE",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P02",
+      "subject_ids": [
+        "E20"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P02.svg",
+      "panel_svg_sha256": "CD25677C57C02C94B8C97C98929A903C131E2F8DC94FAC6E405E9119310FF606",
+      "decision_required": "Approve shared-face continuation policy (accepting endpoint-to-T-junction tradeoff along owned face 86 + unused face 7F bounded by caps 300/173) or keep strict primitive exclusivity and E20 unresolved.",
+      "allowed_responses": [
+        "KEEP_UNRESOLVED",
+        "REVIEW_SHARED_FACE_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P03",
+      "subject_ids": [
+        "E21"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P03.svg",
+      "panel_svg_sha256": "3BBB4381502A50C133E72E72FF941399D58489EE52E01FBC8A5F79E03852B40C",
+      "decision_required": "Decide behind-door wall framing policy (whether continuous face DF + stub E0/202 behind DOOR-9D7CB3FA and SW corner 80/87 represent structural partition vs door-zone termination).",
+      "allowed_responses": [
+        "KEEP_UNRESOLVED",
+        "STRUCTURAL_BEHIND_DOOR",
+        "DOOR_ZONE_TERMINATION",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P04",
+      "subject_ids": [
+        "E35"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P04.svg",
+      "panel_svg_sha256": "60DCAA99375053E2F235BC544787A9EBF38F598DF13983A2A0200F5DC31E7C95",
+      "decision_required": "Approve or reject short interior dual-door header promotion (C9 vs CD/CE, caps 228/D6 & 24E) between DOOR-A5A1281C and DOOR-216C7A8A vs keeping 6049A2A4 START unattached.",
+      "allowed_responses": [
+        "KEEP_UNRESOLVED",
+        "REVIEW_SHORT_HEADER_PIER",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P05",
+      "subject_ids": [
+        "OBJ-DOOR-GEOM-B286295C"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P05.svg",
+      "panel_svg_sha256": "1E42E9D3713B0CCA7D06C9569940DAD1C1F01A63D537C784ACB1193537C395CE",
+      "decision_required": "Confirm whether DOOR-B286295C belongs to E34 pier 2F50495F or north corridor wall 68DE941F (or reject association), and resolve frame-envelope overlap dispute with sibling DOOR-D0EB6D75.",
+      "allowed_responses": [
+        "KEEP_PROVISIONAL_R3_PIER",
+        "REVIEW_NORTH_CORRIDOR_HOST",
+        "REJECT_HOST",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P06",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-10D7B59F"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P06.svg",
+      "panel_svg_sha256": "7DD599D2175B09FB21FE8760019564DAB40A32CEFD03EBCF4410A2602D12C61E",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-10D7B59F: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-35D1B693 + WALL-WALL-GEOM-123E3377) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P07",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-AFE6CD09"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P07.svg",
+      "panel_svg_sha256": "02C0EEE40FD5B31E08486665A3379959999C9B10042533978CA34DF9D71543C2",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-AFE6CD09: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-EF5B561F + WALL-WALL-GEOM-354B21E2) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P08",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-7952E1A3"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P08.svg",
+      "panel_svg_sha256": "F176BC731810EF58E6C6BF7A22FA982EB1E80C1E2D225A0C07525FF4881C9876",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-7952E1A3: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-354B21E2 + WALL-WALL-GEOM-23602D5F) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P09",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-709122E9"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P09.svg",
+      "panel_svg_sha256": "01DF332A06EE1CB713A294661A00381A3BB65C789CB9E0AFBDAAFFEBEB150233",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-709122E9: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-3A3FD284 + WALL-WALL-GEOM-5C32BCF2) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P10",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-F5C2DE6F"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P10.svg",
+      "panel_svg_sha256": "FC78EC9CFEF869366850758CAF0BFD6B7B4E67C2070A65CF8559593FDFA1A4E3",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-F5C2DE6F: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-2E745B7D + WALL-WALL-GEOM-887C937C) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P11",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-05E20792"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P11.svg",
+      "panel_svg_sha256": "9563F1AD44B91378612C1B40CF91682CB474ADBCA5255D23356F5E34D1385E41",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-05E20792: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-F923B338 + WALL-WALL-GEOM-3A3FD284) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P12",
+      "subject_ids": [
+        "OBJ-WINDOW-GEOM-851A3F7D"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P12.svg",
+      "panel_svg_sha256": "C94B13CBB5A9683C2D46E4106EE43F4DF1BD32AAFD3DD434C41AEACFF2ED236B",
+      "decision_required": "Select policy for OBJ-WINDOW-GEOM-851A3F7D: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-5C32BCF2 + WALL-WALL-GEOM-C4BFABDA) or adopt tie-break host rule without implying wall continuity.",
+      "allowed_responses": [
+        "KEEP_NON_OWNING_TWO_FLANK",
+        "REVIEW_SINGLE_HOST_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P13",
+      "subject_ids": [
+        "GAP-EXP-018",
+        "OBJ-WINDOW-GEOM-B29710D2"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P13.svg",
+      "panel_svg_sha256": "259CEA18A2BBA5FBFAE536FF8BFDB77B1BE4C131A160D2EC567F3FD187C3F1DE",
+      "decision_required": "Decide whether to confirm/unify GAP-EXP-018 (OBJ-WINDOW-GEOM-B29710D2) with the shadow two-flank gap model or keep legacy PROVISIONAL_HOST (WALL-WALL-GEOM-2E745B7D).",
+      "allowed_responses": [
+        "KEEP_LEGACY_PROVISIONAL_WITH_SHADOW_CORROBORATION",
+        "REVIEW_GENERIC_TWO_FLANK_GAP_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P14",
+      "subject_ids": [
+        "GAP-EXP-025",
+        "OBJ-WINDOW-GEOM-E9B1A295"
+      ],
+      "panel_svg": "reports/holdout_02_manual_review_packet_v2/panels/P14.svg",
+      "panel_svg_sha256": "5221BA720C33AA7EF38A79145ECFDB0B78C39D6FC9AF87271C61B516F44F6529",
+      "decision_required": "Decide whether to confirm/unify GAP-EXP-025 (OBJ-WINDOW-GEOM-E9B1A295) with the shadow two-flank gap model or keep legacy PROVISIONAL_HOST (WALL-WALL-GEOM-F923B338).",
+      "allowed_responses": [
+        "KEEP_LEGACY_PROVISIONAL_WITH_SHADOW_CORROBORATION",
+        "REVIEW_GENERIC_TWO_FLANK_GAP_POLICY",
+        "OTHER_WITH_MARKUP"
+      ],
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    }
+  ]
+}

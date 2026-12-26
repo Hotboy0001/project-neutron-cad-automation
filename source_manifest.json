@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "files": {
+    "input/favour_ground_floor.dxf": {
+      "sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "file_size_bytes": 1661572,
+      "registered_at": "2026-10-12T21:31:45",
+      "description": "Ground floor architectural CAD drawing baseline"
+    },
+    "input/floorplan.dxf": {
+      "sha256": "C83E96FD94DFB42EDF14299F21172CF781B82852C20AF565718C081EBBEF7786",
+      "file_size_bytes": 20345,
+      "registered_at": "2026-10-12T21:31:45",
+      "description": "Floorplan architectural CAD drawing baseline"
+    },
+    "input/holdout_plan_02.dxf": {
+      "sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "file_size_bytes": 962982,
+      "registered_at": "2026-10-17T00:30:03.563532",
+      "description": "Imported drawing holdout_plan_02"
+    },
+    "input/holdout_plan_03.dxf": {
+      "sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "file_size_bytes": 924242,
+      "registered_at": "2026-10-25T13:47:55.654108",
+      "description": "Imported drawing holdout_plan_03"
+    }
+  }
+}

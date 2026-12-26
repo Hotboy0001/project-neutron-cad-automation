@@ -1,0 +1,38 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "evaluation_type": "AGGREGATE_SYNTHESIS_READINESS_AUDIT",
+    "timestamp": "2026-10-25T17:23:11.739739+00:00",
+    "source_filename": "holdout_plan_02.dxf",
+    "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "producing_command": "audit-completion",
+    "producing_artifact": "reports\\holdout_plan_02_wall_network_completion.json",
+    "producing_artifact_sha256": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "schema_version": "1.0"
+  },
+  "overall_synthesis_ready": true,
+  "readiness_verdict": "SYNTHESIS_READY_WITH_REVIEW_FINDINGS",
+  "verdict_description": "Completed wall network passes all authoritative invariants and is ready for downstream synthesis. Contains 1 retained seed overlap(s) and 5 non-blocking review junction(s) preserved as review findings.",
+  "total_blocking_reasons": 0,
+  "blocking_reasons": [],
+  "prerequisite_audit_verdicts": {
+    "source_integrity": "VERIFIED",
+    "calibration": "CALIBRATED",
+    "dependency_closure": "VERIFIED",
+    "geometry_reconciliation": "VERIFIED_EXACT_RECONCILIATION",
+    "aperture_interference": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+    "gap_bracketing": "PASSED_ZERO_DISCREPANCIES",
+    "topology_consistency": "PASSED_WITH_REVIEW_FINDINGS",
+    "topology_quality": "RECONSTRUCTED_WITH_REVIEW_FINDINGS"
+  },
+  "source_artifact_hashes": {
+    "source_dxf_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "producing_completion_json_sha256": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "gap_bracketing_geometry_audit_sha256": "B53A2809454D7125F44D5830BEE7FBCE15B6CAF25BA49C38F164193E84C10343",
+    "full_network_aperture_interference_audit_sha256": "968B09AD0EA4B3E97C404C98861E3E89F4FC4DC2E2386C4B817112707950C89B",
+    "wall_network_completion_consistency_audit_sha256": "91B842971B6FCCD9336F496BEB5323DA2B93B0AD85F062399F63CAA35BA20903",
+    "virtual_junction_audit_sha256": "F02B6945B5C7F5C6568C5DC74206BDE7A24392AA4DE5D85FF2732941E89050AE",
+    "topology_quality_audit_sha256": "B35C5E6C1E9BF3B1B7A90CA36070D8EFF5EF40EDF6564D56FABDE7427E5175BE",
+    "endpoint_incidence_audit_sha256": "D86C591897B17290CC0E49D5DA680FF3412F19176DB9C34C96166A3508D834FE"
+  }
+}

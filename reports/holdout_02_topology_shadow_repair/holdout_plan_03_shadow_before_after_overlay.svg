@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" style="background:#0f172a;font-family:Arial,sans-serif">
+<text x="30" y="32" fill="#f8fafc" font-size="18" font-weight="bold">HOLDOUT-02 SHADOW TOPOLOGY REPAIR OVERLAY (BEFORE vs AFTER)</text>
+<text x="30" y="54" fill="#94a3b8" font-size="12">Slate/Blue: Baseline Walls (29) | Cyan Dashed: Preserved Gaps (2) | Amber: E26/VJ-NODE-013 CORNER_L | Lime: Local Perimeter Hosts (E25,E28,E29,E30,E32) | Purple: E16/E22 Break (FF)</text>
+<line x1="88.8" y1="714.6" x2="192.6" y2="714.6" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="88.8" y1="594.7" x2="138.1" y2="594.7" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="439.9" y1="789.6" x2="439.9" y2="836.5" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="392.9" y1="595.3" x2="436.9" y2="595.3" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="317.0" y1="944.1" x2="354.9" y2="944.1" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="85.9" y1="463.4" x2="85.9" y2="497.8" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="439.9" y1="471.9" x2="439.9" y2="504.2" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="85.9" y1="108.8" x2="85.9" y2="175.7" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="439.9" y1="108.8" x2="439.9" y2="175.7" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="378.6" y1="105.9" x2="436.9" y2="105.9" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="88.8" y1="105.9" x2="140.9" y2="105.9" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="439.9" y1="898.8" x2="439.9" y2="941.2" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="195.5" y1="843.3" x2="195.5" y2="873.1" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="417.1" y1="944.1" x2="436.9" y2="944.1" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="85.9" y1="597.6" x2="85.9" y2="639.3" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="439.9" y1="566.4" x2="439.9" y2="592.4" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="85.9" y1="687.4" x2="85.9" y2="711.7" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="156.9" y1="876.0" x2="192.6" y2="876.0" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="195.5" y1="717.5" x2="195.5" y2="747.4" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="195.5" y1="465.9" x2="195.5" y2="320.8" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="88.8" y1="330.2" x2="192.6" y2="330.2" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="273.3" y1="379.2" x2="273.3" y2="676.0" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="260.0" y1="271.2" x2="192.6" y2="271.2" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="262.9" y1="108.8" x2="262.9" y2="340.3" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="276.2" y1="382.1" x2="436.9" y2="382.1" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="276.2" y1="678.9" x2="436.9" y2="678.9" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="327.4" y1="298.5" x2="436.9" y2="298.5" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="249.6" y1="343.2" x2="327.4" y2="343.2" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="340.7" y1="598.2" x2="340.7" y2="676.0" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="439.9" y1="836.3" x2="439.9" y2="898.8" stroke="#22d3ee" stroke-width="5" stroke-dasharray="6,4"/>
+<line x1="439.9" y1="504.0" x2="439.9" y2="566.4" stroke="#22d3ee" stroke-width="5" stroke-dasharray="6,4"/>
+<line x1="195.5" y1="843.3" x2="195.5" y2="747.4" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="4,4"/>
+<circle cx="195.5" cy="843.3" r="4.5" fill="#c084fc"/>
+<circle cx="195.5" cy="747.4" r="4.5" fill="#c084fc"/>
+<text x="203.5" y="795.3" fill="#d8b4fe" font-size="11" font-weight="bold">E16/E22 PRESERVED (423565B4 START / 4181C0FB END, FF)</text>
+<line x1="85.9" y1="237.7" x2="85.9" y2="356.3" stroke="#22c55e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="85.9" cy="297.0" r="5" fill="#bbf7d0"/>
+<text x="93.9" y="297.0" fill="#86efac" font-size="11" font-weight="bold">E25 HOST 83 (T:865BFF69)</text>
+<line x1="316.3" y1="105.9" x2="203.1" y2="105.9" stroke="#22c55e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="259.7" cy="105.9" r="5" fill="#bbf7d0"/>
+<text x="267.7" y="105.9" fill="#86efac" font-size="11" font-weight="bold">E28 HOST 76 (T:DE475995)</text>
+<line x1="439.9" y1="324.4" x2="439.9" y2="237.9" stroke="#22c55e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="439.9" cy="281.1" r="5" fill="#bbf7d0"/>
+<text x="447.9" y="281.1" fill="#86efac" font-size="11" font-weight="bold">E32 HOST 99 (T:68DE941F)</text>
+<line x1="439.9" y1="727.4" x2="439.9" y2="652.2" stroke="#22c55e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="439.9" cy="689.8" r="5" fill="#bbf7d0"/>
+<text x="447.9" y="689.8" fill="#86efac" font-size="11" font-weight="bold">E30 HOST 9D (T:BE28653A)</text>
+<line x1="439.9" y1="409.7" x2="439.9" y2="355.5" stroke="#22c55e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="439.9" cy="382.6" r="5" fill="#bbf7d0"/>
+<text x="447.9" y="382.6" fill="#86efac" font-size="11" font-weight="bold">E29 HOST 9A (T:6CABDE16)</text>
+<circle cx="273.3" cy="382.1" r="11" fill="none" stroke="#f59e0b" stroke-width="3"/>
+<circle cx="273.3" cy="382.1" r="4" fill="#fbbf24"/>
+<text x="287.3" y="374.1" fill="#fcd34d" font-size="12" font-weight="bold">E26 / VJ-NODE-013 CORNER_L (overshoot 56.2mm)</text>
+<rect x="30" y="950" width="1080" height="75" rx="6" fill="#1e293b" stroke="#334155"/>
+<text x="45" y="974" fill="#e2e8f0" font-size="12">Baseline: 29 walls (43838.5 mm), 73 prims | Physical: 0/58 of 58 unresolved (29 comps) | Virtual: 23/35 of 58 (9L, 5T, 15 comps)</text>
+<text x="45" y="996" fill="#86efac" font-size="12">Shadow R1+R2: 34 walls (52472.5 mm), 88 prims | Physical: 0/68 of 68 unresolved (34 comps) | Virtual: 29/39 of 68 (10L, 9T, 15 comps)</text>
+<text x="45" y="1016" fill="#fbbf24" font-size="11">Readiness: REVIEW_REQUIRED (Shadow mode only; frozen inputs and baselines unmodified)</text>
+</svg>

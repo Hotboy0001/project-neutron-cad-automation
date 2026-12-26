@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "kind": "HUMAN_REVIEW_RESPONSES",
+  "decision_ledger_sha256": "5FE0A5037ECCB0E2BBEEEEC423BF2F4C007C70195946A14C67D08F3EE9B26981",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "responses": [
+    {
+      "panel_id": "P01",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P02",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P03",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P04",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P05",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P06",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P07",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P08",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P09",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P10",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P11",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P12",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P13",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    },
+    {
+      "panel_id": "P14",
+      "response": null,
+      "reason": null,
+      "annotated_source_reference": null,
+      "reviewer_name_self_reported": null,
+      "reviewed_at_utc": null
+    }
+  ]
+}

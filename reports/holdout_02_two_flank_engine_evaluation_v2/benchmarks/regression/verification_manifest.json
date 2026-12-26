@@ -1,0 +1,76 @@
+{
+  "manifest_type": "TWO_FLANK_APERTURE_SHADOW_ENGINE_VERIFICATION_MANIFEST",
+  "generated_utc": "2026-12-01T20:38:01.763204+00:00",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "invocation": "cad_automation export-two-flank-shadow --dxf input/favour_ground_floor.dxf --expected-dxf-sha256 7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD --completion-json reports/favour_ground_floor_wall_network_completion.json --output-dir reports/holdout_02_two_flank_engine_evaluation_v2/benchmarks/regression",
+  "post_write_source_invariance_verified": true,
+  "verified_source_hashes": {
+    "input/favour_ground_floor.dxf": {
+      "expected": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "actual": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "matched": true
+    },
+    "reports/favour_ground_floor_wall_network_completion.json": {
+      "expected": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+      "actual": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+      "matched": true
+    },
+    "reports\\favour_ground_floor_wall_network.json": {
+      "expected": "2BAF9ED16DBD40DFABAC68F5DE5A30999F503318738CBAA9773635EE5B8101F4",
+      "actual": "2BAF9ED16DBD40DFABAC68F5DE5A30999F503318738CBAA9773635EE5B8101F4",
+      "matched": true
+    },
+    "reports\\favour_ground_floor_opening_clusters.json": {
+      "expected": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+      "actual": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+      "matched": true
+    },
+    "reports\\favour_ground_floor_opening_wall_associations.json": {
+      "expected": "1793E840B13C3216723661D7DBEF7225DEF09CD1CDF1D2B336E2DAF0B1C121FC",
+      "actual": "1793E840B13C3216723661D7DBEF7225DEF09CD1CDF1D2B336E2DAF0B1C121FC",
+      "matched": true
+    }
+  },
+  "summary": {
+    "evaluated_openings_count": 46,
+    "admitted_count": 0,
+    "verified_unprotected_two_flank_windows_count": 0,
+    "legacy_protected_gap_corroborated_count": 0,
+    "excluded_or_review_count": 46,
+    "stage_difference_count": 0,
+    "tolerances": {
+      "angular_tolerance_deg": 15.0,
+      "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+      "host_corridor_tolerance_mm": 150.7,
+      "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+      "max_flank_endpoint_distance_mm": 351.6,
+      "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+      "aperture_interior_overlap_tolerance_mm": 5.0,
+      "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+      "min_usable_flank_length_mm": 25.0,
+      "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+      "unit_scale_used": 1.0,
+      "detected_unit": "millimetres",
+      "wall_thickness_band_used": "226_PRIMARY",
+      "default_wall_thickness_mm": 226.1
+    }
+  },
+  "wall_network_counts": {
+    "base_completed_walls_count": 56,
+    "evaluated_walls_count": 56,
+    "frozen_associations_count": 46,
+    "preserved_gaps_count": 45
+  },
+  "outputs": {
+    "two_flank_aperture_shadow.json": {
+      "path": "C:\\Users\\joema\\CAD-Automation\\reports\\holdout_02_two_flank_engine_evaluation_v2\\benchmarks\\regression\\two_flank_aperture_shadow.json",
+      "size_bytes": 26415,
+      "sha256": "9F441DBE5A59E95571D41C322E67A560D6F25EF78BA179472C5860301BC3FB9E"
+    },
+    "summary.md": {
+      "path": "C:\\Users\\joema\\CAD-Automation\\reports\\holdout_02_two_flank_engine_evaluation_v2\\benchmarks\\regression\\summary.md",
+      "size_bytes": 1009,
+      "sha256": "711955F692A30EE9FDD83BD1AC9590DA0BF734A1A44618B7C6F947246581E8C1"
+    }
+  }
+}

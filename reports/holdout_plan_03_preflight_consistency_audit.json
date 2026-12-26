@@ -1,0 +1,268 @@
+{
+  "status": "ALL_CONSISTENCY_CHECKS_PASSED",
+  "total_checks_evaluated": 35,
+  "source_filename": "holdout_plan_03.dxf",
+  "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+  "audit_records": [
+    {
+      "check_id": "FPRINT_FILENAME",
+      "description": "Source filename exact match in Markdown",
+      "status": "PASS",
+      "expected_value": "holdout_plan_03.dxf",
+      "details": "Filename 'holdout_plan_03.dxf' present in Markdown header"
+    },
+    {
+      "check_id": "FPRINT_SHA256",
+      "description": "Source SHA-256 fingerprint exact match in Markdown",
+      "status": "PASS",
+      "expected_value": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "details": "Fingerprint '9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2' present in Markdown header"
+    },
+    {
+      "check_id": "GATE_CAPABILITY_CLASSIFICATION",
+      "description": "Capability classification exact match in Markdown",
+      "status": "PASS",
+      "expected_value": "SUPPORTED_WITH_LIMITATIONS",
+      "details": "Classification 'SUPPORTED_WITH_LIMITATIONS' displayed in Markdown"
+    },
+    {
+      "check_id": "GATE_SYNTHESIS_ALLOWED",
+      "description": "can_proceed_to_synthesis exact Boolean match in Markdown",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "Can Proceed to Synthesis evaluated to YES"
+    },
+    {
+      "check_id": "ACCT_TOTAL_DOCUMENT",
+      "description": "Total document entity count match",
+      "status": "PASS",
+      "expected_value": 624,
+      "details": "Total document count: 624"
+    },
+    {
+      "check_id": "ACCT_MODEL_SPACE",
+      "description": "Model space entity count match",
+      "status": "PASS",
+      "expected_value": 443,
+      "details": "MSP count: 443"
+    },
+    {
+      "check_id": "ACCT_LINEAR_PRIMITIVES",
+      "description": "Linear primitive count match",
+      "status": "PASS",
+      "expected_value": 396,
+      "details": "Linear count: 396"
+    },
+    {
+      "check_id": "TYPE_DIST_LINE",
+      "description": "Entity type LINE count matches",
+      "status": "PASS",
+      "expected_value": 391,
+      "details": "Type LINE: 391 entities"
+    },
+    {
+      "check_id": "TYPE_DIST_DIMENSION",
+      "description": "Entity type DIMENSION count matches",
+      "status": "PASS",
+      "expected_value": 20,
+      "details": "Type DIMENSION: 20 entities"
+    },
+    {
+      "check_id": "TYPE_DIST_ARC",
+      "description": "Entity type ARC count matches",
+      "status": "PASS",
+      "expected_value": 18,
+      "details": "Type ARC: 18 entities"
+    },
+    {
+      "check_id": "TYPE_DIST_TEXT",
+      "description": "Entity type TEXT count matches",
+      "status": "PASS",
+      "expected_value": 12,
+      "details": "Type TEXT: 12 entities"
+    },
+    {
+      "check_id": "TYPE_DIST_LWPOLYLINE",
+      "description": "Entity type LWPOLYLINE count matches",
+      "status": "PASS",
+      "expected_value": 2,
+      "details": "Type LWPOLYLINE: 2 entities"
+    },
+    {
+      "check_id": "LAYER_0",
+      "description": "Source layer '0' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 198,
+      "details": "Layer '0': 198 entities"
+    },
+    {
+      "check_id": "LAYER_DOORS",
+      "description": "Source layer 'DOORS' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 183,
+      "details": "Layer 'DOORS': 183 entities"
+    },
+    {
+      "check_id": "LAYER_WINDOWS",
+      "description": "Source layer 'WINDOWS' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 48,
+      "details": "Layer 'WINDOWS': 48 entities"
+    },
+    {
+      "check_id": "LAYER_reinforcement",
+      "description": "Source layer 'reinforcement' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 11,
+      "details": "Layer 'reinforcement': 11 entities"
+    },
+    {
+      "check_id": "LAYER_A520",
+      "description": "Source layer 'A520' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 2,
+      "details": "Layer 'A520': 2 entities"
+    },
+    {
+      "check_id": "LAYER_text",
+      "description": "Source layer 'text' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 1,
+      "details": "Layer 'text': 1 entities"
+    },
+    {
+      "check_id": "LAYER_Defpoints",
+      "description": "Source layer 'Defpoints' count matches in Markdown",
+      "status": "PASS",
+      "expected_value": 0,
+      "details": "Layer 'Defpoints': 0 entities"
+    },
+    {
+      "check_id": "NO_INVENTED_LAYER_WALL",
+      "description": "Disallow invented layer 'WALL' when absent from DXF",
+      "status": "PASS",
+      "expected_value": null,
+      "details": "Layer 'WALL' correctly absent from report tables"
+    },
+    {
+      "check_id": "NO_INVENTED_LAYER_FITTINGS",
+      "description": "Disallow invented layer 'FITTINGS' when absent from DXF",
+      "status": "PASS",
+      "expected_value": null,
+      "details": "Layer 'FITTINGS' correctly absent from report tables"
+    },
+    {
+      "check_id": "REC_ASSIGNED_COUNT",
+      "description": "Assigned to drawing regions count",
+      "status": "PASS",
+      "expected_value": 411,
+      "details": ""
+    },
+    {
+      "check_id": "REC_ANNOTATION_COUNT",
+      "description": "Annotation and control geometry count",
+      "status": "PASS",
+      "expected_value": 32,
+      "details": ""
+    },
+    {
+      "check_id": "REC_EXCLUDED_COUNT",
+      "description": "Excluded non-architectural count",
+      "status": "PASS",
+      "expected_value": 0,
+      "details": ""
+    },
+    {
+      "check_id": "REC_OUTLIER_COUNT",
+      "description": "Unresolved outliers count",
+      "status": "PASS",
+      "expected_value": 0,
+      "details": ""
+    },
+    {
+      "check_id": "REC_TOTAL_RECONCILED",
+      "description": "Total reconciled entity count",
+      "status": "PASS",
+      "expected_value": 443,
+      "details": ""
+    },
+    {
+      "check_id": "REC_BALANCE_STATUS",
+      "description": "Reconciliation is balanced status",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "Reconciliation confirms 0 discrepancy"
+    },
+    {
+      "check_id": "EXTENTS_architectural_linework_extents",
+      "description": "Architectural Linework Extents dimensions present in Markdown",
+      "status": "PASS",
+      "expected_value": [
+        6937.5,
+        16275.0
+      ],
+      "details": "Architectural Linework Extents: 6,937.5 x 16,275.0 mm"
+    },
+    {
+      "check_id": "EXTENTS_opening_geometry_extents",
+      "description": "Opening Geometry Extents dimensions present in Markdown",
+      "status": "PASS",
+      "expected_value": [
+        7666.9,
+        17004.4
+      ],
+      "details": "Opening Geometry Extents: 7,666.9 x 17,004.4 mm"
+    },
+    {
+      "check_id": "EXTENTS_eligible_architectural_geometry_extents",
+      "description": "Eligible Architectural Geometry Extents dimensions present in Markdown",
+      "status": "PASS",
+      "expected_value": [
+        7666.9,
+        17004.4
+      ],
+      "details": "Eligible Architectural Geometry Extents: 7,666.9 x 17,004.4 mm"
+    },
+    {
+      "check_id": "EXTENTS_overall_graphical_extents",
+      "description": "Overall Graphical Extents dimensions present in Markdown",
+      "status": "PASS",
+      "expected_value": [
+        7666.9,
+        17004.4
+      ],
+      "details": "Overall Graphical Extents: 7,666.9 x 17,004.4 mm"
+    },
+    {
+      "check_id": "EXTENTS_annotation_extents",
+      "description": "Annotation Extents dimensions present in Markdown",
+      "status": "PASS",
+      "expected_value": [
+        7521.9,
+        16275.0
+      ],
+      "details": "Annotation Extents: 7,521.9 x 16,275.0 mm"
+    },
+    {
+      "check_id": "CRS_UNKNOWN_WORDING",
+      "description": "Truthful unknown CRS wording present when no GEODATA found",
+      "status": "PASS",
+      "expected_value": "Large projected or survey-coordinate offset; coordinate reference system unknown.",
+      "details": "Markdown report states unknown CRS without geographic speculation"
+    },
+    {
+      "check_id": "NORM_STRATEGY_NAME",
+      "description": "Truthful normalization strategy serialized",
+      "status": "PASS",
+      "expected_value": "NOT_APPLIED_NUMERICALLY_SAFE",
+      "details": "Strategy: NOT_APPLIED_NUMERICALLY_SAFE"
+    },
+    {
+      "check_id": "NORM_NOT_APPLIED_TRUTH",
+      "description": "Markdown confirms normalization was NOT falsely claimed to be applied",
+      "status": "PASS",
+      "expected_value": false,
+      "details": "Applied during synthesis: False"
+    }
+  ]
+}

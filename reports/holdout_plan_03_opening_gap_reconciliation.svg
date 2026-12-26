@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 3103" width="1600" height="3103" style="background-color: #0F172A; font-family: monospace;">
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.8"/></filter>
+</defs>
+<g id="wall-assemblies" opacity="0.6">
+  <line x1="334.2" y1="2059.2" x2="611.8" y2="2059.2" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="334.2" y1="2059.2" x2="611.8" y2="2059.2" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="334.2" y1="1738.3" x2="466.0" y2="1738.3" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="334.2" y1="1738.3" x2="466.0" y2="1738.3" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1273.6" y1="2260.0" x2="1273.6" y2="2385.5" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="2260.0" x2="1273.6" y2="2385.5" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1147.9" y1="1739.9" x2="1265.8" y2="1739.9" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1147.9" y1="1739.9" x2="1265.8" y2="1739.9" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="944.7" y1="2673.4" x2="1046.2" y2="2673.4" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="944.7" y1="2673.4" x2="1046.2" y2="2673.4" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="326.4" y1="1386.9" x2="326.4" y2="1479.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="1386.9" x2="326.4" y2="1479.0" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1273.6" y1="1409.6" x2="1273.6" y2="1496.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="1409.6" x2="1273.6" y2="1496.0" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="326.4" y1="437.8" x2="326.4" y2="616.7" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="437.8" x2="326.4" y2="616.7" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1273.6" y1="437.8" x2="1273.6" y2="616.7" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="437.8" x2="1273.6" y2="616.7" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1109.6" y1="430.0" x2="1265.8" y2="430.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1109.6" y1="430.0" x2="1265.8" y2="430.0" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="334.2" y1="430.0" x2="473.4" y2="430.0" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="334.2" y1="430.0" x2="473.4" y2="430.0" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1273.6" y1="2552.1" x2="1273.6" y2="2665.6" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="2552.1" x2="1273.6" y2="2665.6" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="619.6" y1="2403.6" x2="619.6" y2="2483.5" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="619.6" y1="2403.6" x2="619.6" y2="2483.5" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1212.8" y1="2673.4" x2="1265.8" y2="2673.4" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1212.8" y1="2673.4" x2="1265.8" y2="2673.4" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="326.4" y1="1746.1" x2="326.4" y2="1857.5" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="1746.1" x2="326.4" y2="1857.5" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="1273.6" y1="1662.5" x2="1273.6" y2="1732.1" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="1273.6" y1="1662.5" x2="1273.6" y2="1732.1" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="326.4" y1="1986.3" x2="326.4" y2="2051.4" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="326.4" y1="1986.3" x2="326.4" y2="2051.4" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="516.3" y1="2491.3" x2="611.8" y2="2491.3" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="516.3" y1="2491.3" x2="611.8" y2="2491.3" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="619.6" y1="2067.1" x2="619.6" y2="2146.9" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="619.6" y1="2067.1" x2="619.6" y2="2146.9" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="619.6" y1="1393.5" x2="619.6" y2="1005.1" stroke="#334155" stroke-width="15.6" stroke-linecap="butt"/>
+  <line x1="619.6" y1="1393.5" x2="619.6" y2="1005.1" stroke="#64748B" stroke-width="1.5"/>
+</g>
+<g id="provisional-gaps">
+  <line x1="1273.6" y1="1496.0" x2="1273.6" y2="1662.5" stroke="#38BDF8" stroke-width="5" stroke-dasharray="8,4" stroke-linecap="round"/>
+  <circle cx="1273.6" cy="1496.0" r="4" fill="#38BDF8"/>
+  <circle cx="1273.6" cy="1662.5" r="4" fill="#38BDF8"/>
+  <text x="1273.6" y="1567.2" fill="#38BDF8" font-size="10" font-weight="bold" text-anchor="middle" filter="url(#shadow)">GAP-OPN-001 (1200mm) [MATCHED_WINDOW]</text>
+  <text x="1273.6" y="1595.2" fill="#E2E8F0" font-size="9" text-anchor="middle" filter="url(#shadow)">Matched: E9B1A295</text>
+  <line x1="326.4" y1="1857.5" x2="326.4" y2="1986.3" stroke="#F59E0B" stroke-width="5" stroke-dasharray="8,4" stroke-linecap="round"/>
+  <circle cx="326.4" cy="1857.5" r="4" fill="#F59E0B"/>
+  <circle cx="326.4" cy="1986.3" r="4" fill="#F59E0B"/>
+  <text x="326.4" y="1909.9" fill="#F59E0B" font-size="10" font-weight="bold" text-anchor="middle" filter="url(#shadow)">GAP-OPN-002 (928mm) [UNMATCHED_GAP]</text>
+  <text x="326.4" y="1937.9" fill="#CBD5E1" font-size="9" text-anchor="middle" filter="url(#shadow)">Competing: 4FA42B65</text>
+</g>
+  <g id="header-box">
+    <rect x="20" y="20" width="700" height="90" rx="6" fill="#1E293B" opacity="0.92" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="45" fill="#F8FAFC" font-size="14" font-weight="bold">Phase 1.5D2: Provisional Wall Gap Reconciliation</text>
+    <text x="35" y="65" fill="#94A3B8" font-size="10">File: holdout_plan_03.dxf | Total Provisional Wall Gaps: 2</text>
+    <text x="35" y="82" fill="#E2E8F0" font-size="10">Matched Doors: 0 | Matched Windows: 1 | Ambiguous: 0 | Unmatched: 1</text>
+  </g>
+  <g id="legend-box">
+    <rect x="20" y="2983" width="450" height="100" rx="6" fill="#1E293B" opacity="0.92" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="3003" fill="#F8FAFC" font-size="11" font-weight="bold">PROVISIONAL GAP STATUS LEGEND</text>
+    <line x1="35" y1="3023" x2="65" y2="3023" stroke="#22C55E" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="75" y="3027" fill="#CBD5E1" font-size="9.5">MATCHED_DOOR - Credible door opening in wall gap</text>
+    <line x1="35" y1="3043" x2="65" y2="3043" stroke="#A855F7" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="75" y="3047" fill="#CBD5E1" font-size="9.5">AMBIGUOUS_OPENING - Multiple/quarantined competing openings</text>
+    <line x1="35" y1="3063" x2="65" y2="3063" stroke="#F59E0B" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="75" y="3067" fill="#CBD5E1" font-size="9.5">UNMATCHED_GAP - No compatible opening assembly found</text>
+  </g>
+</svg>

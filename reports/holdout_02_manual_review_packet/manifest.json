@@ -1,0 +1,1221 @@
+{
+  "packet_type": "HOLDOUT_02_READ_ONLY_MANUAL_REVIEW_PACKET",
+  "generated_utc": "2026-11-28T17:51:31.551003+00:00",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "read_only_constraints_enforced": {
+    "source_dxfs_modified": false,
+    "alternate_plan_03_accessed": false,
+    "src_or_tests_modified": false,
+    "frozen_reports_modified": false,
+    "semantic_synthesis_or_auto_correction_enabled": false
+  },
+  "verified_input_package": {
+    "directory": "reports/holdout_02_downstream_report_hardening_codex_verify",
+    "authoritative_contract_path": "reports/holdout_02_shadow_readiness_contract_codex_verify/verification.json",
+    "authoritative_contract_sha256": "7376E6C0AF14D7ADD3C4E2982DDF877999BA5DF4BC46A0F3ABE04447A580763B",
+    "all_hashes_verified": true,
+    "checked_artifact_hashes": {
+      "reports/holdout_02_shadow_readiness_contract_codex_verify/verification.json": {
+        "expected": "7376E6C0AF14D7ADD3C4E2982DDF877999BA5DF4BC46A0F3ABE04447A580763B",
+        "actual": "7376E6C0AF14D7ADD3C4E2982DDF877999BA5DF4BC46A0F3ABE04447A580763B",
+        "matched": true
+      },
+      "input/holdout_plan_03.dxf": {
+        "expected": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "actual": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "matched": true
+      },
+      "reports/holdout_plan_03_wall_network_completion.json": {
+        "expected": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "actual": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "matched": true
+      },
+      "reports/holdout_plan_03_opening_clusters.json": {
+        "expected": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+        "actual": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+        "matched": true
+      },
+      "reports/holdout_plan_03_opening_wall_associations.json": {
+        "expected": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "actual": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "matched": true
+      },
+      "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json": {
+        "expected": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "actual": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "matched": true
+      },
+      "reports/holdout_02_residual_readiness/verification.json": {
+        "expected": "34573D8F7580C64D59044BDA0D3D88E25A57926BFC2C92C11B8FB6130235A433",
+        "actual": "34573D8F7580C64D59044BDA0D3D88E25A57926BFC2C92C11B8FB6130235A433",
+        "matched": true
+      },
+      "reports/holdout_02_residual_readiness/summary.md": {
+        "expected": "054497E9C8C3F438E3E5D77BE1CAF33CB1CB527C7EC7EE70377DF36192C529F4",
+        "actual": "054497E9C8C3F438E3E5D77BE1CAF33CB1CB527C7EC7EE70377DF36192C529F4",
+        "matched": true
+      },
+      "reports/holdout_02_residual_readiness/e20_shadow_sensitivity.md": {
+        "expected": "DEB4040B869C896615603FD055C7F9BF837274A2BF9E4C634986FC51826B4C12",
+        "actual": "DEB4040B869C896615603FD055C7F9BF837274A2BF9E4C634986FC51826B4C12",
+        "matched": true
+      },
+      "input/favour_ground_floor.dxf": {
+        "expected": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+        "actual": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+        "matched": true
+      },
+      "reports/favour_ground_floor_wall_network_completion.json": {
+        "expected": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+        "actual": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+        "matched": true
+      },
+      "reports/favour_ground_floor_opening_clusters.json": {
+        "expected": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+        "actual": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+        "matched": true
+      },
+      "input/holdout_plan_02.dxf": {
+        "expected": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+        "actual": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+        "matched": true
+      },
+      "reports/holdout_plan_02_wall_network_completion.json": {
+        "expected": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+        "actual": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+        "matched": true
+      },
+      "reports/holdout_plan_02_opening_clusters.json": {
+        "expected": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60",
+        "actual": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60",
+        "matched": true
+      },
+      "reports/holdout_02_downstream_report_hardening_codex_verify/downstream_evidence_package.json": {
+        "expected": "DD2FA4363F1EF54FC207E134718204AC3CA88BCB70B0EF2BE1BEAA4A0320E893",
+        "actual": "DD2FA4363F1EF54FC207E134718204AC3CA88BCB70B0EF2BE1BEAA4A0320E893",
+        "matched": true
+      },
+      "reports/holdout_02_downstream_report_hardening_codex_verify/summary.md": {
+        "expected": "5C625B4527633DDC75BD69832E6EDCBAB6D696A58DE1D013DFB6A0FF2C71C734",
+        "actual": "5C625B4527633DDC75BD69832E6EDCBAB6D696A58DE1D013DFB6A0FF2C71C734",
+        "matched": true
+      }
+    }
+  },
+  "reconciled_totals": {
+    "walls": 35,
+    "physical_endpoints": 70,
+    "physically_attached": 0,
+    "virtually_attached": 32,
+    "virtual_junctions": 21,
+    "virtual_junction_types": {
+      "CORNER_L": 11,
+      "T_JUNCTION": 10
+    },
+    "virtual_components": 14,
+    "unattached_total": 38,
+    "expected_unattached": 33,
+    "protected_opening_boundaries": 32,
+    "source_backed_intentional_ends": 1,
+    "uncertain_endpoints": 5,
+    "verified_two_flank_windows": 7,
+    "preserved_legacy_provisional_gaps": 2,
+    "immutable_opening_baseline": 28
+  },
+  "dxf_handle_existence_check": {
+    "dxf_path": "input/holdout_plan_03.dxf",
+    "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "total_dxf_entities_parsed": 443,
+    "checked_handle_count": 365,
+    "missing_handles": [],
+    "all_depicted_handles_exist": true
+  },
+  "review_items_count": 14,
+  "uncertain_endpoints_count_covered": 5,
+  "review_items": [
+    {
+      "panel_id": "P01",
+      "category": "UNCERTAIN_ENDPOINTS",
+      "title": "E16 & E22: 423565B4 START / 4181C0FB END across unpaired FF",
+      "item_ids": [
+        "E16",
+        "E22"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-423565B4",
+        "WALL-WALL-GEOM-4181C0FB"
+      ],
+      "opening_ids": [
+        "OBJ-DOOR-GEOM-9D7CB3FA",
+        "OBJ-WINDOW-GEOM-B87BE43E"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20544550.0,
+        -394100.0,
+        20545350.0,
+        -390650.0
+      ],
+      "anchor_coordinate_mm": [
+        20544948.25,
+        -392367.5
+      ],
+      "key_dxf_handles": [
+        "FF",
+        "225",
+        "223",
+        "FC",
+        "14F",
+        "222",
+        "224"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "14F",
+        "222",
+        "223",
+        "224",
+        "225",
+        "92",
+        "D0",
+        "D3",
+        "DF",
+        "E1",
+        "FC",
+        "FF"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "PROP-WALL-0040",
+          "label": "REJECTED_PRIMITIVE_CONFLICT (56.5mm 53_MULLION FF vs 92/FC/222)",
+          "line": [
+            [
+              20544920.2,
+              -393292.0
+            ],
+            [
+              20544920.2,
+              -391443.0
+            ]
+          ]
+        },
+        {
+          "id": "PROP-WALL-0058",
+          "label": "REJECTED_PRIMITIVE_CONFLICT (56.0mm 53_MULLION FF vs 14F/224)",
+          "line": [
+            [
+              20544976.5,
+              -393292.0
+            ],
+            [
+              20544976.5,
+              -391443.0
+            ]
+          ]
+        },
+        {
+          "id": "PROP-WALL-0134",
+          "label": "REJECTED_GEOMETRIC_MISMATCH (147.0mm FF vs 152)",
+          "line": null
+        },
+        {
+          "id": "PROP-WALL-0135",
+          "label": "REJECTED_GEOMETRIC_MISMATCH (206.5mm FF vs 1E2)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; 423565B4 START (20544948.25, -393292.0) & 4181C0FB END (20544948.25, -391443.0) unattached",
+      "virtual_topology_status": "423565B4 END attached at VJ-NODE-008 (CORNER_L); 4181C0FB START attached at VJ-NODE-002 (CORNER_L); NO span synthesized across FF",
+      "human_decision_required": "Confirm preserving unresolved status for E16/E22 rather than synthesizing a single-line span along unpaired 1849.0mm DXF line FF, or direct CAD source check for missing companion wall face."
+    },
+    {
+      "panel_id": "P02",
+      "category": "UNCERTAIN_ENDPOINT",
+      "title": "E20: 72889112 START vs unassigned parallel face 7F (1148.5mm)",
+      "item_ids": [
+        "E20"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-72889112"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-4FA42B65",
+        "OBJ-WINDOW-GEOM-B87BE43E"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20542550.0,
+        -391500.0,
+        20543400.0,
+        -389450.0
+      ],
+      "anchor_coordinate_mm": [
+        20542835.75,
+        -390285.5
+      ],
+      "key_dxf_handles": [
+        "7E",
+        "86",
+        "7F",
+        "300",
+        "173",
+        "18E",
+        "18F",
+        "190",
+        "D0",
+        "D3"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "173",
+        "17C",
+        "17D",
+        "17E",
+        "18E",
+        "18F",
+        "190",
+        "300",
+        "7E",
+        "7F",
+        "86",
+        "D0",
+        "D3"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "E20-SHARED-FACE-TRIAL",
+          "label": "UNVERIFIED / NOT PROMOTED: 1148.54mm shared-face continuation (86+7F caps 300/173; VJs 21 unchanged, virt attach 32->31, E3266430 -> T-junction)",
+          "line": [
+            [
+              20542835.75,
+              -389958.0
+            ],
+            [
+              20542835.75,
+              -391106.5
+            ]
+          ]
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; 72889112 START (20542835.75, -390285.5) unattached (no cap on START)",
+      "virtual_topology_status": "72889112 END attached at VJ-NODE-001 (CORNER_L with E3266430 START); promoting E20 would trade VJ-NODE-001 L-corner for interior T-junction (32->31 virtual attachments)",
+      "human_decision_required": "Approve shared-face continuation policy (accepting endpoint-to-T-junction tradeoff along owned face 86 + unused face 7F bounded by caps 300/173) or keep strict primitive exclusivity & E20 unresolved."
+    },
+    {
+      "panel_id": "P03",
+      "category": "UNCERTAIN_ENDPOINT",
+      "title": "E21: BBE37633 START behind DOOR-9D7CB3FA & SW corner 80/87",
+      "item_ids": [
+        "E21"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-BBE37633"
+      ],
+      "opening_ids": [
+        "OBJ-DOOR-GEOM-9D7CB3FA"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20542650.0,
+        -394850.0,
+        20545100.0,
+        -393200.0
+      ],
+      "anchor_coordinate_mm": [
+        20544204.5,
+        -393923.75
+      ],
+      "key_dxf_handles": [
+        "DF",
+        "E1",
+        "E0",
+        "202",
+        "80",
+        "87",
+        "1F2",
+        "1F4",
+        "1F5",
+        "1FC",
+        "1FD"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "14F",
+        "171",
+        "191",
+        "192",
+        "193",
+        "1F2",
+        "1F3",
+        "1F4",
+        "1F5",
+        "1F6",
+        "1F7",
+        "1F8",
+        "1F9",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1FD",
+        "1FE",
+        "1FF",
+        "200",
+        "201",
+        "202",
+        "203",
+        "221",
+        "225",
+        "28D",
+        "80",
+        "81",
+        "87",
+        "DF",
+        "E0",
+        "E1",
+        "FC",
+        "FD",
+        "FF"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "PROP-WALL-0123",
+          "label": "REJECTED_PRIMITIVE_CONFLICT (DF vs E0/E1/202 across DOOR-9D7CB3FA)",
+          "line": [
+            [
+              20542892.0,
+              -393923.8
+            ],
+            [
+              20544892.0,
+              -393923.8
+            ]
+          ]
+        },
+        {
+          "id": "PROP-WALL-0002",
+          "label": "REJECTED_PRIMITIVE_CONFLICT (SW vertical shared-chain conflict w/ 123E3377 & 72889112)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; BBE37633 START (20544204.5, -393923.75) unattached without cap handle",
+      "virtual_topology_status": "BBE37633 END attached at VJ-NODE-008 (CORNER_L with 423565B4 END); START stops at east jamb of DOOR-9D7CB3FA (frames 1F2..201) with unassigned DF/E0/202 behind door & SW 80/87",
+      "human_decision_required": "Decide behind-door wall framing policy (whether continuous face DF + stub E0/202 behind DOOR-9D7CB3FA and SW corner 80/87 represent structural partition vs door-zone termination)."
+    },
+    {
+      "panel_id": "P04",
+      "category": "UNCERTAIN_ENDPOINT",
+      "title": "E35: 6049A2A4 START & dual-door short header C9/CD/CE",
+      "item_ids": [
+        "E35"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-6049A2A4"
+      ],
+      "opening_ids": [
+        "OBJ-DOOR-GEOM-A5A1281C",
+        "OBJ-DOOR-GEOM-216C7A8A"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20546500.0,
+        -389450.0,
+        20549050.0,
+        -387600.0
+      ],
+      "anchor_coordinate_mm": [
+        20547748.2,
+        -388567.0
+      ],
+      "key_dxf_handles": [
+        "D5",
+        "D7",
+        "C9",
+        "CD",
+        "CE",
+        "228",
+        "D6",
+        "24E",
+        "CA",
+        "CF"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "227",
+        "228",
+        "229",
+        "22A",
+        "22B",
+        "22C",
+        "22D",
+        "22E",
+        "22F",
+        "230",
+        "231",
+        "232",
+        "233",
+        "234",
+        "235",
+        "236",
+        "237",
+        "238",
+        "239",
+        "23A",
+        "23B",
+        "23C",
+        "23D",
+        "23E",
+        "23F",
+        "240",
+        "241",
+        "242",
+        "243",
+        "244",
+        "245",
+        "246",
+        "247",
+        "248",
+        "249",
+        "24A",
+        "24B",
+        "24C",
+        "24D",
+        "24E",
+        "29C",
+        "C5",
+        "C9",
+        "CA",
+        "CD",
+        "CE",
+        "CF",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "PROP-WALL-0090",
+          "label": "REJECTED_PRIMITIVE_CONFLICT (6712.5mm header C7..23B / CB..23A conflicting w/ E6C6E471)",
+          "line": [
+            [
+              20542892.0,
+              -388498.8
+            ],
+            [
+              20549604.5,
+              -388498.8
+            ]
+          ]
+        },
+        {
+          "id": "UNVERIFIED-E35-T",
+          "label": "UNVERIFIED HYPOTHESIS: 512.5mm header pier C9 / CD+CE (caps 228/D6, 24E) converting E35 to T-junction between doors",
+          "line": [
+            [
+              20547492.0,
+              -388510.75
+            ],
+            [
+              20548004.5,
+              -388510.75
+            ]
+          ]
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; 6049A2A4 START (20547748.2, -388567.0) unattached",
+      "virtual_topology_status": "6049A2A4 END attached at VJ-NODE-020 (T_JUNCTION); START abuts unassigned 512.5mm face pair C9 & stubs CD/CE flanked by DOOR-A5A1281C (W) and DOOR-216C7A8A (E)",
+      "human_decision_required": "Approve or reject short interior dual-door header promotion (C9 vs CD/CE, caps 228/D6 & 24E) between DOOR-A5A1281C and DOOR-216C7A8A vs keeping 6049A2A4 START unattached."
+    },
+    {
+      "panel_id": "P05",
+      "category": "DISPUTED_DOOR",
+      "title": "DOOR-B286295C: PROVISIONAL_HOST on E34 pier 2F50495F & D0EB6D75 overlap",
+      "item_ids": [
+        "OBJ-DOOR-GEOM-B286295C"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-2F50495F",
+        "WALL-WALL-GEOM-68DE941F",
+        "WALL-WALL-GEOM-782B091C",
+        "WALL-WALL-GEOM-6CABDE16"
+      ],
+      "opening_ids": [
+        "OBJ-DOOR-GEOM-B286295C",
+        "OBJ-DOOR-GEOM-D0EB6D75"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20546450.0,
+        -384550.0,
+        20548650.0,
+        -382650.0
+      ],
+      "anchor_coordinate_mm": [
+        20547548.25,
+        -383541.5
+      ],
+      "key_dxf_handles": [
+        "1D0",
+        "1DA",
+        "1DB",
+        "1E0",
+        "AA",
+        "AC",
+        "C1",
+        "C2",
+        "8F",
+        "90",
+        "8B",
+        "8E",
+        "1C0",
+        "1C9"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "1BB",
+        "1BC",
+        "1BD",
+        "1BE",
+        "1C0",
+        "1C1",
+        "1C2",
+        "1C3",
+        "1C4",
+        "1C5",
+        "1C6",
+        "1C7",
+        "1C8",
+        "1C9",
+        "1CA",
+        "1CB",
+        "1CC",
+        "1CD",
+        "1CE",
+        "1CF",
+        "1D0",
+        "1D1",
+        "1D2",
+        "1D3",
+        "1D4",
+        "1D5",
+        "1D6",
+        "1D7",
+        "1D8",
+        "1D9",
+        "1DA",
+        "1DB",
+        "1DC",
+        "1DD",
+        "1DE",
+        "1DF",
+        "1E0",
+        "29D",
+        "8B",
+        "8E",
+        "8F",
+        "90",
+        "91",
+        "AA",
+        "AB",
+        "AC",
+        "C1",
+        "C2",
+        "C5"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "B286295C-ALT-68DE941F",
+          "label": "REJECTED CORRIDOR (baseline/runner-up 68DE941F: normal dist 424.0mm, score 0.492, margin 0.018 vs 2F50495F 0.51)",
+          "line": [
+            [
+              20547548.25,
+              -383541.5
+            ],
+            [
+              20547548.25,
+              -382785.8
+            ]
+          ]
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; E34 pier 2F50495F (637.5mm, AA/AC) added in Shadow R3 shifted B286295C from REJECTED_GEOMETRIC_MISMATCH to PROVISIONAL_HOST (score=0.51)",
+      "virtual_topology_status": "2F50495F START at VJ-NODE-010 (CORNER_L w/ 782B091C, returns C1/C2) & END at VJ-NODE-021 (T_JUNCTION w/ 6CABDE16, returns 90/8F); sibling bbox overlap w/ D0EB6D75 (3750.0 mm\u00b2)",
+      "human_decision_required": "Confirm whether DOOR-B286295C belongs to E34 pier 2F50495F or north corridor wall 68DE941F (or reject association), and resolve frame-envelope overlap dispute with sibling DOOR-D0EB6D75."
+    },
+    {
+      "panel_id": "P06",
+      "category": "TWO_FLANK_WINDOW_AMBIGUOUS_HOST",
+      "title": "WIN-10D7B59F (1204mm): 35D1B693 vs 123E3377 [AMBIGUOUS_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-10D7B59F"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-35D1B693",
+        "WALL-WALL-GEOM-123E3377"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-10D7B59F"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20542129.5,
+        -382518.0,
+        20543542.0,
+        -379514.0
+      ],
+      "anchor_coordinate_mm": [
+        20542835.75,
+        -381016.0
+      ],
+      "key_dxf_handles": [
+        "160",
+        "161",
+        "162",
+        "79",
+        "7A",
+        "83",
+        "78",
+        "82",
+        "15D",
+        "15C"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "15C",
+        "15D",
+        "160",
+        "161",
+        "162",
+        "78",
+        "79",
+        "82",
+        "83"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-10D7B59F-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=AMBIGUOUS_HOST/None, margin=0.000, overlap=4.0mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-10D7B59F remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.000",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-10D7B59F: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-35D1B693 + WALL-WALL-GEOM-123E3377) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P07",
+      "category": "TWO_FLANK_WINDOW_AMBIGUOUS_HOST",
+      "title": "WIN-AFE6CD09 (1200mm): EF5B561F vs 354B21E2 [AMBIGUOUS_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-AFE6CD09"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-EF5B561F",
+        "WALL-WALL-GEOM-354B21E2"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-AFE6CD09"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20542995.5,
+        -379779.5,
+        20545995.5,
+        -378367.0
+      ],
+      "anchor_coordinate_mm": [
+        20544495.5,
+        -379073.25
+      ],
+      "key_dxf_handles": [
+        "155",
+        "157",
+        "158",
+        "71",
+        "75",
+        "72",
+        "73",
+        "76",
+        "151",
+        "152"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "151",
+        "152",
+        "155",
+        "157",
+        "158",
+        "71",
+        "72",
+        "75",
+        "76"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-AFE6CD09-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=AMBIGUOUS_HOST/None, margin=0.000, overlap=0.0mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-AFE6CD09 remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.000",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-AFE6CD09: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-EF5B561F + WALL-WALL-GEOM-354B21E2) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P08",
+      "category": "TWO_FLANK_WINDOW_AMBIGUOUS_HOST",
+      "title": "WIN-7952E1A3 (1200mm): 354B21E2 vs 23602D5F [AMBIGUOUS_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-7952E1A3"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-354B21E2",
+        "WALL-WALL-GEOM-23602D5F"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-7952E1A3"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20546379.0,
+        -379779.5,
+        20549379.0,
+        -378367.0
+      ],
+      "anchor_coordinate_mm": [
+        20547879.0,
+        -379073.25
+      ],
+      "key_dxf_handles": [
+        "159",
+        "15A",
+        "15B",
+        "72",
+        "73",
+        "76",
+        "74",
+        "77",
+        "153",
+        "154"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "153",
+        "154",
+        "159",
+        "15A",
+        "15B",
+        "73",
+        "74",
+        "76",
+        "77"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-7952E1A3-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=AMBIGUOUS_HOST/None, margin=0.000, overlap=0.0mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-7952E1A3 remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.000",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-7952E1A3: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-354B21E2 + WALL-WALL-GEOM-23602D5F) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P09",
+      "category": "TWO_FLANK_WINDOW_AMBIGUOUS_HOST",
+      "title": "WIN-709122E9 (604mm): 3A3FD284 vs 5C32BCF2 [AMBIGUOUS_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-709122E9"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-3A3FD284",
+        "WALL-WALL-GEOM-5C32BCF2"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-709122E9"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20548954.5,
+        -384785.5,
+        20550367.0,
+        -382381.5
+      ],
+      "anchor_coordinate_mm": [
+        20549660.75,
+        -383583.5
+      ],
+      "key_dxf_handles": [
+        "197",
+        "198",
+        "199",
+        "32B",
+        "32C",
+        "9A",
+        "99",
+        "A1",
+        "A2",
+        "168",
+        "167"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "167",
+        "168",
+        "197",
+        "198",
+        "199",
+        "32B",
+        "32C",
+        "8B",
+        "8E",
+        "90",
+        "91",
+        "99",
+        "9A",
+        "A1",
+        "A2"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-709122E9-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=AMBIGUOUS_HOST/None, margin=0.002, overlap=4.0mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-709122E9 remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.002",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-709122E9: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-3A3FD284 + WALL-WALL-GEOM-5C32BCF2) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P10",
+      "category": "TWO_FLANK_WINDOW_PROVISIONAL_CUTOFF_ARTIFACT",
+      "title": "WIN-F5C2DE6F (1204mm): 2E745B7D vs 887C937C [PROVISIONAL_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-F5C2DE6F"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-2E745B7D",
+        "WALL-WALL-GEOM-887C937C"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-F5C2DE6F"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20548954.5,
+        -393157.5,
+        20550367.0,
+        -390153.5
+      ],
+      "anchor_coordinate_mm": [
+        20549660.75,
+        -391655.5
+      ],
+      "key_dxf_handles": [
+        "182",
+        "183",
+        "184",
+        "9E",
+        "A7",
+        "9D",
+        "A5",
+        "A6",
+        "176",
+        "175"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "175",
+        "176",
+        "182",
+        "183",
+        "184",
+        "9D",
+        "9E",
+        "A6",
+        "A7",
+        "D4"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-F5C2DE6F-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=PROVISIONAL_HOST/WALL-WALL-GEOM-887C937C, margin=0.001, overlap=4.0mm)",
+          "line": null
+        },
+        {
+          "id": "OBJ-WINDOW-GEOM-F5C2DE6F-600MM-CUTOFF-BIAS",
+          "label": "UNVERIFIED BIAS: Legacy single host WALL-WALL-GEOM-887C937C driven by 600mm offset cutoff (598mm vs 602mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-F5C2DE6F remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.001",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-F5C2DE6F: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-2E745B7D + WALL-WALL-GEOM-887C937C) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P11",
+      "category": "TWO_FLANK_WINDOW_PROVISIONAL_CUTOFF_ARTIFACT",
+      "title": "WIN-05E20792 (1204mm): F923B338 vs 3A3FD284 [PROVISIONAL_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-05E20792"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-F923B338",
+        "WALL-WALL-GEOM-3A3FD284"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-05E20792"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20548954.5,
+        -387030.5,
+        20550367.0,
+        -384026.5
+      ],
+      "anchor_coordinate_mm": [
+        20549660.75,
+        -385528.5
+      ],
+      "key_dxf_handles": [
+        "188",
+        "189",
+        "18A",
+        "9B",
+        "A3",
+        "32B",
+        "32C",
+        "9A",
+        "16E",
+        "16D"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "16D",
+        "16E",
+        "16F",
+        "185",
+        "186",
+        "187",
+        "188",
+        "189",
+        "18A",
+        "32B",
+        "32C",
+        "90",
+        "91",
+        "9A",
+        "9B",
+        "A3"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-05E20792-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=PROVISIONAL_HOST/WALL-WALL-GEOM-3A3FD284, margin=0.001, overlap=4.0mm)",
+          "line": null
+        },
+        {
+          "id": "OBJ-WINDOW-GEOM-05E20792-600MM-CUTOFF-BIAS",
+          "label": "UNVERIFIED BIAS: Legacy single host WALL-WALL-GEOM-3A3FD284 driven by 600mm offset cutoff (598mm vs 602mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-05E20792 remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.001",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-05E20792: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-F923B338 + WALL-WALL-GEOM-3A3FD284) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P12",
+      "category": "TWO_FLANK_WINDOW_PROVISIONAL_CUTOFF_ARTIFACT",
+      "title": "WIN-851A3F7D (1204mm): 5C32BCF2 vs C4BFABDA [PROVISIONAL_HOST]",
+      "item_ids": [
+        "OBJ-WINDOW-GEOM-851A3F7D"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-5C32BCF2",
+        "WALL-WALL-GEOM-C4BFABDA"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-851A3F7D"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20548954.5,
+        -382518.0,
+        20550367.0,
+        -379514.0
+      ],
+      "anchor_coordinate_mm": [
+        20549660.75,
+        -381016.0
+      ],
+      "key_dxf_handles": [
+        "163",
+        "164",
+        "165",
+        "99",
+        "A1",
+        "A2",
+        "98",
+        "A0",
+        "15F",
+        "15E"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "15E",
+        "15F",
+        "163",
+        "164",
+        "165",
+        "98",
+        "99",
+        "A0",
+        "A1"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "OBJ-WINDOW-GEOM-851A3F7D-NO-UNIQUE-HOST",
+          "label": "UNVERIFIED: Single unique host (orig=PROVISIONAL_HOST/WALL-WALL-GEOM-C4BFABDA, margin=0.001, overlap=4.0mm)",
+          "line": null
+        },
+        {
+          "id": "OBJ-WINDOW-GEOM-851A3F7D-600MM-CUTOFF-BIAS",
+          "label": "UNVERIFIED BIAS: Legacy single host WALL-WALL-GEOM-C4BFABDA driven by 600mm offset cutoff (598mm vs 602mm)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends adjacent to OBJ-WINDOW-GEOM-851A3F7D remain expected protected opening boundaries (no wall/edge across aperture)",
+      "virtual_topology_status": "evidence_unique_host_wall_id=null; adds_graph_edge=False; implies_wall_continuity_through_aperture=False; margin=0.001",
+      "human_decision_required": "Select policy for OBJ-WINDOW-GEOM-851A3F7D: formalize non-owning two-flank gap bracketing (WALL-WALL-GEOM-5C32BCF2 + WALL-WALL-GEOM-C4BFABDA) or adopt tie-break host rule without implying wall continuity."
+    },
+    {
+      "panel_id": "P13",
+      "category": "LEGACY_PROVISIONAL_GAP",
+      "title": "GAP-EXP-018 (WIN-B29710D2, 1204mm): 2E745B7D vs 39E5BDC6",
+      "item_ids": [
+        "GAP-EXP-018",
+        "OBJ-WINDOW-GEOM-B29710D2"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-2E745B7D",
+        "WALL-WALL-GEOM-39E5BDC6"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-B29710D2"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20548954.5,
+        -395312.0,
+        20550367.0,
+        -392208.0
+      ],
+      "anchor_coordinate_mm": [
+        20549660.8,
+        -393760.0
+      ],
+      "key_dxf_handles": [
+        "17F",
+        "180",
+        "181",
+        "9E",
+        "A7",
+        "9F",
+        "A8",
+        "177",
+        "178"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "176",
+        "177",
+        "178",
+        "17F",
+        "180",
+        "181",
+        "182",
+        "183",
+        "184",
+        "1B7",
+        "1B8",
+        "1B9",
+        "1BA",
+        "9E",
+        "9F",
+        "A7",
+        "A8",
+        "DB",
+        "DE"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "GAP-EXP-018-PRESERVED-PROVISIONAL",
+          "label": "LEGACY PROVISIONAL_GAP (orig host=WALL-WALL-GEOM-2E745B7D, status=PROVISIONAL_HOST, preserved read-only \u2014 NO synthesized wall span)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends remain protected opening boundaries",
+      "virtual_topology_status": "Preserved read-only as GAP-EXP-018 (PROVISIONAL_GAP); flanks WALL-WALL-GEOM-2E745B7D & WALL-WALL-GEOM-39E5BDC6; unique host & gap-synthesis policy pending",
+      "human_decision_required": "Decide whether to confirm/unify GAP-EXP-018 (OBJ-WINDOW-GEOM-B29710D2) with the shadow two-flank gap model or keep legacy PROVISIONAL_HOST (WALL-WALL-GEOM-2E745B7D)."
+    },
+    {
+      "panel_id": "P14",
+      "category": "LEGACY_PROVISIONAL_GAP",
+      "title": "GAP-EXP-025 (WIN-E9B1A295, 1204mm): E559F80D vs F923B338",
+      "item_ids": [
+        "GAP-EXP-025",
+        "OBJ-WINDOW-GEOM-E9B1A295"
+      ],
+      "wall_ids": [
+        "WALL-WALL-GEOM-E559F80D",
+        "WALL-WALL-GEOM-F923B338"
+      ],
+      "opening_ids": [
+        "OBJ-WINDOW-GEOM-E9B1A295"
+      ],
+      "dxf_coordinate_bbox_mm": [
+        20548954.5,
+        -388903.0,
+        20550367.0,
+        -385799.0
+      ],
+      "anchor_coordinate_mm": [
+        20549660.8,
+        -387351.0
+      ],
+      "key_dxf_handles": [
+        "185",
+        "186",
+        "187",
+        "9C",
+        "A4",
+        "9B",
+        "A3",
+        "170",
+        "16F"
+      ],
+      "visible_dxf_handles_in_panel": [
+        "16E",
+        "16F",
+        "170",
+        "185",
+        "186",
+        "187",
+        "188",
+        "189",
+        "18A",
+        "32D",
+        "9B",
+        "9C",
+        "A3",
+        "A4",
+        "CA",
+        "CF"
+      ],
+      "rejected_or_unverified_hypotheses": [
+        {
+          "id": "GAP-EXP-025-PRESERVED-PROVISIONAL",
+          "label": "LEGACY PROVISIONAL_GAP (orig host=WALL-WALL-GEOM-F923B338, status=PROVISIONAL_HOST, preserved read-only \u2014 NO synthesized wall span)",
+          "line": null
+        }
+      ],
+      "physical_topology_status": "0/70 physically attached; flank ends remain protected opening boundaries",
+      "virtual_topology_status": "Preserved read-only as GAP-EXP-025 (PROVISIONAL_GAP); flanks WALL-WALL-GEOM-E559F80D & WALL-WALL-GEOM-F923B338; unique host & gap-synthesis policy pending",
+      "human_decision_required": "Decide whether to confirm/unify GAP-EXP-025 (OBJ-WINDOW-GEOM-E9B1A295) with the shadow two-flank gap model or keep legacy PROVISIONAL_HOST (WALL-WALL-GEOM-F923B338)."
+    }
+  ],
+  "packet_artifacts": {
+    "overview_review_map.svg": {
+      "path": "reports/holdout_02_manual_review_packet/overview_review_map.svg",
+      "size_bytes": 73440,
+      "sha256": "31C72E77391682F64578B6C7D850F7FF65F61DD7206E6A293CEA65FFFE208824"
+    },
+    "closeups_multipanel.svg": {
+      "path": "reports/holdout_02_manual_review_packet/closeups_multipanel.svg",
+      "size_bytes": 101858,
+      "sha256": "C85B9520AAF11659462706E45E51BD13054E6DBEAEF76C9F13F10F573A4268F1"
+    },
+    "decision_sheet.md": {
+      "path": "reports/holdout_02_manual_review_packet/decision_sheet.md",
+      "size_bytes": 38392,
+      "sha256": "2564B5F46CA5AE596976F11525503D49E53E2226B2BD39F63F3777668E53A6AF"
+    }
+  }
+}

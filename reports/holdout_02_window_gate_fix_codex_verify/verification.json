@@ -1,0 +1,904 @@
+{
+  "verification_metadata": {
+    "evaluation_type": "GENERIC_SHADOW_LOCAL_PIER_AND_WINDOW_GAP_VERIFICATION",
+    "timestamp_utc": "2026-11-26T17:58:01.269973+00:00",
+    "shadow_mode": true,
+    "downstream_synthesis_readiness": "REVIEW_REQUIRED",
+    "entry_point": "scratch/local_pier_and_window_gap_evaluator.py"
+  },
+  "input_integrity": {
+    "input\\holdout_plan_03.dxf": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "reports\\holdout_plan_03_wall_network_completion.json": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "reports\\holdout_plan_03_opening_clusters.json": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+    "reports\\holdout_plan_03_opening_wall_associations.json": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+    "input\\favour_ground_floor.dxf": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "reports\\favour_ground_floor_wall_network_completion.json": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+    "reports\\favour_ground_floor_opening_clusters.json": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+    "input\\holdout_plan_02.dxf": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "reports\\holdout_plan_02_wall_network_completion.json": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "reports\\holdout_plan_02_opening_clusters.json": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60"
+  },
+  "primary_stage_metrics": {
+    "baseline_frozen": {
+      "walls_count": 29,
+      "total_length_mm": 43838.5,
+      "total_primitive_refs": 73,
+      "unique_wall_primitives": 73,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 58,
+        "physical_connected_components_count": 29,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 58,
+        "physical_total_endpoints_count": 58
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 14,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 14,
+        "edges_count": 14,
+        "connected_components_count": 15,
+        "isolated_wall_components_count": 5,
+        "corners_count": 9,
+        "t_junctions_count": 5,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 23,
+        "unresolved_endpoints_count": 35,
+        "total_endpoints_count": 58,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "prior_shadow_r1_r2": {
+      "walls_count": 34,
+      "total_length_mm": 52472.5,
+      "total_primitive_refs": 88,
+      "unique_wall_primitives": 88,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 68,
+        "physical_connected_components_count": 34,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 68,
+        "physical_total_endpoints_count": 68
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 19,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 19,
+        "edges_count": 19,
+        "connected_components_count": 15,
+        "isolated_wall_components_count": 4,
+        "corners_count": 10,
+        "t_junctions_count": 9,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 29,
+        "unresolved_endpoints_count": 39,
+        "total_endpoints_count": 68,
+        "overshoot_corner_reclassifications_count": 1
+      }
+    },
+    "candidate_shadow_r1_r2_local_pier_window_gap": {
+      "walls_count": 35,
+      "total_length_mm": 53110.0,
+      "total_primitive_refs": 90,
+      "unique_wall_primitives": 90,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 70,
+        "physical_connected_components_count": 35,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 70,
+        "physical_total_endpoints_count": 70
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 21,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 21,
+        "edges_count": 21,
+        "connected_components_count": 14,
+        "isolated_wall_components_count": 4,
+        "corners_count": 11,
+        "t_junctions_count": 10,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 32,
+        "unresolved_endpoints_count": 38,
+        "total_endpoints_count": 70,
+        "overshoot_corner_reclassifications_count": 1
+      }
+    },
+    "local_interior_wall_summary": {
+      "evaluated_candidates_count": 1,
+      "accepted_count": 1,
+      "rejected_or_uncertain_count": 0,
+      "newly_assigned_handles": [
+        "AA",
+        "AC"
+      ],
+      "newly_added_length_mm": 637.5
+    },
+    "local_interior_accepted_details": [
+      {
+        "wall_id": "WALL-WALL-GEOM-2F50495F",
+        "length_mm": 637.5,
+        "thickness_mm": 112.5,
+        "centerline_coords": [
+          [
+            20547548.25,
+            -383704.5
+          ],
+          [
+            20547548.25,
+            -384342.0
+          ]
+        ],
+        "primitive_handles": [
+          "AA",
+          "AC"
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-782B091C",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 56.3,
+          "intersection_pt": [
+            20547548.25,
+            -383648.2
+          ],
+          "face_1_return_handle": "C1",
+          "face_2_return_handle": "C2",
+          "return_handles": [
+            "C1",
+            "C2"
+          ],
+          "valid_returns": true
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-6CABDE16",
+          "junction_role": "SEGMENT_INTERIOR",
+          "junction_type": "T_JUNCTION",
+          "extension_distance_mm": 56.2,
+          "intersection_pt": [
+            20547548.25,
+            -384398.2
+          ],
+          "face_1_return_handle": "90",
+          "face_2_return_handle": "8F",
+          "return_handles": [
+            "90",
+            "8F"
+          ],
+          "valid_returns": true
+        },
+        "resulting_virtual_junctions": [
+          {
+            "node_id": "VJ-NODE-010",
+            "junction_type": "CORNER_L",
+            "coordinate": [
+              20547548.2,
+              -383648.2
+            ],
+            "participating_wall_ids": [
+              "WALL-WALL-GEOM-2F50495F",
+              "WALL-WALL-GEOM-782B091C"
+            ],
+            "participating_primitive_handles": [
+              "1BC",
+              "1BE",
+              "1BF",
+              "AA",
+              "AC",
+              "C1",
+              "C2"
+            ],
+            "attachment_records": [
+              {
+                "wall_id": "WALL-WALL-GEOM-2F50495F",
+                "attachment_role": "START_ENDPOINT",
+                "endpoint_coordinate": [
+                  20547548.2,
+                  -383704.5
+                ],
+                "endpoint_extension_distance_mm": 56.3,
+                "evidence": {
+                  "hypothesis_id": "HYP-EE-2295",
+                  "pairing_type": "ENDPOINT_ENDPOINT"
+                },
+                "confidence": "CONFIRMED"
+              },
+              {
+                "wall_id": "WALL-WALL-GEOM-782B091C",
+                "attachment_role": "END_ENDPOINT",
+                "endpoint_coordinate": [
+                  20547492.0,
+                  -383648.2
+                ],
+                "endpoint_extension_distance_mm": 56.2,
+                "evidence": {
+                  "hypothesis_id": "HYP-EE-2295",
+                  "pairing_type": "ENDPOINT_ENDPOINT"
+                },
+                "confidence": "CONFIRMED"
+              }
+            ]
+          },
+          {
+            "node_id": "VJ-NODE-021",
+            "junction_type": "T_JUNCTION",
+            "coordinate": [
+              20547548.2,
+              -384398.2
+            ],
+            "participating_wall_ids": [
+              "WALL-WALL-GEOM-2F50495F",
+              "WALL-WALL-GEOM-6CABDE16"
+            ],
+            "participating_primitive_handles": [
+              "8F",
+              "90",
+              "91",
+              "AA",
+              "AC"
+            ],
+            "attachment_records": [
+              {
+                "wall_id": "WALL-WALL-GEOM-2F50495F",
+                "attachment_role": "END_ENDPOINT",
+                "endpoint_coordinate": [
+                  20547548.2,
+                  -384342.0
+                ],
+                "endpoint_extension_distance_mm": 56.2,
+                "evidence": {
+                  "hypothesis_id": "HYP-ES-4751",
+                  "pairing_type": "ENDPOINT_SEGMENT",
+                  "role": "STEM"
+                },
+                "confidence": "CONFIRMED"
+              },
+              {
+                "wall_id": "WALL-WALL-GEOM-6CABDE16",
+                "attachment_role": "SEGMENT_INTERIOR",
+                "endpoint_coordinate": [
+                  20547548.2,
+                  -384398.2
+                ],
+                "endpoint_extension_distance_mm": 0.0,
+                "evidence": {
+                  "hypothesis_id": "HYP-ES-4751",
+                  "pairing_type": "ENDPOINT_SEGMENT",
+                  "role": "THROUGH"
+                },
+                "confidence": "CONFIRMED"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "endpoints_resolved_by_local_pier": [
+      [
+        "WALL-WALL-GEOM-782B091C",
+        "END"
+      ]
+    ],
+    "two_flank_window_gap_summary": {
+      "evaluated_count": 4,
+      "accepted_count": 4,
+      "rejected_count": 0
+    },
+    "two_flank_window_gap_accepted_ids": [
+      "OBJ-WINDOW-GEOM-10D7B59F",
+      "OBJ-WINDOW-GEOM-AFE6CD09",
+      "OBJ-WINDOW-GEOM-7952E1A3",
+      "OBJ-WINDOW-GEOM-709122E9"
+    ],
+    "retained_provisional_gap_ids": [
+      "GAP-EXP-018",
+      "GAP-EXP-025"
+    ],
+    "preserved_opening_gaps_retained": [
+      {
+        "gap_id": "GAP-EXP-REVZONE-E6A278AC",
+        "associated_opening_id": null,
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-REVZONE-0257BACA",
+        "associated_opening_id": null,
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-003",
+        "associated_opening_id": "OBJ-DOOR-GEOM-69B6B179",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-004",
+        "associated_opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-005",
+        "associated_opening_id": "OBJ-DOOR-GEOM-CF82FF57",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-006",
+        "associated_opening_id": "OBJ-DOOR-GEOM-A5A1281C",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-007",
+        "associated_opening_id": "OBJ-DOOR-GEOM-216C7A8A",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-008",
+        "associated_opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-009",
+        "associated_opening_id": "OBJ-DOOR-GEOM-EFDD232D",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-010",
+        "associated_opening_id": "OBJ-DOOR-GEOM-27DC1DCA",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-011",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-EC862C6C",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-012",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-B87BE43E",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-013",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-014",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-A0C09B7C",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-015",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-016",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-017",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-018",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "gap_status": "PROVISIONAL_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-019",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-020",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-61774476",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-021",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-022",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-023",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-024",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-025",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "gap_status": "PROVISIONAL_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-026",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      }
+    ],
+    "remaining_unresolved_virtual_endpoints": [
+      {
+        "wall_id": "WALL-WALL-GEOM-E6C6E471",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-FBF175A4",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-91D75C47",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-91D75C47",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-91D0A883",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-91D0A883",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-123E3377",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-23602D5F",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EF5B561F",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-423565B4",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-FA351FBF",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-732AF5C2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-E559F80D",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-72889112",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-BBE37633",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-4181C0FB",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C20F0932",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C20F0932",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-68DE941F",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-782B091C",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-6049A2A4",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      }
+    ],
+    "pre_completion_association_baseline": {
+      "path": "reports\\holdout_plan_03_opening_wall_associations.json",
+      "sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "total_openings_evaluated": 28,
+      "status_counts": {
+        "REJECTED_OPENING_REVIEW": 1,
+        "PROVISIONAL_HOST": 10,
+        "UNHOSTED_NETWORK_COVERAGE": 6,
+        "REJECTED_GEOMETRIC_MISMATCH": 10,
+        "AMBIGUOUS_HOST": 1
+      }
+    },
+    "non_circular_opening_association_status_counts": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 15,
+      "REJECTED_GEOMETRIC_MISMATCH": 6,
+      "UNHOSTED_NETWORK_COVERAGE": 1,
+      "AMBIGUOUS_HOST": 5
+    },
+    "aperture_interference_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE"
+  },
+  "synthetic_window_gap_negative_controls": {
+    "missing_flank": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_MISSING_FLANK",
+      "rejected_cleanly": true
+    },
+    "out_of_tolerance_intrusion": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_APERTURE_INTERFERENCE",
+      "rejected_cleanly": true
+    },
+    "transverse_aperture_crossing": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_APERTURE_INTERFERENCE",
+      "rejected_cleanly": true
+    },
+    "angled_30deg_interior_crossing": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_APERTURE_INTERFERENCE",
+      "rejected_cleanly": true
+    },
+    "metadata_only_30deg_crossing": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_APERTURE_INTERFERENCE",
+      "rejected_cleanly": true
+    },
+    "competing_same_side_flank": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_COMPETING_FLANK_PAIRS",
+      "rejected_cleanly": true
+    },
+    "non_distinct_flanks": {
+      "accepted_count": 0,
+      "rejected_count": 1,
+      "status": "REJECTED_APERTURE_INTERFERENCE",
+      "rejected_cleanly": true
+    }
+  },
+  "benchmarks": {
+    "regression": {
+      "baseline": {
+        "walls_count": 56,
+        "total_length_mm": 115883.0,
+        "total_primitive_refs": 334,
+        "unique_wall_primitives": 214,
+        "duplicate_primitive_ownership": true,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 112,
+          "physical_connected_components_count": 56,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 112,
+          "physical_total_endpoints_count": 112
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 16,
+          "review_virtual_junctions_count": 2,
+          "nodes_count": 16,
+          "edges_count": 16,
+          "connected_components_count": 40,
+          "isolated_wall_components_count": 29,
+          "corners_count": 7,
+          "t_junctions_count": 9,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 23,
+          "unresolved_endpoints_count": 89,
+          "total_endpoints_count": 112,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "prior_shadow_r1_r2": {
+        "walls_count": 56,
+        "total_length_mm": 115883.0,
+        "total_primitive_refs": 334,
+        "unique_wall_primitives": 214,
+        "duplicate_primitive_ownership": true,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 112,
+          "physical_connected_components_count": 56,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 112,
+          "physical_total_endpoints_count": 112
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 16,
+          "review_virtual_junctions_count": 2,
+          "nodes_count": 16,
+          "edges_count": 16,
+          "connected_components_count": 40,
+          "isolated_wall_components_count": 29,
+          "corners_count": 7,
+          "t_junctions_count": 9,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 23,
+          "unresolved_endpoints_count": 89,
+          "total_endpoints_count": 112,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "candidate_shadow": {
+        "walls_count": 56,
+        "total_length_mm": 115883.0,
+        "total_primitive_refs": 334,
+        "unique_wall_primitives": 214,
+        "duplicate_primitive_ownership": true,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 112,
+          "physical_connected_components_count": 56,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 112,
+          "physical_total_endpoints_count": 112
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 16,
+          "review_virtual_junctions_count": 2,
+          "nodes_count": 16,
+          "edges_count": 16,
+          "connected_components_count": 40,
+          "isolated_wall_components_count": 29,
+          "corners_count": 7,
+          "t_junctions_count": 9,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 23,
+          "unresolved_endpoints_count": 89,
+          "total_endpoints_count": 112,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "zero_drift_vs_baseline": true,
+      "zero_drift_vs_prior_shadow": true,
+      "local_interior_evaluated_count": 26,
+      "local_interior_accepted_count": 0,
+      "local_interior_rejection_counts": {
+        "Duplicate or competing unassigned collinear face overlaps candidate span": 20,
+        "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)": 5,
+        "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=True, end_ok=False)": 1
+      },
+      "two_flank_window_gap_summary": {
+        "evaluated_count": 0,
+        "accepted_count": 0,
+        "rejected_count": 0
+      },
+      "aperture_interference_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE"
+    },
+    "holdout_01": {
+      "baseline": {
+        "walls_count": 65,
+        "total_length_mm": 95798.5,
+        "total_primitive_refs": 153,
+        "unique_wall_primitives": 153,
+        "duplicate_primitive_ownership": false,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 130,
+          "physical_connected_components_count": 65,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 130,
+          "physical_total_endpoints_count": 130
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 21,
+          "review_virtual_junctions_count": 5,
+          "nodes_count": 21,
+          "edges_count": 21,
+          "connected_components_count": 44,
+          "isolated_wall_components_count": 29,
+          "corners_count": 16,
+          "t_junctions_count": 5,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 37,
+          "unresolved_endpoints_count": 93,
+          "total_endpoints_count": 130,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "prior_shadow_r1_r2": {
+        "walls_count": 65,
+        "total_length_mm": 95798.5,
+        "total_primitive_refs": 153,
+        "unique_wall_primitives": 153,
+        "duplicate_primitive_ownership": false,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 130,
+          "physical_connected_components_count": 65,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 130,
+          "physical_total_endpoints_count": 130
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 21,
+          "review_virtual_junctions_count": 5,
+          "nodes_count": 21,
+          "edges_count": 21,
+          "connected_components_count": 44,
+          "isolated_wall_components_count": 29,
+          "corners_count": 16,
+          "t_junctions_count": 5,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 37,
+          "unresolved_endpoints_count": 93,
+          "total_endpoints_count": 130,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "candidate_shadow": {
+        "walls_count": 65,
+        "total_length_mm": 95798.5,
+        "total_primitive_refs": 153,
+        "unique_wall_primitives": 153,
+        "duplicate_primitive_ownership": false,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 130,
+          "physical_connected_components_count": 65,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 130,
+          "physical_total_endpoints_count": 130
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 21,
+          "review_virtual_junctions_count": 5,
+          "nodes_count": 21,
+          "edges_count": 21,
+          "connected_components_count": 44,
+          "isolated_wall_components_count": 29,
+          "corners_count": 16,
+          "t_junctions_count": 5,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 37,
+          "unresolved_endpoints_count": 93,
+          "total_endpoints_count": 130,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "zero_drift_vs_baseline": true,
+      "zero_drift_vs_prior_shadow": true,
+      "local_interior_evaluated_count": 5,
+      "local_interior_accepted_count": 0,
+      "local_interior_rejection_counts": {
+        "Duplicate or competing unassigned collinear face overlaps candidate span": 4,
+        "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)": 1
+      },
+      "two_flank_window_gap_summary": {
+        "evaluated_count": 0,
+        "accepted_count": 0,
+        "rejected_count": 0
+      },
+      "aperture_interference_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE"
+    }
+  },
+  "artifacts": {
+    "holdout_plan_03_shadow_comparison.json": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+    "benchmarks_drift_comparison.json": "0AFA577DB5F2EA336B9BA2E135F6E1510C3DF58BC5AB43A1D759A5F9D635C208",
+    "holdout_plan_03_shadow_overlay.svg": "F945004460A8E54249C3339C7C54A255DF806C88EC074DABF9B0981A0765A4E8",
+    "holdout_plan_03_shadow_virtual_junctions.svg": "1754860CB82F9F75EAB9CC4F8A4CE973EF0DF2307E4899C16F1C353B0401B8BE",
+    "summary.md": "9C8746A57811DBCBA7DD9FC5D000767B77EA8D36E7368911434FD8268EFF2451"
+  }
+}

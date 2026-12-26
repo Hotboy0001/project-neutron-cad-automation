@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "producing_command": "generalization-preflight",
+  "production_timestamp": "2026-10-17T00:30:03.596053",
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "file_size_bytes": 962982,
+  "dxf_version": "AC1032",
+  "capability_classification": "SUPPORTED_WITH_LIMITATIONS",
+  "classification_reasons": [
+    "Drawing has large coordinate offset (>100m from origin); coordinates should be normalized."
+  ],
+  "safe_stop_triggered": false,
+  "safe_stop_reason": null,
+  "units": {
+    "detected_unit": "millimetres",
+    "scale_to_mm": 1.0,
+    "raw_insunits": 4,
+    "raw_measurement": 1,
+    "raw_lunits": 2,
+    "is_determined": true,
+    "unit_confidence": "HIGH",
+    "warning_message": null
+  },
+  "entity_accounting": {
+    "total_entities_in_document": 900,
+    "model_space_count": 774,
+    "paper_space_count": 0,
+    "block_definition_count": 126,
+    "linear_primitive_count": 716,
+    "is_accounting_balanced": true
+  },
+  "coordinate_extents": {
+    "bounds_mm": [
+      15018208.0,
+      -394950.5,
+      20537715.1,
+      6934757.9
+    ],
+    "width_mm": 5519507.1,
+    "height_mm": 7329708.3,
+    "center_mm": [
+      17777961.6,
+      3269903.7
+    ],
+    "origin_offset_distance_mm": 18076177.4,
+    "is_large_offset": true,
+    "has_valid_extents": true
+  },
+  "entity_type_distribution": {
+    "LINE": 716,
+    "DIMENSION": 14,
+    "TEXT": 22,
+    "ARC": 22
+  },
+  "layer_inventory": [
+    {
+      "name": "0",
+      "entity_count_msp": 317,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "DOORS",
+      "entity_count_msp": 265,
+      "color": 5,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "WINDOWS",
+      "entity_count_msp": 170,
+      "color": 174,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "reinforcement",
+      "entity_count_msp": 22,
+      "color": 1,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "Defpoints",
+      "entity_count_msp": 0,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    }
+  ],
+  "block_inventory": [
+    {
+      "name": "*D0",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D1",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D2",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D3",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D4",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D5",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D6",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D7",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D8",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D9",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D10",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D11",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D12",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    },
+    {
+      "name": "*D13",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "SOLID",
+        "LINE",
+        "MTEXT",
+        "POINT"
+      ]
+    }
+  ],
+  "model_space_vs_paper_space": {
+    "model_space_entity_count": 774,
+    "paper_space_layout_count": 1,
+    "paper_space_entity_count": 0,
+    "layouts": [
+      {
+        "name": "Layout1",
+        "entity_count": 0
+      }
+    ]
+  },
+  "dominant_geometric_orientations": {
+    "dominant_angles_deg": [
+      90.0,
+      0.0
+    ],
+    "principal_axes_deg": [
+      90.0,
+      0.0
+    ],
+    "plan_rotation_deg": 0.0,
+    "orthogonality_index": 1.0,
+    "is_predominantly_orthogonal": true,
+    "angle_distribution": {
+      "90deg": 231283.0,
+      "0deg": 162248.49
+    }
+  },
+  "recurring_parallel_offset_clusters": [
+    {
+      "nominal_offset_mm": 225.1,
+      "cluster_discovery_support_count": 425,
+      "min_offset_mm": 225.0,
+      "max_offset_mm": 239.5,
+      "architectural_interpretation": "Candidate Wall Offset (~225mm)"
+    },
+    {
+      "nominal_offset_mm": 51.8,
+      "cluster_discovery_support_count": 21,
+      "min_offset_mm": 50.0,
+      "max_offset_mm": 64.5,
+      "architectural_interpretation": "Candidate Wall Offset (~52mm)"
+    },
+    {
+      "nominal_offset_mm": 119.2,
+      "cluster_discovery_support_count": 10,
+      "min_offset_mm": 112.5,
+      "max_offset_mm": 127.4,
+      "architectural_interpretation": "Candidate Wall Offset (~119mm)"
+    },
+    {
+      "nominal_offset_mm": 70.0,
+      "cluster_discovery_support_count": 5,
+      "min_offset_mm": 70.0,
+      "max_offset_mm": 70.0,
+      "architectural_interpretation": "Candidate Wall Offset (~70mm)"
+    },
+    {
+      "nominal_offset_mm": 351.0,
+      "cluster_discovery_support_count": 5,
+      "min_offset_mm": 345.0,
+      "max_offset_mm": 360.0,
+      "architectural_interpretation": "Candidate Wall Offset (~351mm)"
+    }
+  ],
+  "probable_drawing_regions": [
+    {
+      "region_id": "REGION-01",
+      "bounds": [
+        20521715.1,
+        -394687.4,
+        20537715.1,
+        -380687.4
+      ],
+      "width_mm": 16000.0,
+      "height_mm": 14000.0,
+      "centroid": [
+        20529715.1,
+        -387687.4
+      ],
+      "entity_count": 774,
+      "density": 3e-06,
+      "classification": "PRIMARY_ARCHITECTURAL_PLAN"
+    }
+  ],
+  "unsupported_entity_types": [],
+  "detected_risks_and_limitations": [
+    {
+      "category": "LARGE_COORDINATE_OFFSET",
+      "severity": "MEDIUM",
+      "description": "Model geometry is offset by 18,076,177.4 mm from CAD origin (0,0). Possible geospatial or surveyor coordinates.",
+      "metric_value": 18076177.35468299
+    }
+  ]
+}

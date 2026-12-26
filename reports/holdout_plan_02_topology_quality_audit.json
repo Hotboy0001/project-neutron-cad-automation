@@ -1,0 +1,41 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "evaluation_type": "TOPOLOGY_QUALITY_READINESS_AUDIT",
+    "timestamp": "2026-10-25T17:23:11.474452+00:00",
+    "source_filename": "holdout_plan_02.dxf",
+    "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "producing_command": "audit-completion",
+    "producing_artifact": "reports\\holdout_plan_02_wall_network_completion.json",
+    "producing_artifact_sha256": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "schema_version": "1.0"
+  },
+  "topology_quality_assessment": {
+    "wall_count": 65,
+    "physical_connected_components_count": 65,
+    "virtual_connected_components_count": 44,
+    "unresolved_endpoint_count": 93,
+    "unresolved_endpoint_ratio": 0.7154,
+    "accepted_virtual_junctions_count": 21,
+    "rejected_virtual_junctions_count": 8447,
+    "ambiguous_virtual_junctions_count": 5,
+    "isolated_single_wall_components_count": 29,
+    "aperture_conflict_count": 2285,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_rationale": "Virtual topology reconstructed with 21 confirmed virtual junctions and 5 ambiguous competing junction hypotheses (5 nodes) requiring review. Review-required nodes are strictly excluded from confirmed connectivity."
+  },
+  "readiness_summary": {
+    "wall_count": 65,
+    "physical_components_count": 65,
+    "virtual_components_count": 44,
+    "component_reduction_pct": 32.3,
+    "unresolved_endpoint_count": 93,
+    "unresolved_endpoint_ratio": 0.7154,
+    "accepted_virtual_junctions_count": 21,
+    "rejected_virtual_junctions_count": 8447,
+    "ambiguous_virtual_junctions_count": 5,
+    "status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_for_downstream_synthesis": true,
+    "readiness_rationale": "Virtual topology reconstructed with 21 confirmed virtual junctions and 5 ambiguous competing junction hypotheses (5 nodes) requiring review. Review-required nodes are strictly excluded from confirmed connectivity."
+  }
+}

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 762" width="1280" height="762" style="background:#F1F5F9;font-family:Segoe UI,Arial,sans-serif">
+<defs>
+  <clipPath id="clip-P06"><rect x="18.0" y="102.0" width="736.0" height="574.0"/></clipPath>
+</defs>
+<rect x="16" y="12" width="1248" height="56" rx="8" fill="#0F172A"/>
+<rect x="28" y="23" width="44" height="28" rx="5" fill="#D97706"/>
+<text x="50" y="42" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">P06</text>
+<text x="82" y="37" fill="#FFFFFF" font-size="15.5" font-weight="700">WIN-10D7B59F (1204mm): 35D1B693 vs 123E3377 [AMBIGUOUS_HOST]</text>
+<text x="82" y="56" fill="#CBD5E1" font-size="11.5">Category: TWO_FLANK_WINDOW_AMBIGUOUS_HOST | Scope: Read-Only Shadow Review | Source: input/holdout_plan_03.dxf</text>
+<rect x="1092" y="24" width="156" height="30" rx="6" fill="#DC2626"/>
+<text x="1170" y="44" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">REVIEW_REQUIRED</text>
+<rect x="16.0" y="80.0" width="740.0" height="620.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="28.0" y="97.0" fill="#475569" font-size="10.8" font-weight="600">Geometry View (1:1 aspect, Y-up DXF) | Frame X=[20542129.5..20543542.0] Y=[-382518.0..-379514.0] mm</text>
+<g clip-path="url(#clip-P06)">
+<line x1="386.0" y1="138.0" x2="386.0" y2="289.7" stroke="#E2E8F0" stroke-width="18.9"/>
+<line x1="386.0" y1="138.0" x2="386.0" y2="289.7" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="6,3"/>
+<text x="386.0" y="203.8" text-anchor="middle" fill="#1E293B" font-size="9.5" font-weight="700">123E3377 [FROZEN BASE]</text>
+<line x1="386.0" y1="490.3" x2="386.0" y2="642.0" stroke="#DBEAFE" stroke-width="18.9"/>
+<line x1="386.0" y1="490.3" x2="386.0" y2="642.0" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="6,3"/>
+<text x="386.0" y="556.2" text-anchor="middle" fill="#2563EB" font-size="9.5" font-weight="700">35D1B693 [SHADOW R2]</text>
+<rect x="376.6" y="289.0" width="18.9" height="4.0" fill="#059669" fill-opacity="0.06" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,2"/>
+<line x1="386.0" y1="491.0" x2="386.0" y2="289.0" stroke="#059669" stroke-width="2.4"/>
+<line x1="386.0" y1="491.0" x2="386.0" y2="289.0" stroke="#059669" stroke-width="2.8"/>
+<line x1="395.4" y1="289.7" x2="376.6" y2="289.7" stroke="#D97706" stroke-width="2.4"/>
+<line x1="386.0" y1="289.7" x2="386.0" y2="275.7" stroke="#D97706" stroke-width="0.7" opacity="0.7"/>
+<rect x="372.2" y="268.7" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-width="0.8"/>
+<text x="386.0" y="279.7" text-anchor="middle" fill="#D97706" font-size="9.5" font-weight="700">15C</text>
+<line x1="395.4" y1="490.3" x2="376.6" y2="490.3" stroke="#D97706" stroke-width="2.4"/>
+<line x1="386.0" y1="490.3" x2="386.0" y2="476.3" stroke="#D97706" stroke-width="0.7" opacity="0.7"/>
+<rect x="372.2" y="469.3" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-width="0.8"/>
+<text x="386.0" y="480.3" text-anchor="middle" fill="#D97706" font-size="9.5" font-weight="700">15D</text>
+<line x1="395.4" y1="289.0" x2="395.4" y2="490.3" stroke="#059669" stroke-width="1.4"/>
+<line x1="395.4" y1="389.7" x2="395.4" y2="375.7" stroke="#059669" stroke-width="0.7" opacity="0.7"/>
+<rect x="381.7" y="368.7" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#059669" stroke-width="0.8"/>
+<text x="395.4" y="379.7" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="700">160</text>
+<line x1="376.6" y1="289.7" x2="376.6" y2="491.0" stroke="#059669" stroke-width="1.4"/>
+<line x1="376.6" y1="390.3" x2="376.6" y2="406.3" stroke="#059669" stroke-width="0.7" opacity="0.7"/>
+<rect x="362.8" y="399.3" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#059669" stroke-width="0.8"/>
+<text x="376.6" y="410.3" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="700">161</text>
+<line x1="386.0" y1="289.0" x2="386.0" y2="490.3" stroke="#059669" stroke-width="1.4"/>
+<line x1="386.0" y1="389.7" x2="360.0" y2="389.7" stroke="#059669" stroke-width="0.7" opacity="0.7"/>
+<rect x="346.3" y="382.7" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#059669" stroke-width="0.8"/>
+<text x="360.0" y="393.7" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="700">162</text>
+<line x1="395.4" y1="138.0" x2="395.4" y2="289.7" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="395.4" y1="213.8" x2="395.4" y2="199.8" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="383.4" y="192.8" width="24.0" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="395.4" y="203.8" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">78</text>
+<line x1="395.4" y1="490.3" x2="395.4" y2="642.0" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="395.4" y1="566.2" x2="395.4" y2="552.2" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="383.4" y="545.2" width="24.0" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="395.4" y="556.2" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">79</text>
+<line x1="376.6" y1="138.0" x2="376.6" y2="289.7" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="376.6" y1="213.8" x2="376.6" y2="229.8" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="364.6" y="222.8" width="24.0" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="376.6" y="233.8" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">82</text>
+<line x1="376.6" y1="490.3" x2="376.6" y2="642.0" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="376.6" y1="566.2" x2="376.6" y2="582.2" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="364.6" y="575.2" width="24.0" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="376.6" y="586.2" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">83</text>
+<circle cx="386.0" cy="390.0" r="8" fill="none" stroke="#D97706" stroke-width="2.4"/>
+</g>
+<line x1="34.0" y1="686.0" x2="117.9" y2="686.0" stroke="#0F172A" stroke-width="2.5"/>
+<text x="123.9" y="690.0" fill="#334155" font-size="10" font-weight="600">500 mm scale bar (Scale 0.1678 px/mm)</text>
+<rect x="772.0" y="80.0" width="492.0" height="132" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="98.0" fill="#0F172A" font-size="11.5" font-weight="700">Coordinate &amp; Wall Cross-Reference</text>
+<text x="784.0" y="114.0" fill="#1E293B" font-size="10.5">Close-Up Box (mm): X=[20542129.50, 20543542.00], Y=[-382518.00,</text>
+<text x="784.0" y="128.0" fill="#1E293B" font-size="10.5">-379514.00]</text>
+<text x="784.0" y="142.0" fill="#1E293B" font-size="10.5">Local Origin (mm): (20542129.50, -382518.00) | Anchor:</text>
+<text x="784.0" y="156.0" fill="#1E293B" font-size="10.5">(20542835.75, -381016.00)</text>
+<text x="784.0" y="170.0" fill="#1E293B" font-size="10.5">Walls: WALL-WALL-GEOM-35D1B693, WALL-WALL-GEOM-123E3377</text>
+<text x="784.0" y="184.0" fill="#1E293B" font-size="10.5">Openings: OBJ-WINDOW-GEOM-10D7B59F [20542779.5, -381618.0,</text>
+<text x="784.0" y="198.0" fill="#1E293B" font-size="10.5">20542892.0, -380414.0]</text>
+<rect x="772.0" y="222.0" width="492.0" height="62" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="240.0" fill="#0F172A" font-size="11.5" font-weight="700">DXF Primitive Handles</text>
+<text x="784.0" y="256.0" fill="#1E293B" font-size="10.5">Key Handles: 160, 161, 162, 79, 7A, 83, 78, 82, 15D, 15C</text>
+<text x="784.0" y="270.0" fill="#1E293B" font-size="10.5">All Visible DXF Handles: 15C, 15D, 160, 161, 162, 78, 79, 82, 83</text>
+<rect x="772.0" y="294.0" width="492.0" height="104" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="312.0" fill="#0F172A" font-size="11.5" font-weight="700">Physical vs. Virtual Topology</text>
+<text x="784.0" y="328.0" fill="#1E293B" font-size="10.5">Physical: 0/70 physically attached; flank ends adjacent to</text>
+<text x="784.0" y="342.0" fill="#1E293B" font-size="10.5">OBJ-WINDOW-GEOM-10D7B59F remain expected protected opening</text>
+<text x="784.0" y="356.0" fill="#1E293B" font-size="10.5">boundaries (no wall/edge across aperture).</text>
+<text x="784.0" y="370.0" fill="#1E293B" font-size="10.5">Virtual: evidence_unique_host_wall_id=null; adds_graph_edge=False;</text>
+<text x="784.0" y="384.0" fill="#1E293B" font-size="10.5">implies_wall_continuity_through_aperture=False; margin=0.000.</text>
+<rect x="772.0" y="408.0" width="492.0" height="76" rx="6" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="426.0" fill="#991B1B" font-size="11.5" font-weight="700">Rejected Proposals &amp; Unverified Hypotheses (Not Promoted)</text>
+<text x="784.0" y="442.0" fill="#1E293B" font-size="10.5">- OBJ-WINDOW-GEOM-10D7B59F-NO-UNIQUE-HOST: UNVERIFIED: Single</text>
+<text x="784.0" y="456.0" fill="#1E293B" font-size="10.5">unique host (orig=AMBIGUOUS_HOST/None, margin=0.000,</text>
+<text x="784.0" y="470.0" fill="#1E293B" font-size="10.5">overlap=4.0mm)</text>
+<rect x="772.0" y="494.0" width="492.0" height="90" rx="6" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="512.0" fill="#1E40AF" font-size="11.5" font-weight="700">Human Engineering Decision Required</text>
+<text x="784.0" y="528.0" fill="#1E293B" font-size="10.5">Select policy for OBJ-WINDOW-GEOM-10D7B59F: formalize non-owning</text>
+<text x="784.0" y="542.0" fill="#1E293B" font-size="10.5">two-flank gap bracketing (WALL-WALL-GEOM-35D1B693 +</text>
+<text x="784.0" y="556.0" fill="#1E293B" font-size="10.5">WALL-WALL-GEOM-123E3377) or adopt tie-break host rule without</text>
+<text x="784.0" y="570.0" fill="#1E293B" font-size="10.5">implying wall continuity.</text>
+<rect x="16" y="712.0" width="1248" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="28.0" y="725.0" width="14" height="10" rx="2" fill="#1E293B"/>
+<text x="46.0" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Frozen Base Wall (29)</text>
+<rect x="179.8" y="725.0" width="14" height="10" rx="2" fill="#2563EB"/>
+<text x="197.8" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Shadow R2 Wall (5)</text>
+<rect x="314.2" y="725.0" width="14" height="10" rx="2" fill="#0F766E"/>
+<text x="332.2" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Shadow R3 E34 Wall (1)</text>
+<rect x="471.8" y="725.0" width="14" height="10" rx="2" fill="#D97706"/>
+<text x="489.8" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Unassigned DXF Line</text>
+<rect x="612.0" y="725.0" width="14" height="10" rx="2" fill="#059669"/>
+<text x="630.0" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Opening / Aperture</text>
+<rect x="746.4" y="725.0" width="14" height="10" rx="2" fill="#9333EA"/>
+<text x="764.4" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Disputed Door B286295C</text>
+<rect x="904.0" y="725.0" width="14" height="10" rx="2" fill="#DC2626"/>
+<text x="922.0" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Rejected / Unverified</text>
+<rect x="1055.8" y="725.0" width="14" height="10" rx="2" fill="#7C3AED"/>
+<text x="1073.8" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Virtual Junction (Not Physical)</text>
+</svg>

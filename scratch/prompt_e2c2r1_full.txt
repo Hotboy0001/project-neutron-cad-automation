@@ -1,0 +1,215 @@
+<USER_REQUEST>
+Proceed with Phase 1.5E2C2R1: Generic Gap-Audit Integration, Calibration, and Topology Consistency Closure.
+
+Work in:
+
+C:\Users\joema\CAD-Automation
+
+Phase 1.5E2C2R successfully removed circular gap evidence and manufactured gap acceptance. Preserve that result. This is a narrow closure repair before Holdout 02.
+
+## 1. Preserve the verified E2C2R result
+
+Unless an identified serialization or audit-consistency defect requires regeneration, preserve:
+
+- 61 seed walls;
+- 4 newly accepted walls;
+- 65 completed walls;
+- 95,798.5 mm completed centerline length;
+- 153 unique wall primitives;
+- zero accepted gaps;
+- 26 AMBIGUOUS_GAP;
+- 13 REVIEW_GAP;
+- 10 REJECTED_INVALID_GEOMETRY;
+- authoritative non-circular association counts:
+  - CONFIRMED_HOST: 0
+  - PROVISIONAL_HOST: 11
+  - AMBIGUOUS_HOST: 26
+  - REJECTED_GEOMETRIC_MISMATCH: 12
+  - REJECTED_OPENING_REVIEW: 2
+  - UNHOSTED_NETWORK_COVERAGE: 0
+- all 16 unassigned opening primitives quarantined;
+- one existing 12.0 mm seed-wall/window-jamb overlap retained as an explicit review finding;
+- zero newly accepted wall aperture violations.
+
+Do not tune the engine to obtain accepted gaps.
+
+## 2. Resolve the topology contradiction
+
+The current authoritative completion JSON reports:
+
+- cross_junctions_count: 2
+- unresolved_endpoints_count: 76
+
+The current consistency audit reports:
+
+- cross_junctions_count: 0
+- unresolved_endpoints_count: 58
+
+Recompute topology from the serialized 65-wall geometry using one authoritative production implementation.
+
+Then:
+
+- identify the reason for the disagreement;
+- define each topology metric precisely;
+- use the same calculation for the completion JSON, consistency audit, Markdown report, and SVG legend;
+- ensure all artifacts serialize identical values;
+- do not change wall geometry merely to force agreement.
+
+If two legitimate definitions are needed, give them distinct field names and definitions. Do not place different values under the same metric name.
+
+## 3. Replace fixed bracketing tolerances with calibration-derived values
+
+The repaired production code currently uses fixed values including:
+
+- 15 degrees;
+- 150 mm;
+- 350 mm;
+- 5 mm;
+- 25 mm minimum segment length.
+
+Derive the applicable tolerances from the active drawing calibration and opening/wall dimensions.
+
+At minimum serialize:
+
+- angular tolerance and its provenance;
+- host-corridor tolerance and its provenance;
+- maximum flank-to-aperture endpoint distance;
+- aperture-interior overlap tolerance;
+- minimum usable flank length;
+- unit scale used;
+- wall-thickness band used, where applicable.
+
+Reasonable bounded safety floors or ceilings may exist, but they must be dimensionally justified and must not encode Holdout-01-specific geometry.
+
+Stamp the actual applied values into every per-gap audit record.
+
+Add tests showing the rules behave correctly on materially different wall thicknesses, unit systems, opening widths, and drawing scales.
+
+## 4. Close the association-host/flank relationship
+
+For any future CONFIRMED_GAP or PROVISIONAL_GAP, require:
+
+- the non-circular association has an eligible selected host;
+- `host_wall_assembly_id` exactly equals the selected association host;
+- the selected host participates in the verified bracketing evidence;
+- the host is one of the verified before/after flank assemblies, or has an explicitly serialized continuity relationship joining those flanks;
+- contributing primitive handles for an accepted gap come only from verified host/flank geometry;
+- unrelated nearby walls are excluded from accepted-gap provenance.
+
+Add a fail-closed invariant to `PreservedOpeningGapRecord.to_dict()` or the appropriate production validation layer.
+
+Test these failure cases:
+
+- eligible association host not present in either flank;
+- serialized gap host differs from association winner;
+- flanks are valid but belong to an unrelated parallel wall corridor;
+- contributing handles include a non-flanking wall;
+- association host is added to `adjacent_wall_ids` without geometric flank evidence.
+
+## 5. Make audits generic pipeline outputs
+
+The following files must be generated from the current completion run by reusable production code or a documented generic audit command—not manually assembled Holdout-01 JSON:
+
+- holdout_plan_02_gap_bracketing_geometry_audit.json
+- holdout_plan_02_full_network_aperture_interference_audit.json
+- holdout_plan_02_wall_network_completion_consistency_audit.json
+
+Requirements:
+
+- derive filenames dynamically from the active DXF stem;
+- stamp source filename, source SHA-256, schema version, producing command, production timestamp, and completion-artifact SHA-256;
+- fail closed if the completion artifact belongs to another drawing;
+- recompute findings from serialized geometry;
+- generate the files automatically when completion is run, or expose and document a generic CLI audit command;
+- do not contain Holdout-01 IDs or expected counts in production logic.
+
+## 6. Strengthen tests
+
+The current repair tests must not rely primarily on reading pre-generated files under `reports/`.
+
+Extract the bracketing calculation into a reusable production function or class and test it directly with synthetic geometry.
+
+Add direct production-level tests for:
+
+- valid two-sided collinear bracketing;
+- identical segment rejection;
+- perpendicular flank rejection;
+- same-side flank rejection;
+- aperture-interior overlap rejection;
+- excessive normal offset;
+- excessive endpoint distance;
+- mismatching association host;
+- unrelated parallel corridor;
+- different wall thicknesses;
+- millimetre and inch-based drawings after normalization;
+- non-orthogonal but valid walls;
+- no candidate flanks;
+- one-sided bracketing;
+- continuous wall passing through an aperture;
+- audit recomputation detecting a deliberately falsified serialized evidence boolean;
+- topology metrics matching between completion and consistency outputs.
+
+Artifact-level regression tests may remain, but they must supplement—not replace—direct algorithm tests.
+
+Report the exact collected and passed test totals.
+
+## 7. Reporting closure
+
+Regenerate the Holdout-01 completion and audit artifacts.
+
+Ensure:
+
+- no report claims an accepted gap;
+- the 12 mm seed overlap is described as a retained review finding, not “zero full-network interference”;
+- topology counts agree everywhere;
+- all tolerance values and provenance are visible;
+- non-circular and post-gap association results remain separately labeled;
+- geometric span coverage remains NOT_AVAILABLE with null percentage fields;
+- wall-network geometry remains unchanged.
+
+Generate:
+
+- reports/phase_1_5e2c2r1_gap_audit_integration_and_consistency_report.md
+- reports/holdout_plan_02_engine_snapshot_post_e2c2r1.json
+
+## 8. Integrity and governance
+
+Verify before and after:
+
+Holdout-01:
+
+C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486
+
+Regression drawing:
+
+7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD
+
+Also verify:
+
+- regression completion geometry remains unchanged;
+- all dependency fingerprints remain correct;
+- production assumption audit passes;
+- full test suite passes;
+- both Plan 03 drawings remain sealed and unaccessed.
+
+Stop after Phase 1.5E2C2R1.
+
+Do not proceed to Holdout 02, semantic integration, validator replacement, or automatic correction.
+
+Return:
+
+- topology contradiction root cause and corrected values;
+- calibrated tolerance formulas and applied Holdout-01 values;
+- host/flank invariant implementation;
+- generic audit-generation implementation;
+- direct synthetic test coverage;
+- preserved completion metrics;
+- audit conclusions;
+- exact test results;
+- source hashes;
+- generated artifacts;
+- remaining manual-review items.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-10-24T03:24:42-04:00.
+</ADDITIONAL_METADATA>

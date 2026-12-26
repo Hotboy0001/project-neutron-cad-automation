@@ -1,0 +1,3407 @@
+{
+  "audit_metadata": {
+    "evaluation_type": "HOLDOUT_02_RESIDUAL_READINESS_AUDIT",
+    "timestamp_utc": "2026-11-26T18:43:13.406977+00:00",
+    "shadow_mode": true,
+    "production_readiness_flags_unchanged": true,
+    "downstream_synthesis_readiness": "REVIEW_REQUIRED",
+    "authoritative_shadow_comparison": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+    "prior_readiness_verification": "reports/holdout_02_readiness_review/verification.json"
+  },
+  "source_and_input_integrity": {
+    "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+    "reports/holdout_02_window_gate_fix_codex_verify/verification.json": "A69DF4A0962AB7FEEFF862239732532DED059B92234FBE7D75E2D2EEA32A18F9",
+    "reports/holdout_02_readiness_review/verification.json": "D2D5B814682F02DA48823FF4F89DFF5BCBEF3D0D44B0F08424E5F1F9C47467D7",
+    "reports/holdout_02_readiness_review/summary.md": "5EE87CFA28D7E5B7AC0E9C1724A3FED72A0871F860AC3C395A865CEB8FC1F60C",
+    "input/holdout_plan_03.dxf": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "reports/holdout_plan_03_wall_network_completion.json": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "reports/holdout_plan_03_opening_clusters.json": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+    "reports/holdout_plan_03_opening_wall_associations.json": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334"
+  },
+  "physical_vs_virtual_reconciliation": {
+    "prior_shadow_r1_r2": {
+      "walls_count": 34,
+      "total_length_mm": 52472.5,
+      "unique_wall_primitives": 88,
+      "physical_connections": "0/68 (unresolved: 68)",
+      "virtual_attachments": "29/68 (unattached: 39)",
+      "corners_t_cross": [
+        10,
+        9,
+        0
+      ],
+      "virtual_edges_components": [
+        19,
+        15
+      ]
+    },
+    "current_shadow_r1_r2_r3": {
+      "walls_count": 35,
+      "total_length_mm": 53110.0,
+      "total_primitive_refs": 90,
+      "unique_wall_primitives": 90,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 70,
+        "physical_connected_components_count": 35,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 70,
+        "physical_total_endpoints_count": 70
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 21,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 21,
+        "edges_count": 21,
+        "connected_components_count": 14,
+        "isolated_wall_components_count": 4,
+        "corners_count": 11,
+        "t_junctions_count": 10,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 32,
+        "unresolved_endpoints_count": 38,
+        "total_endpoints_count": 70,
+        "overshoot_corner_reclassifications_count": 1
+      }
+    },
+    "physical_endpoints_attached": "0/70 (unresolved: 70)",
+    "virtual_endpoints_attached": "32/70 (unattached: 38)",
+    "virtual_connected_components": 14,
+    "exact_endpoint_set_delta": {
+      "prior_unattached_count": 39,
+      "current_unattached_count": 38,
+      "resolved_from_prior_set": [
+        {
+          "wall_id": "WALL-WALL-GEOM-782B091C",
+          "endpoint_role": "END",
+          "marker": "E34"
+        }
+      ],
+      "unexpected_newly_unattached_from_prior_set": [],
+      "equation": "39 prior unattached - 1 resolved (782B091C END / E34) + 2 new E34 physical ends - 2 virtual attachments on 2F50495F = 38 remaining unattached"
+    },
+    "e34_new_wall_accounting": {
+      "resolved_prior_endpoint": {
+        "marker": "E34",
+        "wall_id": "WALL-WALL-GEOM-782B091C",
+        "endpoint_role": "END"
+      },
+      "reconstructed_wall_id": "WALL-WALL-GEOM-2F50495F",
+      "primitive_handles": [
+        "AA",
+        "AC"
+      ],
+      "length_mm": 637.5,
+      "thickness_mm": 112.5,
+      "new_physical_endpoints_account": [
+        {
+          "wall_id": "WALL-WALL-GEOM-2F50495F",
+          "endpoint_role": "START",
+          "physical_status": "UNRESOLVED_ENDPOINT",
+          "virtual_status": "CONFIRMED",
+          "virtual_node_id": "VJ-NODE-010",
+          "junction_type": "CORNER_L",
+          "return_handles": [
+            "C1",
+            "C2"
+          ],
+          "connected_wall_id": "WALL-WALL-GEOM-782B091C"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-2F50495F",
+          "endpoint_role": "END",
+          "physical_status": "UNRESOLVED_ENDPOINT",
+          "virtual_status": "CONFIRMED",
+          "virtual_node_id": "VJ-NODE-021",
+          "junction_type": "T_JUNCTION",
+          "return_handles": [
+            "90",
+            "8F"
+          ],
+          "connected_wall_id": "WALL-WALL-GEOM-6CABDE16"
+        }
+      ],
+      "resulting_virtual_junctions": [
+        {
+          "node_id": "VJ-NODE-010",
+          "junction_type": "CORNER_L",
+          "coordinate": [
+            20547548.2,
+            -383648.2
+          ],
+          "participating_wall_ids": [
+            "WALL-WALL-GEOM-2F50495F",
+            "WALL-WALL-GEOM-782B091C"
+          ],
+          "participating_primitive_handles": [
+            "1BC",
+            "1BE",
+            "1BF",
+            "AA",
+            "AC",
+            "C1",
+            "C2"
+          ],
+          "attachment_records": [
+            {
+              "wall_id": "WALL-WALL-GEOM-2F50495F",
+              "attachment_role": "START_ENDPOINT",
+              "endpoint_coordinate": [
+                20547548.2,
+                -383704.5
+              ],
+              "endpoint_extension_distance_mm": 56.3,
+              "evidence": {
+                "hypothesis_id": "HYP-EE-2295",
+                "pairing_type": "ENDPOINT_ENDPOINT"
+              },
+              "confidence": "CONFIRMED"
+            },
+            {
+              "wall_id": "WALL-WALL-GEOM-782B091C",
+              "attachment_role": "END_ENDPOINT",
+              "endpoint_coordinate": [
+                20547492.0,
+                -383648.2
+              ],
+              "endpoint_extension_distance_mm": 56.2,
+              "evidence": {
+                "hypothesis_id": "HYP-EE-2295",
+                "pairing_type": "ENDPOINT_ENDPOINT"
+              },
+              "confidence": "CONFIRMED"
+            }
+          ]
+        },
+        {
+          "node_id": "VJ-NODE-021",
+          "junction_type": "T_JUNCTION",
+          "coordinate": [
+            20547548.2,
+            -384398.2
+          ],
+          "participating_wall_ids": [
+            "WALL-WALL-GEOM-2F50495F",
+            "WALL-WALL-GEOM-6CABDE16"
+          ],
+          "participating_primitive_handles": [
+            "8F",
+            "90",
+            "91",
+            "AA",
+            "AC"
+          ],
+          "attachment_records": [
+            {
+              "wall_id": "WALL-WALL-GEOM-2F50495F",
+              "attachment_role": "END_ENDPOINT",
+              "endpoint_coordinate": [
+                20547548.2,
+                -384342.0
+              ],
+              "endpoint_extension_distance_mm": 56.2,
+              "evidence": {
+                "hypothesis_id": "HYP-ES-4751",
+                "pairing_type": "ENDPOINT_SEGMENT",
+                "role": "STEM"
+              },
+              "confidence": "CONFIRMED"
+            },
+            {
+              "wall_id": "WALL-WALL-GEOM-6CABDE16",
+              "attachment_role": "SEGMENT_INTERIOR",
+              "endpoint_coordinate": [
+                20547548.2,
+                -384398.2
+              ],
+              "endpoint_extension_distance_mm": 0.0,
+              "evidence": {
+                "hypothesis_id": "HYP-ES-4751",
+                "pairing_type": "ENDPOINT_SEGMENT",
+                "role": "THROUGH"
+              },
+              "confidence": "CONFIRMED"
+            }
+          ]
+        }
+      ]
+    },
+    "e16_e22_preservation": {
+      "preserved_unresolved_endpoints": [
+        [
+          "WALL-WALL-GEOM-423565B4",
+          "START"
+        ],
+        [
+          "WALL-WALL-GEOM-4181C0FB",
+          "END"
+        ]
+      ],
+      "both_present_in_current_38": true,
+      "ff_owned_in_walls": false
+    }
+  },
+  "remaining_38_endpoint_dispositions": {
+    "category_totals": {
+      "protected opening boundary": 32,
+      "source-backed intentional end": 1,
+      "unresolved evidence": 5
+    },
+    "total": 38,
+    "four_two_flank_window_gap_corroboration": {
+      "creates_wall_or_graph_edge": false,
+      "single_host_associations_modified": false,
+      "accepted_window_ids": [
+        "OBJ-WINDOW-GEOM-10D7B59F",
+        "OBJ-WINDOW-GEOM-709122E9",
+        "OBJ-WINDOW-GEOM-7952E1A3",
+        "OBJ-WINDOW-GEOM-AFE6CD09"
+      ],
+      "corroborated_protected_boundary_endpoints": [
+        {
+          "marker": "E11",
+          "wall_id": "WALL-WALL-GEOM-123E3377",
+          "endpoint_role": "END",
+          "window_id": "OBJ-WINDOW-GEOM-10D7B59F"
+        },
+        {
+          "marker": "E13",
+          "wall_id": "WALL-WALL-GEOM-23602D5F",
+          "endpoint_role": "START",
+          "window_id": "OBJ-WINDOW-GEOM-7952E1A3"
+        },
+        {
+          "marker": "E14",
+          "wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "endpoint_role": "END",
+          "window_id": "OBJ-WINDOW-GEOM-AFE6CD09"
+        },
+        {
+          "marker": "NEW-E25-H1",
+          "wall_id": "WALL-WALL-GEOM-35D1B693",
+          "endpoint_role": "START",
+          "window_id": "OBJ-WINDOW-GEOM-10D7B59F"
+        },
+        {
+          "marker": "NEW-E28-H1",
+          "wall_id": "WALL-WALL-GEOM-354B21E2",
+          "endpoint_role": "START",
+          "window_id": "OBJ-WINDOW-GEOM-7952E1A3"
+        },
+        {
+          "marker": "NEW-E28-H2",
+          "wall_id": "WALL-WALL-GEOM-354B21E2",
+          "endpoint_role": "END",
+          "window_id": "OBJ-WINDOW-GEOM-AFE6CD09"
+        },
+        {
+          "marker": "NEW-E29-H2",
+          "wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "endpoint_role": "END",
+          "window_id": "OBJ-WINDOW-GEOM-709122E9"
+        },
+        {
+          "marker": "NEW-E32-H1",
+          "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+          "endpoint_role": "START",
+          "window_id": "OBJ-WINDOW-GEOM-709122E9"
+        }
+      ],
+      "note": "Each of the 4 accepted two-flank shadow window annotations independently corroborates that its pair of protected-opening-boundary jamb endpoints forms a valid two-sided window opening gap without creating any wall or graph edge or altering AMBIGUOUS_HOST / null single host."
+    },
+    "records": [
+      {
+        "marker": "E01",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-E6C6E471",
+        "endpoint_role": "END",
+        "coordinate": [
+          20543842.0,
+          -388498.75
+        ],
+        "end_cap_handles": [
+          "1E1"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-69B6B179",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 52.5,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E02",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -392257.5
+        ],
+        "end_cap_handles": [
+          "176"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E03",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.75,
+          -393162.0
+        ],
+        "end_cap_handles": [
+          "177"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E04",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-FBF175A4",
+        "endpoint_role": "START",
+        "coordinate": [
+          20548754.5,
+          -388510.75
+        ],
+        "end_cap_handles": [
+          "24D"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-216C7A8A",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 176.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E05",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-91D75C47",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547291.0,
+          -395235.75
+        ],
+        "end_cap_handles": [
+          "1B3"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-6264E427",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 175.9,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E06",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-91D75C47",
+        "endpoint_role": "END",
+        "coordinate": [
+          20548022.0,
+          -395235.75
+        ],
+        "end_cap_handles": [
+          "1B6"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E07",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-91D0A883",
+        "endpoint_role": "START",
+        "coordinate": [
+          20542835.75,
+          -385967.0
+        ],
+        "end_cap_handles": [
+          "2DE"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-27DC1DCA",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 52.9,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E08",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-91D0A883",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.75,
+          -386630.5
+        ],
+        "end_cap_handles": [
+          "16B"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-A0C09B7C",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E09",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -386130.5
+        ],
+        "end_cap_handles": [
+          "16E"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E10",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.75,
+          -386753.0
+        ],
+        "end_cap_handles": [
+          "16F"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E11",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-123E3377",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.75,
+          -380418.0
+        ],
+        "end_cap_handles": [
+          "15C"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E12",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.75,
+          -380418.0
+        ],
+        "end_cap_handles": [
+          "15E"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E13",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-23602D5F",
+        "endpoint_role": "START",
+        "coordinate": [
+          20548479.0,
+          -379073.25
+        ],
+        "end_cap_handles": [
+          "154"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E14",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-EF5B561F",
+        "endpoint_role": "END",
+        "coordinate": [
+          20543895.5,
+          -379073.25
+        ],
+        "end_cap_handles": [
+          "151"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E15",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -394362.0
+        ],
+        "end_cap_handles": [
+          "178"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E17",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-FA351FBF",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549222.0,
+          -395235.75
+        ],
+        "end_cap_handles": [
+          "1B7"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E18",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-732AF5C2",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.75,
+          -389358.0
+        ],
+        "end_cap_handles": [
+          "301"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E19",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-E559F80D",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -387953.0
+        ],
+        "end_cap_handles": [
+          "170"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E23",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-C20F0932",
+        "endpoint_role": "START",
+        "coordinate": [
+          20544948.25,
+          -386015.0
+        ],
+        "end_cap_handles": [
+          "19B"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-CF82FF57",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 53.2,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E24",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-C20F0932",
+        "endpoint_role": "END",
+        "coordinate": [
+          20544948.25,
+          -383216.5
+        ],
+        "end_cap_handles": [
+          "256"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 863.5,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E27",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+        "endpoint_role": "END",
+        "coordinate": [
+          20544892.0,
+          -382260.2
+        ],
+        "end_cap_handles": [
+          "251"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 93.6,
+        "nearest_opening_bbox_distance_mm": 56.3,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E31",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-68DE941F",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547492.0,
+          -382785.8
+        ],
+        "end_cap_handles": [
+          "AB"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 707.2,
+        "nearest_opening_bbox_distance_mm": 3.7,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "NEW-E25-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "endpoint_role": "START",
+        "coordinate": [
+          20542835.8,
+          -381614.0
+        ],
+        "end_cap_handles": [
+          "15D"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E25-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.8,
+          -383902.0
+        ],
+        "end_cap_handles": [
+          "166"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E28-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547279.0,
+          -379073.2
+        ],
+        "end_cap_handles": [
+          "153"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E28-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "endpoint_role": "END",
+        "coordinate": [
+          20545095.5,
+          -379073.2
+        ],
+        "end_cap_handles": [
+          "152"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E29-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.8,
+          -384930.5
+        ],
+        "end_cap_handles": [
+          "16D"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E29-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.8,
+          -383885.5
+        ],
+        "end_cap_handles": [
+          "168"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E30-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.8,
+          -391057.5
+        ],
+        "end_cap_handles": [
+          "175"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E30-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.8,
+          -389607.5
+        ],
+        "end_cap_handles": [
+          "16A"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-61774476",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E32-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.8,
+          -383285.5
+        ],
+        "end_cap_handles": [
+          "167"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": true,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "NEW-E32-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.8,
+          -381618.0
+        ],
+        "end_cap_handles": [
+          "15F"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "primary_disposition": "protected opening boundary",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E33",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-782B091C",
+        "endpoint_role": "START",
+        "coordinate": [
+          20545992.0,
+          -383648.2
+        ],
+        "end_cap_handles": [
+          "289"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 549.9,
+        "nearest_opening_bbox_distance_mm": 512.5,
+        "primary_disposition": "source-backed intentional end",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": false
+      },
+      {
+        "marker": "E16",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-423565B4",
+        "endpoint_role": "START",
+        "coordinate": [
+          20544948.25,
+          -393292.0
+        ],
+        "end_cap_handles": [
+          "225"
+        ],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 1217.8,
+        "nearest_opening_bbox_distance_mm": 1013.2,
+        "primary_disposition": "unresolved evidence",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E20",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-72889112",
+        "endpoint_role": "START",
+        "coordinate": [
+          20542835.75,
+          -390285.5
+        ],
+        "end_cap_handles": [],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 327.5,
+        "nearest_opening_bbox_distance_mm": 327.5,
+        "primary_disposition": "unresolved evidence",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "MEDIUM",
+        "action_required": true
+      },
+      {
+        "marker": "E21",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-BBE37633",
+        "endpoint_role": "START",
+        "coordinate": [
+          20544204.5,
+          -393923.75
+        ],
+        "end_cap_handles": [],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 248.8,
+        "nearest_opening_bbox_distance_mm": 56.2,
+        "primary_disposition": "unresolved evidence",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "MEDIUM",
+        "action_required": true
+      },
+      {
+        "marker": "E22",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-4181C0FB",
+        "endpoint_role": "END",
+        "coordinate": [
+          20544948.25,
+          -391443.0
+        ],
+        "end_cap_handles": [
+          "223"
+        ],
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-B87BE43E",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 2112.5,
+        "nearest_opening_bbox_distance_mm": 2056.2,
+        "primary_disposition": "unresolved evidence",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "HIGH",
+        "action_required": true
+      },
+      {
+        "marker": "E35",
+        "origin": "RETAINED_ORIGINAL_END",
+        "wall_id": "WALL-WALL-GEOM-6049A2A4",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547748.2,
+          -388567.0
+        ],
+        "end_cap_handles": [],
+        "nearest_opening_id": "OBJ-DOOR-GEOM-A5A1281C",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 307.3,
+        "nearest_opening_bbox_distance_mm": 256.2,
+        "primary_disposition": "unresolved evidence",
+        "corroborated_by_two_flank_window_gap_shadow": false,
+        "confidence": "MEDIUM",
+        "action_required": true
+      }
+    ]
+  },
+  "unresolved_evidence_reexamination": [
+    {
+      "markers": [
+        "E16",
+        "E22"
+      ],
+      "wall_endpoints": [
+        {
+          "wall_id": "WALL-WALL-GEOM-423565B4",
+          "endpoint_role": "START",
+          "coordinate": [
+            20544948.25,
+            -393292.0
+          ],
+          "cap_handle": "225",
+          "owned_handles": [
+            "FC",
+            "14F"
+          ]
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-4181C0FB",
+          "endpoint_role": "END",
+          "coordinate": [
+            20544948.25,
+            -391443.0
+          ],
+          "cap_handle": "223",
+          "owned_handles": [
+            "222",
+            "224"
+          ]
+        }
+      ],
+      "source_face_handles": [
+        "FF"
+      ],
+      "source_face_extent_mm": 1849.0,
+      "source_face_offset_mm": 0.25,
+      "paired_opposite_face_present": false,
+      "ownership_by_ff": [],
+      "candidate_rejection_evidence": [
+        "PROP-WALL-0040 (REJECTED_PRIMITIVE_CONFLICT)",
+        "PROP-WALL-0058 (REJECTED_PRIMITIVE_CONFLICT)",
+        "PROP-WALL-0134/0135 (REJECTED_GEOMETRIC_MISMATCH)"
+      ],
+      "nearest_aperture_clearance_mm": {
+        "E16_to_DOOR_9D7CB3FA_ap": 1217.83,
+        "E16_to_DOOR_9D7CB3FA_bbox": 1047.76,
+        "E22_to_WIN_B87BE43E_ap": 2112.5,
+        "E22_to_WIN_B87BE43E_bbox": 2056.25
+      },
+      "disposition": "PRESERVED_UNSUPPORTED_SPAN",
+      "defect_in_scope": false,
+      "rationale": "Explicitly capped opposite ends along single unassigned line FF with zero paired parallel face; endpoint count must never justify synthesizing an unbacked span."
+    },
+    {
+      "markers": [
+        "E20"
+      ],
+      "wall_endpoints": [
+        {
+          "wall_id": "WALL-WALL-GEOM-72889112",
+          "endpoint_role": "START",
+          "coordinate": [
+            20542835.75,
+            -390285.5
+          ],
+          "cap_handle": null,
+          "owned_handles": [
+            "7E",
+            "86"
+          ]
+        }
+      ],
+      "source_face_handles": [
+        "7F (unassigned, 1148.5mm)",
+        "86 (owned by 72889112, 1148.5mm)",
+        "300 (north cap, 112.5mm)",
+        "173 (south cap, 112.5mm)"
+      ],
+      "paired_face_extent_mm": {
+        "full_overlap": 1148.5,
+        "assigned_72889112": 469.5,
+        "unreconstructed_north_wing": 327.5,
+        "unreconstructed_south_wing": 351.5,
+        "spacing_mm": 112.5
+      },
+      "ownership_status": "7F unassigned; 86 owned by 72889112",
+      "candidate_rejection_evidence": [
+        "PROP-WALL-0002 (REJECTED_PRIMITIVE_CONFLICT: 16050mm full west chain sharing owned 78/7B/7D/7E/82/84/85/86)",
+        "Skipped by PerimeterHost (no T-mouth) and LocalInterior (strict unassigned-both-faces exclusivity)"
+      ],
+      "nearest_aperture_clearance_mm": {
+        "north_wing_to_WIN_4FA42B65_ap": 0.0,
+        "north_wing_to_WIN_4FA42B65_bbox": 4.01,
+        "south_wing_to_WIN_B87BE43E_ap": 0.0,
+        "south_wing_to_WIN_B87BE43E_bbox": 0.25
+      },
+      "disposition": "GENUINE_SHARED_FACE_CONTINUATION_DEFECT_OUT_OF_AUTO_FIX",
+      "defect_in_scope": true,
+      "minimal_experiment_spec": "Opt-in shadow partial-overlap continuation along already-owned outer face (86) paired with unassigned opposite face (7F) up to CAD transverse caps (300 north / 173 south), requiring zero aperture intrusion and exclusive ownership of unowned 7F. Moves E20 north to 4FA42B65 protected window boundary (0 net unattached endpoint reduction at E20) and requires explicit downstream two-flank review for 4FA42B65 and B87BE43E."
+    },
+    {
+      "markers": [
+        "E21"
+      ],
+      "wall_endpoints": [
+        {
+          "wall_id": "WALL-WALL-GEOM-BBE37633",
+          "endpoint_role": "START",
+          "coordinate": [
+            20544204.5,
+            -393923.75
+          ],
+          "cap_handle": null,
+          "owned_handles": [
+            "DF",
+            "E1"
+          ]
+        }
+      ],
+      "source_face_handles": [
+        "DF (owned by BBE37633, 2000.0mm)",
+        "E0 (unassigned, 1200.0mm)",
+        "202 (unassigned behind door jamb, 112.5mm)",
+        "80 (unassigned west vertical, 1561.0mm)",
+        "87 (unassigned west vertical, 1981.0mm)"
+      ],
+      "paired_face_extent_mm": {
+        "DF_E0_west_continuation": 1312.5,
+        "80_87_west_vertical_overlap": 1561.0,
+        "spacing_mm": 112.5
+      },
+      "ownership_status": "DF owned by BBE37633; E0/202/80/87 unassigned",
+      "candidate_rejection_evidence": [
+        "PROP-WALL-0123 (REJECTED_PRIMITIVE_CONFLICT: DF/E1 owned)",
+        "PROP-WALL-0002 (REJECTED_PRIMITIVE_CONFLICT: 80/87 lumped into 16050mm chain)"
+      ],
+      "nearest_aperture_clearance_mm": {
+        "DF_E0_box_to_DOOR_9D7CB3FA_bbox": 0.0,
+        "DF_E0_box_to_DOOR_9D7CB3FA_ap": 50.0,
+        "DF_E0_cl_to_DOOR_9D7CB3FA_ap": 106.25,
+        "80_87_cl_to_WIN_B87BE43E_ap": 0.0,
+        "80_87_cl_to_WIN_EC862C6C_ap": 416.0
+      },
+      "disposition": "UNRESOLVED_EVIDENCE_BEHIND_DOOR_AND_SW_CORNER",
+      "defect_in_scope": false,
+      "uncertainty_note": "West continuation of BBE37633 (DF+E0 across 202) shares owned DF and runs behind DOORS jamb handles 1F2/1F3/1F4/1F5 of OBJ-DOOR-GEOM-9D7CB3FA (0.0mm bbox, 50.0mm box / 106.25mm centerline to aperture), while (80, 87) terminates at unanchored SW corner and B87BE43E. Requires behind-door framing and SW corner policy decision."
+    },
+    {
+      "markers": [
+        "E35"
+      ],
+      "wall_endpoints": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6049A2A4",
+          "endpoint_role": "START",
+          "coordinate": [
+            20547748.2,
+            -388567.0
+          ],
+          "cap_handle": null,
+          "owned_handles": [
+            "D5",
+            "D7"
+          ]
+        }
+      ],
+      "source_face_handles": [
+        "C9 (unassigned north face, 512.5mm)",
+        "CD (west south stub, 200.0mm)",
+        "CE (east south stub, 200.0mm)",
+        "228/D6 (duplicate west caps, 112.5mm)",
+        "24E (east cap, 112.5mm)"
+      ],
+      "paired_face_extent_mm": {
+        "C9_length": 512.5,
+        "CD_CE_combined": 400.0,
+        "mouth_gap_between_CD_CE": 112.5,
+        "spacing_mm": 112.5
+      },
+      "ownership_status": "C9/CD/CE/228/D6/24E unassigned; D5/D7 owned by 6049A2A4",
+      "candidate_rejection_evidence": [
+        "PerimeterHost: UNCERTAIN_NON_PERIMETER_INTERIOR",
+        "LocalInterior: split south stubs (39% single-face overlap) + duplicate 228/D6 handle + dual-door abutment",
+        "PROP-WALL-0090 (REJECTED_PRIMITIVE_CONFLICT: lumped with C7/CA/CB/CF)"
+      ],
+      "nearest_aperture_clearance_mm": {
+        "west_to_DOOR_A5A1281C_bbox": 0.0,
+        "west_box_to_DOOR_A5A1281C_ap": 36.0,
+        "west_cl_to_DOOR_A5A1281C_ap": 52.89,
+        "east_to_DOOR_216C7A8A_bbox": 0.0,
+        "east_box_to_DOOR_216C7A8A_ap": 36.0,
+        "east_cl_to_DOOR_216C7A8A_ap": 52.53
+      },
+      "disposition": "UNRESOLVED_EVIDENCE_DUAL_DOOR_HEADER_UNCERTAIN",
+      "defect_in_scope": false,
+      "uncertainty_note": "512.5mm interior T-header bounded on both ends by protected doorframes A5A1281C and 216C7A8A (0.0mm bbox, 36.0mm box to aperture) with duplicate west cap 228/D6. Reconstructing resolves E35 (-1) while adding +2 unattached door-jamb ends (net +1 unattached); not an auto-repair defect."
+    }
+  ],
+  "opening_transition_reconciliation": {
+    "immutable_28_baseline_preserved": {
+      "path": "reports/holdout_plan_03_opening_wall_associations.json",
+      "sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "total_openings": 28,
+      "status_counts": {
+        "REJECTED_OPENING_REVIEW": 1,
+        "PROVISIONAL_HOST": 10,
+        "UNHOSTED_NETWORK_COVERAGE": 6,
+        "REJECTED_GEOMETRIC_MISMATCH": 10,
+        "AMBIGUOUS_HOST": 1
+      }
+    },
+    "preserved_provisional_gaps_unchanged": [
+      "GAP-EXP-018",
+      "GAP-EXP-025"
+    ],
+    "derived_stage_status_counts": {
+      "pre_completion_baseline": {
+        "PROVISIONAL_HOST": 10,
+        "REJECTED_GEOMETRIC_MISMATCH": 10,
+        "REJECTED_OPENING_REVIEW": 1,
+        "UNHOSTED_NETWORK_COVERAGE": 6,
+        "AMBIGUOUS_HOST": 1
+      },
+      "frozen_post_completion_no_gaps": {
+        "PROVISIONAL_HOST": 13,
+        "REJECTED_GEOMETRIC_MISMATCH": 11,
+        "REJECTED_OPENING_REVIEW": 1,
+        "AMBIGUOUS_HOST": 1,
+        "UNHOSTED_NETWORK_COVERAGE": 2
+      },
+      "frozen_post_gap_diagnostic": {
+        "PROVISIONAL_HOST": 13,
+        "REJECTED_GEOMETRIC_MISMATCH": 11,
+        "REJECTED_OPENING_REVIEW": 1,
+        "AMBIGUOUS_HOST": 1,
+        "UNHOSTED_NETWORK_COVERAGE": 2
+      },
+      "prior_shadow_r1_r2": {
+        "PROVISIONAL_HOST": 14,
+        "REJECTED_GEOMETRIC_MISMATCH": 7,
+        "REJECTED_OPENING_REVIEW": 1,
+        "AMBIGUOUS_HOST": 5,
+        "UNHOSTED_NETWORK_COVERAGE": 1
+      },
+      "current_shadow_r1_r2_r3": {
+        "PROVISIONAL_HOST": 15,
+        "REJECTED_GEOMETRIC_MISMATCH": 6,
+        "REJECTED_OPENING_REVIEW": 1,
+        "AMBIGUOUS_HOST": 5,
+        "UNHOSTED_NETWORK_COVERAGE": 1
+      }
+    },
+    "earlier_claim_corrections": [
+      {
+        "subject": "R3 local interior pier effect on OBJ-DOOR-GEOM-B286295C",
+        "prior_r1_r2_counts": {
+          "PROVISIONAL_HOST": 14,
+          "REJECTED_GEOMETRIC_MISMATCH": 7,
+          "REJECTED_OPENING_REVIEW": 1,
+          "AMBIGUOUS_HOST": 5,
+          "UNHOSTED_NETWORK_COVERAGE": 1
+        },
+        "current_r1_r2_r3_counts": {
+          "PROVISIONAL_HOST": 15,
+          "REJECTED_GEOMETRIC_MISMATCH": 6,
+          "REJECTED_OPENING_REVIEW": 1,
+          "AMBIGUOUS_HOST": 5,
+          "UNHOSTED_NETWORK_COVERAGE": 1
+        },
+        "correction_detail": "Adding E34 (WALL-WALL-GEOM-2F50495F) transitioned OBJ-DOOR-GEOM-B286295C from REJECTED_GEOMETRIC_MISMATCH (in frozen & R1+R2) to PROVISIONAL_HOST(WALL-WALL-GEOM-2F50495F) (score=0.51, margin=0.018 over 68DE941F, Unresolved cross-assembly collision partner dispute), shifting PROVISIONAL_HOST 14 -> 15 and REJECTED_GEOMETRIC_MISMATCH 7 -> 6."
+      },
+      {
+        "subject": "Audit of the 4 newly PROVISIONAL_HOST windows in R2/R3 vs frozen completion",
+        "newly_provisional_window_ids": [
+          "OBJ-WINDOW-GEOM-05E20792",
+          "OBJ-WINDOW-GEOM-61774476",
+          "OBJ-WINDOW-GEOM-8C98AF93",
+          "OBJ-WINDOW-GEOM-F5C2DE6F"
+        ],
+        "correction_detail": "Only 2 of the 4 newly PROVISIONAL_HOST windows (61774476 and 8C98AF93) are genuinely one-sided under calibrated bracketing (backed on the other side by unreconstructed CAD pairs: shared-face 32D/9C for 61774476; LWPOLYLINE 32A/329 for 8C98AF93). The other 2 (05E20792 and F5C2DE6F) PASS calibrated two-sided bracketing cleanly (max_overlap=4.0mm <= 5.0mm) and only collapsed to PROVISIONAL_HOST because the 600.0mm longitudinal offset cutoff accepts 598.0mm (with 4mm pier overlap) while rejecting 602.0mm on the opposite 0.0mm-gap jamb. Thus 6 total windows (4 AMBIGUOUS_HOST + 2 cutoff-affected PROVISIONAL_HOST) actually have two-sided gap evidence, and 0 of the 4 newly provisional windows are unique-host eligible."
+      }
+    ],
+    "newly_provisional_and_door_audit": [
+      {
+        "opening_id": "OBJ-DOOR-GEOM-B286295C",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "1DA",
+          "1DB",
+          "1D0",
+          "1D2",
+          "1D3",
+          "1D4",
+          "1D5",
+          "1D6",
+          "1D7",
+          "1D8",
+          "1D9",
+          "1DC",
+          "1DD",
+          "1DE",
+          "1DF",
+          "1E0"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2F50495F"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": true,
+        "winning_candidate_id": "WALL-WALL-GEOM-2F50495F",
+        "winning_candidate_score": 0.51,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-68DE941F",
+        "runner_up_candidate_score": 0.492,
+        "score_margin": 0.018,
+        "status_selection_reason": "Unresolved cross-assembly collision partner dispute; association accepted provisionally",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "188",
+          "189",
+          "18A"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-3A3FD284"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-3A3FD284"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm before_start); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-F923B338",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "160",
+          "161",
+          "162"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-123E3377"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-123E3377"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-123E3377"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-35D1B693",
+        "runner_up_candidate_score": 0.751,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-123E3377 (score 0.75) and WALL-WALL-GEOM-35D1B693 (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-35D1B693",
+          "before_dist_mm": 4.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-123E3377",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-61774476",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "194",
+          "195",
+          "196"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-887C937C",
+        "winning_candidate_score": 0.874,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.124,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (302.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": "WALL-WALL-GEOM-887C937C",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "197",
+          "198",
+          "199"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+        "winning_candidate_score": 0.876,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+        "runner_up_candidate_score": 0.874,
+        "score_margin": 0.002,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-5C32BCF2 (score 0.88) and WALL-WALL-GEOM-3A3FD284 (score 0.87) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-5C32BCF2",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "opening_type": "WINDOW",
+        "width_mm": 1200.0,
+        "primitive_handles": [
+          "159",
+          "15A",
+          "15B"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-23602D5F"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-23602D5F"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-23602D5F"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+        "winning_candidate_score": 0.75,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-23602D5F (score 0.75) and WALL-WALL-GEOM-354B21E2 (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-354B21E2",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-23602D5F",
+          "after_dist_mm": 0.0,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "18B",
+          "18C",
+          "18D"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-35D1B693"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-35D1B693"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-35D1B693",
+        "winning_candidate_score": 0.876,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-865BFF69",
+        "runner_up_candidate_score": 0.377,
+        "score_margin": 0.499,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (298.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": "WALL-WALL-GEOM-35D1B693",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "opening_type": "WINDOW",
+        "width_mm": 1200.0,
+        "primitive_handles": [
+          "155",
+          "157",
+          "158"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-EF5B561F"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-EF5B561F"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-EF5B561F"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+        "winning_candidate_score": 0.75,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-EF5B561F (score 0.75) and WALL-WALL-GEOM-354B21E2 (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-354B21E2",
+          "after_dist_mm": 0.0,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "182",
+          "183",
+          "184"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-887C937C",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm before_start); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-887C937C",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      }
+    ],
+    "all_28_opening_transitions": [
+      {
+        "opening_id": "OBJ-DOOR-GEOM-216C7A8A",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "246",
+          "247",
+          "23C",
+          "23E",
+          "23F",
+          "240",
+          "241",
+          "242",
+          "243",
+          "244",
+          "245",
+          "248",
+          "249",
+          "24A",
+          "24B",
+          "24C"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-FBF175A4"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-FBF175A4"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-FBF175A4"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-FBF175A4"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-FBF175A4"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-FBF175A4",
+        "winning_candidate_score": 0.557,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-6049A2A4",
+        "runner_up_candidate_score": 0.438,
+        "score_margin": 0.119,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (382.0mm before_start); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-27DC1DCA",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "299",
+          "28F",
+          "291",
+          "292",
+          "293",
+          "294",
+          "295",
+          "296",
+          "297",
+          "298",
+          "29A",
+          "29B",
+          "2DD"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-91D0A883",
+        "winning_candidate_score": 0.621,
+        "runner_up_candidate_id": null,
+        "runner_up_candidate_score": null,
+        "score_margin": null,
+        "status_selection_reason": "Nearest wall WALL-WALL-GEOM-91D0A883 nearby but rejected: Normal distance outside wall corridor (448.8mm > corridor)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "260",
+          "258",
+          "259",
+          "25A",
+          "25B",
+          "25C",
+          "25D",
+          "25E",
+          "25F",
+          "261",
+          "262",
+          "263",
+          "264",
+          "265",
+          "266",
+          "268"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-8D3F41E6"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-8D3F41E6"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-8D3F41E6"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-8D3F41E6"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-8D3F41E6",
+        "winning_candidate_score": 0.71,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-865BFF69",
+        "runner_up_candidate_score": 0.618,
+        "score_margin": 0.092,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (392.5mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-5DD0CD64",
+        "opening_type": "DOOR",
+        "width_mm": 389.4,
+        "primitive_handles": [
+          "19C",
+          "1A0",
+          "1A2",
+          "1A6",
+          "1AA",
+          "1AC",
+          "1AE"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_OPENING_REVIEW",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_OPENING_REVIEW",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_OPENING_REVIEW",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_OPENING_REVIEW",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_OPENING_REVIEW",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": null,
+        "winning_candidate_score": null,
+        "runner_up_candidate_id": null,
+        "runner_up_candidate_score": null,
+        "score_margin": null,
+        "status_selection_reason": "Opening is in REVIEW confidence band; quarantined from host wall confirmation",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-6264E427",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "1A9",
+          "1A1",
+          "1A3",
+          "1A4",
+          "1A5",
+          "1A7",
+          "1A8",
+          "1AB",
+          "1AD",
+          "1AF",
+          "1B0",
+          "1B1"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D75C47"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D75C47"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D75C47"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D75C47"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D75C47"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-91D75C47",
+        "winning_candidate_score": 0.537,
+        "runner_up_candidate_id": null,
+        "runner_up_candidate_score": null,
+        "score_margin": null,
+        "status_selection_reason": "Unresolved cross-assembly collision partner dispute; association accepted provisionally",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-69B6B179",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "1EC",
+          "1E4",
+          "1E5",
+          "1E6",
+          "1E7",
+          "1E8",
+          "1E9",
+          "1EA",
+          "1EB",
+          "1ED",
+          "1EE",
+          "1EF",
+          "1F0",
+          "1F1"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-E6C6E471",
+        "winning_candidate_score": 0.621,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-732AF5C2",
+        "runner_up_candidate_score": 0.618,
+        "score_margin": 0.003,
+        "status_selection_reason": "Nearest wall WALL-WALL-GEOM-E6C6E471 nearby but rejected: Normal distance outside wall corridor (448.2mm > corridor)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "1FC",
+          "1FD",
+          "1F2",
+          "1F4",
+          "1F5",
+          "1F6",
+          "1F7",
+          "1F8",
+          "1F9",
+          "1FA",
+          "1FB",
+          "1FE",
+          "1FF",
+          "200",
+          "201"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-BBE37633",
+        "winning_candidate_score": 0.415,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-423565B4",
+        "runner_up_candidate_score": 0.232,
+        "score_margin": 0.183,
+        "status_selection_reason": "Nearest wall WALL-WALL-GEOM-BBE37633 nearby but rejected: Normal distance outside wall corridor (438.2mm > corridor)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-A5A1281C",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "233",
+          "229",
+          "22B",
+          "22C",
+          "22D",
+          "22E",
+          "22F",
+          "230",
+          "231",
+          "232",
+          "234",
+          "235",
+          "236",
+          "237",
+          "238"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-6049A2A4",
+        "winning_candidate_score": 0.523,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-FBF175A4",
+        "runner_up_candidate_score": 0.403,
+        "score_margin": 0.12,
+        "status_selection_reason": "Nearest wall WALL-WALL-GEOM-6049A2A4 nearby but rejected: Normal distance outside wall corridor (334.2mm > corridor)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-B286295C",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "1DA",
+          "1DB",
+          "1D0",
+          "1D2",
+          "1D3",
+          "1D4",
+          "1D5",
+          "1D6",
+          "1D7",
+          "1D8",
+          "1D9",
+          "1DC",
+          "1DD",
+          "1DE",
+          "1DF",
+          "1E0"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2F50495F"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": true,
+        "winning_candidate_id": "WALL-WALL-GEOM-2F50495F",
+        "winning_candidate_score": 0.51,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-68DE941F",
+        "runner_up_candidate_score": 0.492,
+        "score_margin": 0.018,
+        "status_selection_reason": "Unresolved cross-assembly collision partner dispute; association accepted provisionally",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-CF82FF57",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "20E",
+          "204",
+          "206",
+          "207",
+          "208",
+          "209",
+          "20A",
+          "20B",
+          "20C",
+          "20D",
+          "20F",
+          "210",
+          "211",
+          "212",
+          "213"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-C20F0932",
+        "winning_candidate_score": 0.621,
+        "runner_up_candidate_id": null,
+        "runner_up_candidate_score": null,
+        "score_margin": null,
+        "status_selection_reason": "Nearest wall WALL-WALL-GEOM-C20F0932 nearby but rejected: Normal distance outside wall corridor (448.8mm > corridor)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "1C9",
+          "1C0",
+          "1C1",
+          "1C2",
+          "1C3",
+          "1C4",
+          "1C5",
+          "1C6",
+          "1C7",
+          "1C8",
+          "1CA",
+          "1CB",
+          "1CC",
+          "1CD",
+          "1CE",
+          "1D1"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-782B091C"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-782B091C"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-782B091C"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-782B091C"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-782B091C",
+        "winning_candidate_score": 0.727,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-DE475995",
+        "runner_up_candidate_score": 0.45,
+        "score_margin": 0.277,
+        "status_selection_reason": "Unresolved cross-assembly collision partner dispute; association accepted provisionally",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-EFDD232D",
+        "opening_type": "DOOR",
+        "width_mm": 824.2,
+        "primitive_handles": [
+          "273",
+          "274",
+          "269",
+          "26B",
+          "26C",
+          "26D",
+          "26E",
+          "26F",
+          "270",
+          "271",
+          "272",
+          "275",
+          "276",
+          "277",
+          "278",
+          "279"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-865BFF69"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-865BFF69"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-865BFF69"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-865BFF69"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-865BFF69",
+        "winning_candidate_score": 0.716,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-35D1B693",
+        "runner_up_candidate_score": 0.438,
+        "score_margin": 0.278,
+        "status_selection_reason": "Wall assembly or topology incomplete; provisional association accepted",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "188",
+          "189",
+          "18A"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-3A3FD284"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-3A3FD284"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm before_start); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-F923B338",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "160",
+          "161",
+          "162"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-123E3377"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-123E3377"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-123E3377"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-35D1B693",
+        "runner_up_candidate_score": 0.751,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-123E3377 (score 0.75) and WALL-WALL-GEOM-35D1B693 (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-35D1B693",
+          "before_dist_mm": 4.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-123E3377",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "18E",
+          "18F",
+          "190"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-732AF5C2"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-732AF5C2"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-732AF5C2"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-732AF5C2"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-732AF5C2"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-732AF5C2",
+        "winning_candidate_score": 0.876,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-72889112",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.126,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (298.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": "WALL-WALL-GEOM-732AF5C2",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "opening_type": "WINDOW",
+        "width_mm": 1200.0,
+        "primitive_handles": [
+          "1B8",
+          "1B9",
+          "1BA"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-91D75C47",
+        "winning_candidate_score": 0.75,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-FA351FBF",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-91D75C47 (score 0.75) and WALL-WALL-GEOM-FA351FBF (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-91D75C47",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-FA351FBF",
+          "after_dist_mm": 0.0,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-61774476",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "194",
+          "195",
+          "196"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-887C937C",
+        "winning_candidate_score": 0.874,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.124,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (302.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": "WALL-WALL-GEOM-887C937C",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "197",
+          "198",
+          "199"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+        "winning_candidate_score": 0.876,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+        "runner_up_candidate_score": 0.874,
+        "score_margin": 0.002,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-5C32BCF2 (score 0.88) and WALL-WALL-GEOM-3A3FD284 (score 0.87) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-5C32BCF2",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "opening_type": "WINDOW",
+        "width_mm": 1200.0,
+        "primitive_handles": [
+          "159",
+          "15A",
+          "15B"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-23602D5F"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-23602D5F"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-23602D5F"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+        "winning_candidate_score": 0.75,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-23602D5F (score 0.75) and WALL-WALL-GEOM-354B21E2 (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-354B21E2",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-23602D5F",
+          "after_dist_mm": 0.0,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "163",
+          "164",
+          "165"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-C4BFABDA"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-C4BFABDA"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-C4BFABDA"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-C4BFABDA"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-C4BFABDA"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-C4BFABDA",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-5C32BCF2",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-C4BFABDA",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "18B",
+          "18C",
+          "18D"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-35D1B693"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-35D1B693"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-35D1B693",
+        "winning_candidate_score": 0.876,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-865BFF69",
+        "runner_up_candidate_score": 0.377,
+        "score_margin": 0.499,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (298.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": "WALL-WALL-GEOM-35D1B693",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-A0C09B7C",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "179",
+          "17A",
+          "17B"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D0A883"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D0A883"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D0A883"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D0A883"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-91D0A883"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-91D0A883",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-732AF5C2",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": "WALL-WALL-GEOM-91D0A883",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "opening_type": "WINDOW",
+        "width_mm": 1200.0,
+        "primitive_handles": [
+          "155",
+          "157",
+          "158"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-EF5B561F"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-EF5B561F"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-EF5B561F"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "AMBIGUOUS_HOST",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+        "winning_candidate_score": 0.75,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.0,
+        "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-EF5B561F (score 0.75) and WALL-WALL-GEOM-354B21E2 (score 0.75) with close score margin (0.00 <= 0.10)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-354B21E2",
+          "after_dist_mm": 0.0,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": true
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "17F",
+          "180",
+          "181"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2E745B7D"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2E745B7D"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2E745B7D"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2E745B7D"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-2E745B7D"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-39E5BDC6",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-39E5BDC6",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-B87BE43E",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "17C",
+          "17D",
+          "17E"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-72889112",
+        "winning_candidate_score": 0.75,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-E3266430",
+        "runner_up_candidate_score": 0.377,
+        "score_margin": 0.373,
+        "status_selection_reason": "Nearest wall WALL-WALL-GEOM-72889112 nearby but rejected: Longitudinal distance too far from wall endpoints (949.5mm > 600mm)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "185",
+          "186",
+          "187"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-F923B338"
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-F923B338"
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-F923B338"
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-F923B338"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-F923B338"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-E559F80D",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-F923B338",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-EC862C6C",
+        "opening_type": "WINDOW",
+        "width_mm": 604.0,
+        "primitive_handles": [
+          "191",
+          "192",
+          "193"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "UNHOSTED_NETWORK_COVERAGE",
+            "host_wall_id": null
+          }
+        },
+        "transitioned_vs_frozen_post_gap": false,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": null,
+        "winning_candidate_score": null,
+        "runner_up_candidate_id": null,
+        "runner_up_candidate_score": null,
+        "score_margin": null,
+        "status_selection_reason": "No reconstructed wall assemblies within search radius (1,500mm)",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": false,
+          "distinct_flanks": false,
+          "before_flank_wall_id": null,
+          "before_dist_mm": null,
+          "after_flank_wall_id": null,
+          "after_dist_mm": null,
+          "max_interior_overlap_mm": 0.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "opening_type": "WINDOW",
+        "width_mm": 1204.0,
+        "primitive_handles": [
+          "182",
+          "183",
+          "184"
+        ],
+        "stages": {
+          "pre_completion_baseline": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_completion_no_gaps": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "frozen_post_gap_diagnostic": {
+            "status": "REJECTED_GEOMETRIC_MISMATCH",
+            "host_wall_id": null
+          },
+          "prior_shadow_r1_r2": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          },
+          "current_shadow_r1_r2_r3": {
+            "status": "PROVISIONAL_HOST",
+            "host_wall_id": "WALL-WALL-GEOM-887C937C"
+          }
+        },
+        "transitioned_vs_frozen_post_gap": true,
+        "transitioned_r2_to_r3": false,
+        "winning_candidate_id": "WALL-WALL-GEOM-887C937C",
+        "winning_candidate_score": 0.751,
+        "runner_up_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "runner_up_candidate_score": 0.75,
+        "score_margin": 0.001,
+        "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm before_start); wall network segment terminates before opening center",
+        "non_circular_two_sided_bracketing": {
+          "bracketing_predicate_passed": true,
+          "distinct_flanks": true,
+          "before_flank_wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "before_dist_mm": 0.0,
+          "after_flank_wall_id": "WALL-WALL-GEOM-887C937C",
+          "after_dist_mm": 4.0,
+          "max_interior_overlap_mm": 4.0
+        },
+        "two_flank_window_gap_shadow_annotated": false
+      }
+    ]
+  },
+  "readiness_disposition": {
+    "verdict": "REVIEW_REQUIRED",
+    "production_gate_unchanged": true,
+    "further_auto_repair_in_scope": "NO_AUTOMATIC_REPAIR_IN_SCOPE; only an optional narrow shadow experiment exists for E20 shared-outer-face continuation (86/7F), while all remaining unresolved decisions are policy decisions.",
+    "genuine_unresolved_decisions": [
+      "1. Host-association & gap-synthesis policy across co-equal two-flank window piers (4 AMBIGUOUS_HOST windows + 2 600mm-cutoff-affected PROVISIONAL_HOST windows F5C2DE6F/05E20792; plus 2 legacy provisional gaps GAP-EXP-018/025).",
+      "2. Shared-face wall continuation policy (E20 along owned 86 + unassigned 7F; and north jamb 9C + 32D at 61774476) vs strict primitive exclusivity.",
+      "3. LWPOLYLINE decomposition & behind-door framing policy (SW corner 32A/329 at 8C98AF93; E21 DF/E0 behind DOOR 9D7CB3FA and west vertical 80/87).",
+      "4. Dual-door short interior header policy (E35 C9/CD/CE between A5A1281C and 216C7A8A) and door B286295C low-margin provisional collision dispute on E34 pier 2F50495F.",
+      "5. Physical-to-virtual junction promotion contract before downstream structural synthesis."
+    ]
+  }
+}

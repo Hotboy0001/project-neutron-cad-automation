@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "phase": "Phase 1.5E2B1: Frozen Holdout-01 Wall and Opening Discovery Evaluation",
+  "evaluation_timestamp": "2026-10-22T01:35:43.580284",
+  "execution_mode": "SHADOW_MODE_DIAGNOSTIC_EVALUATION",
+  "target_drawing": {
+    "filename": "holdout_plan_02.dxf",
+    "sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "file_size_bytes": 962982,
+    "dxf_version": "AC1032",
+    "detected_units": "millimetres"
+  },
+  "engine_snapshot_verification": {
+    "snapshot_artifact": "reports/holdout_plan_02_engine_snapshot_pre_synthesis.json",
+    "status": "VERIFIED_BIT_FOR_BIT_MATCH",
+    "total_production_files_checked": 36,
+    "production_files_matching": 36,
+    "production_files_mismatched": 0
+  },
+  "preflight_gate_verification": {
+    "preflight_artifact": "reports/holdout_plan_02_preflight_synthesis_ready.json",
+    "capability_classification": "SUPPORTED_WITH_LIMITATIONS",
+    "can_proceed_to_synthesis": true,
+    "safe_stop_triggered": false,
+    "normalization_strategy": "NOT_APPLIED_NUMERICALLY_SAFE",
+    "applied_during_synthesis": false,
+    "primary_architectural_extents": [
+      20521715.1,
+      -394687.4,
+      20537715.1,
+      -380687.4
+    ],
+    "primary_dimensions_mm": [
+      16000.0,
+      14000.0
+    ]
+  },
+  "ordinary_validation_baseline": {
+    "producing_command": "validate",
+    "artifacts": {
+      "json": "reports/holdout_plan_02_validation.json",
+      "html": "reports/holdout_plan_02_validation.html"
+    },
+    "overall_status": "FAIL",
+    "validation_score": 0.0,
+    "entity_accounting": {
+      "counted_entity_total": 774,
+      "reported_entity_total": 774,
+      "difference": 0,
+      "status": "BALANCED"
+    },
+    "semantic_entity_counts": {
+      "wall_count": 0,
+      "door_count": 265,
+      "window_count": 170,
+      "unknown_entity_count": 303
+    },
+    "issue_counts": {
+      "total": 1055,
+      "errors": 84,
+      "warnings": 970,
+      "info": 1
+    },
+    "semantic_inflation_assessment": "Naive layer-mapping falsely classified all 265 primitives on DOORS as doors, all 170 primitives on WINDOWS as windows, and 0 walls on layer 0 (303 lines classified as unknown). Confirms that uncorrected ordinary validation requires semantic reconstruction."
+  },
+  "wall_candidate_discovery_evaluation": {
+    "producing_command": "discover-walls",
+    "artifacts": {
+      "json": "reports/holdout_plan_02_wall_candidates.json",
+      "overview_svg": "reports/holdout_plan_02_wall_candidates.svg",
+      "high_svg": "reports/holdout_plan_02_wall_candidates_high.svg",
+      "high_medium_svg": "reports/holdout_plan_02_wall_candidates_high_medium.svg",
+      "rejected_svg": "reports/holdout_plan_02_wall_candidates_rejected.svg",
+      "labeled_svg": "reports/holdout_plan_02_wall_candidates_labeled.svg"
+    },
+    "linear_primitives": {
+      "eligible_primitives": 714,
+      "excluded_primitives": 60,
+      "exclusion_reasons": {
+        "ARC": 22,
+        "TEXT": 22,
+        "DIMENSION": 14,
+        "ZERO_LENGTH_OR_DEGENERATE_LINE": 2
+      }
+    },
+    "candidates": {
+      "total_candidates": 878,
+      "counts_by_confidence_band": {
+        "HIGH": 29,
+        "HIGH_AMBIGUOUS": 12,
+        "MEDIUM": 65,
+        "LOW": 772
+      },
+      "unique_primitives_in_high": 58,
+      "high_length_range_mm": [
+        533.5,
+        4375.0
+      ],
+      "high_span_ratio_range": [
+        2.37,
+        24.67
+      ],
+      "primitive_multiplicity_max": 1,
+      "primitives_in_multiple_high": 0
+    },
+    "layer_combination_breakdown": {
+      "0+DOORS": 306,
+      "0": 201,
+      "DOORS": 191,
+      "WINDOWS": 153,
+      "DOORS+WINDOWS": 14,
+      "0+WINDOWS": 13
+    },
+    "recurring_offset_clusters": [
+      {
+        "nominal_thickness_mm": 225.0,
+        "frequency": 138,
+        "cluster_discovery_support_count": 138,
+        "assigned_candidate_count": 165,
+        "range_mm": [
+          225.0,
+          225.0
+        ]
+      },
+      {
+        "nominal_thickness_mm": 115.5,
+        "frequency": 118,
+        "cluster_discovery_support_count": 118,
+        "assigned_candidate_count": 131,
+        "range_mm": [
+          112.5,
+          120.0
+        ]
+      },
+      {
+        "nominal_thickness_mm": 50.0,
+        "frequency": 116,
+        "cluster_discovery_support_count": 116,
+        "assigned_candidate_count": 152,
+        "range_mm": [
+          50.0,
+          50.0
+        ]
+      },
+      {
+        "nominal_thickness_mm": 70.0,
+        "frequency": 63,
+        "cluster_discovery_support_count": 63,
+        "assigned_candidate_count": 81,
+        "range_mm": [
+          70.0,
+          70.0
+        ]
+      },
+      {
+        "nominal_thickness_mm": 300.0,
+        "frequency": 38,
+        "cluster_discovery_support_count": 38,
+        "assigned_candidate_count": 63,
+        "range_mm": [
+          290.0,
+          310.5
+        ]
+      },
+      {
+        "nominal_thickness_mm": 483.1,
+        "frequency": 21,
+        "cluster_discovery_support_count": 21,
+        "assigned_candidate_count": 29,
+        "range_mm": [
+          475.0,
+          485.0
+        ]
+      }
+    ],
+    "offset_cluster_and_band_breakdown": {
+      "225.0mm": {
+        "nominal_offset_mm": 225.0,
+        "cluster_discovery_support_count": 138,
+        "assigned_candidate_count": 165,
+        "counts_by_confidence_band": {
+          "HIGH": 27,
+          "HIGH_AMBIGUOUS": 11,
+          "MEDIUM": 63,
+          "LOW": 64
+        },
+        "architectural_interpretation": "Plausible primary wall-face separation (~9in masonry)"
+      },
+      "115.5mm": {
+        "nominal_offset_mm": 115.5,
+        "cluster_discovery_support_count": 118,
+        "assigned_candidate_count": 131,
+        "counts_by_confidence_band": {
+          "HIGH": 2,
+          "HIGH_AMBIGUOUS": 1,
+          "MEDIUM": 1,
+          "LOW": 127
+        },
+        "architectural_interpretation": "Plausible partition wall-face separation (~4.5in half-brick)"
+      },
+      "50.0mm": {
+        "nominal_offset_mm": 50.0,
+        "cluster_discovery_support_count": 116,
+        "assigned_candidate_count": 152,
+        "counts_by_confidence_band": {
+          "HIGH": 0,
+          "HIGH_AMBIGUOUS": 0,
+          "MEDIUM": 0,
+          "LOW": 152
+        },
+        "architectural_interpretation": "Plausible frame/mullion/casing offset (not confirmed wall)"
+      },
+      "70.0mm": {
+        "nominal_offset_mm": 70.0,
+        "cluster_discovery_support_count": 63,
+        "assigned_candidate_count": 81,
+        "counts_by_confidence_band": {
+          "HIGH": 0,
+          "HIGH_AMBIGUOUS": 0,
+          "MEDIUM": 0,
+          "LOW": 81
+        },
+        "architectural_interpretation": "Plausible partition/panel offset (unconfirmed)"
+      },
+      "300.0mm": {
+        "nominal_offset_mm": 300.0,
+        "cluster_discovery_support_count": 38,
+        "assigned_candidate_count": 63,
+        "counts_by_confidence_band": {
+          "HIGH": 0,
+          "HIGH_AMBIGUOUS": 0,
+          "MEDIUM": 0,
+          "LOW": 63
+        },
+        "architectural_interpretation": "Recurring ~300mm geometric offset (unconfirmed; requires longitudinal validation)"
+      },
+      "483.1mm": {
+        "nominal_offset_mm": 483.1,
+        "cluster_discovery_support_count": 21,
+        "assigned_candidate_count": 29,
+        "counts_by_confidence_band": {
+          "HIGH": 0,
+          "HIGH_AMBIGUOUS": 0,
+          "MEDIUM": 0,
+          "LOW": 29
+        },
+        "architectural_interpretation": "Recurring geometric offset (unconfirmed)"
+      }
+    },
+    "viewport": {
+      "building_region_bounds": [
+        20520215.0,
+        -395962.5,
+        20539215.0,
+        -379187.5
+      ],
+      "cropped_to_architectural_core": true,
+      "aspect_ratio_width_to_height": 1.1326,
+      "remote_dimension_points_excluded": true
+    },
+    "epistemic_status": "GEOMETRIC_HYPOTHESES_ONLY_NOT_CONFIRMED_WALLS"
+  },
+  "opening_cluster_discovery_evaluation": {
+    "producing_command": "cluster-openings",
+    "artifacts": {
+      "json": "reports/holdout_plan_02_opening_clusters.json",
+      "overview_svg": "reports/holdout_plan_02_opening_clusters.svg",
+      "doors_svg": "reports/holdout_plan_02_doors.svg",
+      "windows_svg": "reports/holdout_plan_02_windows.svg",
+      "collision_audit_svg": "reports/holdout_plan_02_door_collision_audit.svg"
+    },
+    "primitive_accounting": {
+      "door_primitives_input": 265,
+      "door_primitives_assigned": 249,
+      "door_primitives_unassigned": 16,
+      "window_primitives_input": 170,
+      "window_primitives_assigned": 170,
+      "window_primitives_unassigned": 0,
+      "unassigned_reasons": {
+        "WALL_REVEAL_TICK": 16
+      },
+      "membership_conflicts": 0
+    },
+    "door_assemblies": {
+      "assembly_count": 17,
+      "confidence_band_distribution": {
+        "REVIEW": 2,
+        "MEDIUM (0.70-0.89)": 7,
+        "HIGH (>=0.90)": 8
+      },
+      "leaf_breakdown": {
+        "single_leaf": 16,
+        "multi_leaf": 1
+      },
+      "inferred_width_distribution": {
+        "<600mm": 2,
+        "600-899mm": 14,
+        ">=1800mm": 1
+      },
+      "frame_depth_distribution": {
+        "200-299mm": 17
+      },
+      "geometric_invariant_failures": 0,
+      "collision_audit": {
+        "MERGED_COMPOUND_GEOMETRY": 0,
+        "VALID_ADJACENT_DOORS": 7,
+        "REVIEW_REQUIRED": 2,
+        "NO_CONFLICT": 127
+      }
+    },
+    "window_assemblies": {
+      "assembly_count": 34,
+      "confidence_band_distribution": {
+        "HIGH (>=0.90)": 34
+      },
+      "inferred_width_distribution": {
+        "<600mm": 34
+      },
+      "frame_depth_distribution": {
+        "200-299mm": 34
+      },
+      "geometric_invariant_failures": 0,
+      "narrow_window_classification": {
+        "CONFIRMED_INDEPENDENT_WITH_FRAME_RETURNS": 34,
+        "SPATIALLY_SEPARATED_NARROW_WINDOW_CANDIDATE": 34
+      },
+      "provisional_wall_associations": 26
+    },
+    "viewport": {
+      "building_region_bounds": [
+        20520215.0,
+        -395962.5,
+        20539215.0,
+        -379187.5
+      ],
+      "cropped_to_architectural_core": true,
+      "aspect_ratio_width_to_height": 1.1326,
+      "remote_dimension_points_excluded": true
+    }
+  },
+  "post_execution_integrity": {
+    "holdout_01_sha256_verified": true,
+    "holdout_01_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "production_sources_verified": true,
+    "regression_dxf_sha256_verified": true,
+    "regression_dxf_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "plan_03_embargo_enforced": true,
+    "test_suite_status": "220_OF_220_PASSED",
+    "all_artifacts_properly_stamped": true
+  }
+}

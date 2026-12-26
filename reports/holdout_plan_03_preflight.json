@@ -1,0 +1,2150 @@
+{
+  "schema_version": "1.0",
+  "producing_command": "generalization-preflight",
+  "production_timestamp": "2026-10-25T13:47:55.680874",
+  "source_filename": "holdout_plan_03.dxf",
+  "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+  "file_size_bytes": 924242,
+  "dxf_version": "AC1032",
+  "capability_classification": "SUPPORTED_WITH_LIMITATIONS",
+  "classification_reasons": [
+    "Drawing has large coordinate offset (>100m from origin); coordinate normalization is recommended, coordinate reference system unknown."
+  ],
+  "safe_stop_triggered": false,
+  "safe_stop_reason": null,
+  "can_proceed_to_synthesis": true,
+  "units": {
+    "detected_unit": "millimetres",
+    "scale_to_mm": 1.0,
+    "raw_insunits": 4,
+    "raw_measurement": 1,
+    "raw_lunits": 2,
+    "is_determined": true,
+    "unit_confidence": "HIGH",
+    "warning_message": null
+  },
+  "coordinate_system_info": {
+    "has_georeferencing": false,
+    "crs_evidence": null,
+    "description": "Large projected or survey-coordinate offset; coordinate reference system unknown."
+  },
+  "entity_accounting": {
+    "total_entities_in_document": 624,
+    "model_space_count": 443,
+    "paper_space_count": 0,
+    "block_definition_count": 181,
+    "linear_primitive_count": 396,
+    "is_accounting_balanced": true
+  },
+  "coordinate_extents": {
+    "bounds_mm": [
+      20542050.1,
+      -396021.3,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 7666.9,
+    "height_mm": 17004.4,
+    "center_mm": [
+      20545883.6,
+      -387519.1
+    ],
+    "origin_offset_distance_mm": 20549537.8,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542050.1,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "299"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "77",
+          "98",
+          "99",
+          "9A",
+          "9B"
+        ]
+      },
+      "min_y": {
+        "value_mm": -396021.3,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "1A9"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "75",
+          "76",
+          "77",
+          "82",
+          "98"
+        ]
+      }
+    }
+  },
+  "overall_graphical_extents": {
+    "bounds_mm": [
+      20542050.1,
+      -396021.3,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 7666.9,
+    "height_mm": 17004.4,
+    "center_mm": [
+      20545883.6,
+      -387519.1
+    ],
+    "origin_offset_distance_mm": 20549537.8,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542050.1,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "299"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "77",
+          "98",
+          "99",
+          "9A",
+          "9B"
+        ]
+      },
+      "min_y": {
+        "value_mm": -396021.3,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "1A9"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "75",
+          "76",
+          "77",
+          "82",
+          "98"
+        ]
+      }
+    }
+  },
+  "architectural_linework_extents": {
+    "bounds_mm": [
+      20542779.5,
+      -395291.9,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 6937.5,
+    "height_mm": 16275.0,
+    "center_mm": [
+      20546248.3,
+      -387154.4
+    ],
+    "origin_offset_distance_mm": 20549895.5,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542779.5,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "75",
+          "82",
+          "83",
+          "84",
+          "85"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "77",
+          "98",
+          "99",
+          "9A",
+          "9B"
+        ]
+      },
+      "min_y": {
+        "value_mm": -395291.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "88",
+          "9F",
+          "DC",
+          "DD",
+          "DE"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "75",
+          "76",
+          "77",
+          "82",
+          "98"
+        ]
+      }
+    },
+    "linear_primitive_count": 396
+  },
+  "opening_geometry_extents": {
+    "bounds_mm": [
+      20542050.1,
+      -396021.3,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 7666.9,
+    "height_mm": 17004.4,
+    "center_mm": [
+      20545883.6,
+      -387519.1
+    ],
+    "origin_offset_distance_mm": 20549537.8,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542050.1,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "299"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "163",
+          "17F",
+          "182",
+          "185",
+          "188"
+        ]
+      },
+      "min_y": {
+        "value_mm": -396021.3,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "1A9"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "157",
+          "15A"
+        ]
+      }
+    }
+  },
+  "eligible_architectural_geometry_extents": {
+    "bounds_mm": [
+      20542050.1,
+      -396021.3,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 7666.9,
+    "height_mm": 17004.4,
+    "center_mm": [
+      20545883.6,
+      -387519.1
+    ],
+    "origin_offset_distance_mm": 20549537.8,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542050.1,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "299"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "77",
+          "98",
+          "99",
+          "9A",
+          "9B"
+        ]
+      },
+      "min_y": {
+        "value_mm": -396021.3,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "1A9"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "75",
+          "76",
+          "77",
+          "82",
+          "98"
+        ]
+      }
+    },
+    "linear_primitive_count": 396
+  },
+  "architectural_geometry_extents": {
+    "bounds_mm": [
+      20542050.1,
+      -396021.3,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 7666.9,
+    "height_mm": 17004.4,
+    "center_mm": [
+      20545883.6,
+      -387519.1
+    ],
+    "origin_offset_distance_mm": 20549537.8,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542050.1,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "299"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "77",
+          "98",
+          "99",
+          "9A",
+          "9B"
+        ]
+      },
+      "min_y": {
+        "value_mm": -396021.3,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "1A9"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "75",
+          "76",
+          "77",
+          "82",
+          "98"
+        ]
+      }
+    },
+    "linear_primitive_count": 396
+  },
+  "door_window_geometry_extents": {
+    "bounds_mm": [
+      20542050.1,
+      -396021.3,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 7666.9,
+    "height_mm": 17004.4,
+    "center_mm": [
+      20545883.6,
+      -387519.1
+    ],
+    "origin_offset_distance_mm": 20549537.8,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542050.1,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "299"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549717.0,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "163",
+          "17F",
+          "182",
+          "185",
+          "188"
+        ]
+      },
+      "min_y": {
+        "value_mm": -396021.3,
+        "entity_type": "ARC",
+        "sample_handles": [
+          "1A9"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "LINE",
+        "sample_handles": [
+          "157",
+          "15A"
+        ]
+      }
+    }
+  },
+  "annotation_extents": {
+    "bounds_mm": [
+      20542144.6,
+      -395291.9,
+      20549666.5,
+      -379016.9
+    ],
+    "width_mm": 7521.9,
+    "height_mm": 16275.0,
+    "center_mm": [
+      20545905.5,
+      -387154.4
+    ],
+    "origin_offset_distance_mm": 20549552.9,
+    "is_large_offset": true,
+    "has_valid_extents": true,
+    "extreme_coordinate_sources": {
+      "min_x": {
+        "value_mm": 20542144.6,
+        "entity_type": "DIMENSION",
+        "sample_handles": [
+          "11B"
+        ]
+      },
+      "max_x": {
+        "value_mm": 20549666.5,
+        "entity_type": "DIMENSION",
+        "sample_handles": [
+          "E2"
+        ]
+      },
+      "min_y": {
+        "value_mm": -395291.9,
+        "entity_type": "DIMENSION",
+        "sample_handles": [
+          "11B"
+        ]
+      },
+      "max_y": {
+        "value_mm": -379016.9,
+        "entity_type": "DIMENSION",
+        "sample_handles": [
+          "11B"
+        ]
+      }
+    }
+  },
+  "primary_region_extents": {
+    "bounds_mm": [
+      20542779.5,
+      -395291.9,
+      20549717.0,
+      -379016.9
+    ],
+    "width_mm": 6937.5,
+    "height_mm": 16275.0,
+    "centroid": [
+      20546248.3,
+      -387154.4
+    ],
+    "origin_offset_distance_mm": 20549895.5,
+    "has_valid_extents": true
+  },
+  "normalization_origin": [
+    20546248.3,
+    -387154.4
+  ],
+  "normalization_translation": {
+    "normalization_strategy": "NOT_APPLIED_NUMERICALLY_SAFE",
+    "recommended_translation": [
+      20546248.3,
+      -387154.4
+    ],
+    "applied_during_synthesis": false,
+    "normalization_required": true,
+    "offset_x_mm": 20546248.3,
+    "offset_y_mm": -387154.4,
+    "formula": "world_coordinate = local_coordinate + normalization_offset",
+    "inverse_formula": "local_coordinate = world_coordinate - normalization_offset",
+    "reference_frame": "PRIMARY_ARCHITECTURAL_REGION_CENTROID",
+    "precision_analysis": {
+      "coordinate_magnitude_mm": 20549717.0,
+      "ieee754_mantissa_bits": 53,
+      "worst_case_machine_precision_mm": 3.725290298461914e-09,
+      "cad_finest_tolerance_mm": 0.01,
+      "precision_margin_factor": 2684354.56,
+      "is_numerically_safe": true,
+      "sterbenz_lemma_applicable": true,
+      "squared_magnitude_within_safe_int_range": true,
+      "max_safe_coordinate_magnitude_mm": 94906265.6,
+      "findings": "IEEE 754 64-bit floating point arithmetic provides 3.725e-09 mm resolution at 20,549,717.0 mm magnitude, providing a safety margin factor of >2,684,355x over the engine's 0.01 mm minimum geometric tolerance."
+    }
+  },
+  "outlier_entities": [
+    {
+      "handle": "AD",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "E2",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "EF",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "101",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "10E",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "11B",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "128",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "135",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "142",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "214",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "27C",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "29F",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "2B3",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "2C0",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "2CD",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "2E5",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "2F2",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "302",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "30F",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "31C",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9174400.8,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    }
+  ],
+  "entity_support_by_scope": {
+    "model_space_entities": {
+      "total_count": 443,
+      "supported_count": 443,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "model_space_inference_entities": {
+      "total_count": 443,
+      "supported_count": 443,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "paper_space_entities": {
+      "total_count": 0,
+      "supported_count": 0,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "block_definition_sub_entities": {
+      "total_count": 181,
+      "supported_count": 141,
+      "unsupported_count": 40,
+      "supported_percentage": 77.9,
+      "unsupported_types": [
+        {
+          "entity_type": "SOLID",
+          "count": 40
+        }
+      ]
+    },
+    "eligible_architectural_primitives": {
+      "total_count": 411,
+      "supported_count": 411,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "annotation_only_entities": {
+      "total_count": 32,
+      "supported_count": 32,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    }
+  },
+  "region_entity_reconciliation": {
+    "total_model_space_entities": 443,
+    "assigned_to_drawing_regions_count": 411,
+    "annotation_and_control_geometry_count": 32,
+    "excluded_nonarchitectural_geometry_count": 0,
+    "unresolved_outliers_count": 0,
+    "total_reconciled": 443,
+    "is_balanced": true,
+    "discrepancy": 0,
+    "breakdown_by_type": {
+      "assigned_to_drawing_regions": {
+        "LINE": 391,
+        "ARC": 18,
+        "LWPOLYLINE": 2
+      },
+      "annotation_and_control_geometry": {
+        "DIMENSION": 20,
+        "TEXT": 12
+      },
+      "excluded_nonarchitectural_geometry": {},
+      "unresolved_outliers": {}
+    },
+    "breakdown_by_layer": {
+      "assigned_to_drawing_regions": {
+        "0": 178,
+        "WINDOWS": 48,
+        "DOORS": 183,
+        "A520": 2
+      },
+      "annotation_and_control_geometry": {
+        "0": 20,
+        "reinforcement": 11,
+        "text": 1
+      },
+      "excluded_nonarchitectural_geometry": {},
+      "unresolved_outliers": {}
+    },
+    "assigned_handles": [
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "7A",
+      "7B",
+      "7C",
+      "7D",
+      "7E",
+      "7F",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "8A",
+      "8B",
+      "8C",
+      "8D",
+      "8E",
+      "8F",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "9A",
+      "9B",
+      "9C",
+      "9D",
+      "9E",
+      "9F",
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "AA",
+      "AB",
+      "AC",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "CA",
+      "CB",
+      "CC",
+      "CD",
+      "CE",
+      "CF",
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9",
+      "DA",
+      "DB",
+      "DC",
+      "DD",
+      "DE",
+      "DF",
+      "E0",
+      "E1",
+      "FC",
+      "FD",
+      "FE",
+      "FF",
+      "14F",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "157",
+      "158",
+      "159",
+      "15A",
+      "15B",
+      "15C",
+      "15D",
+      "15E",
+      "15F",
+      "160",
+      "161",
+      "162",
+      "163",
+      "164",
+      "165",
+      "166",
+      "167",
+      "168",
+      "169",
+      "16A",
+      "16B",
+      "16C",
+      "16D",
+      "16E",
+      "16F",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "17A",
+      "17B",
+      "17C",
+      "17D",
+      "17E",
+      "17F",
+      "180",
+      "181",
+      "182",
+      "183",
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "189",
+      "18A",
+      "18B",
+      "18C",
+      "18D",
+      "18E",
+      "18F",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199",
+      "19A",
+      "19B",
+      "19C",
+      "1A0",
+      "1A1",
+      "1A2",
+      "1A3",
+      "1A4",
+      "1A5",
+      "1A6",
+      "1A7",
+      "1A8",
+      "1A9",
+      "1AA",
+      "1AB",
+      "1AC",
+      "1AD",
+      "1AE",
+      "1AF",
+      "1B0",
+      "1B1",
+      "1B2",
+      "1B3",
+      "1B4",
+      "1B5",
+      "1B6",
+      "1B7",
+      "1B8",
+      "1B9",
+      "1BA",
+      "1BB",
+      "1BC",
+      "1BD",
+      "1BE",
+      "1BF",
+      "1C0",
+      "1C1",
+      "1C2",
+      "1C3",
+      "1C4",
+      "1C5",
+      "1C6",
+      "1C7",
+      "1C8",
+      "1C9",
+      "1CA",
+      "1CB",
+      "1CC",
+      "1CD",
+      "1CE",
+      "1CF",
+      "1D0",
+      "1D1",
+      "1D2",
+      "1D3",
+      "1D4",
+      "1D5",
+      "1D6",
+      "1D7",
+      "1D8",
+      "1D9",
+      "1DA",
+      "1DB",
+      "1DC",
+      "1DD",
+      "1DE",
+      "1DF",
+      "1E0",
+      "1E1",
+      "1E2",
+      "1E3",
+      "1E4",
+      "1E5",
+      "1E6",
+      "1E7",
+      "1E8",
+      "1E9",
+      "1EA",
+      "1EB",
+      "1EC",
+      "1ED",
+      "1EE",
+      "1EF",
+      "1F0",
+      "1F1",
+      "1F2",
+      "1F3",
+      "1F4",
+      "1F5",
+      "1F6",
+      "1F7",
+      "1F8",
+      "1F9",
+      "1FA",
+      "1FB",
+      "1FC",
+      "1FD",
+      "1FE",
+      "1FF",
+      "200",
+      "201",
+      "202",
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "208",
+      "209",
+      "20A",
+      "20B",
+      "20C",
+      "20D",
+      "20E",
+      "20F",
+      "210",
+      "211",
+      "212",
+      "213",
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "226",
+      "227",
+      "228",
+      "229",
+      "22A",
+      "22B",
+      "22C",
+      "22D",
+      "22E",
+      "22F",
+      "230",
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "23A",
+      "23B",
+      "23C",
+      "23D",
+      "23E",
+      "23F",
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245",
+      "246",
+      "247",
+      "248",
+      "249",
+      "24A",
+      "24B",
+      "24C",
+      "24D",
+      "24E",
+      "24F",
+      "250",
+      "251",
+      "252",
+      "253",
+      "254",
+      "255",
+      "256",
+      "257",
+      "258",
+      "259",
+      "25A",
+      "25B",
+      "25C",
+      "25D",
+      "25E",
+      "25F",
+      "260",
+      "261",
+      "262",
+      "263",
+      "264",
+      "265",
+      "266",
+      "267",
+      "268",
+      "269",
+      "26A",
+      "26B",
+      "26C",
+      "26D",
+      "26E",
+      "26F",
+      "270",
+      "271",
+      "272",
+      "273",
+      "274",
+      "275",
+      "276",
+      "277",
+      "278",
+      "279",
+      "27A",
+      "27B",
+      "289",
+      "28F",
+      "290",
+      "291",
+      "292",
+      "293",
+      "294",
+      "295",
+      "296",
+      "297",
+      "298",
+      "299",
+      "29A",
+      "29B",
+      "2AC",
+      "2AE",
+      "2B2",
+      "2DA",
+      "2DB",
+      "2DC",
+      "2DD",
+      "2DE",
+      "300",
+      "301",
+      "329",
+      "32A",
+      "32B",
+      "32C",
+      "32D",
+      "32E"
+    ],
+    "annotation_handles": [
+      "AD",
+      "E2",
+      "EF",
+      "101",
+      "10E",
+      "11B",
+      "128",
+      "135",
+      "142",
+      "214",
+      "27C",
+      "28A",
+      "28D",
+      "28E",
+      "29C",
+      "29D",
+      "29E",
+      "29F",
+      "2AF",
+      "2B0",
+      "2B1",
+      "2B3",
+      "2C0",
+      "2CD",
+      "2DF",
+      "2E0",
+      "2E5",
+      "2F2",
+      "2FF",
+      "302",
+      "30F",
+      "31C"
+    ],
+    "excluded_handles": [],
+    "outlier_handles": []
+  },
+  "entity_type_distribution": {
+    "LINE": 391,
+    "DIMENSION": 20,
+    "ARC": 18,
+    "TEXT": 12,
+    "LWPOLYLINE": 2
+  },
+  "layer_inventory": [
+    {
+      "name": "0",
+      "entity_count_msp": 198,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "DOORS",
+      "entity_count_msp": 183,
+      "color": 5,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "WINDOWS",
+      "entity_count_msp": 48,
+      "color": 174,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "reinforcement",
+      "entity_count_msp": 11,
+      "color": 1,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "A520",
+      "entity_count_msp": 2,
+      "color": 6,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "text",
+      "entity_count_msp": 1,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "Defpoints",
+      "entity_count_msp": 0,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    }
+  ],
+  "block_inventory": [
+    {
+      "name": "_ArchTick",
+      "is_anonymous": false,
+      "definition_entity_count": 1,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "LWPOLYLINE"
+      ]
+    },
+    {
+      "name": "*D1",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D2",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D3",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D4",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D5",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D6",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D7",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D8",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D9",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D10",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D11",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D12",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D13",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D14",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D15",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D16",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D17",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D18",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D19",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    },
+    {
+      "name": "*D20",
+      "is_anonymous": true,
+      "definition_entity_count": 9,
+      "insert_count_msp": 0,
+      "sample_types": [
+        "MTEXT",
+        "POINT",
+        "SOLID",
+        "LINE"
+      ]
+    }
+  ],
+  "model_space_vs_paper_space": {
+    "model_space_entity_count": 443,
+    "paper_space_layout_count": 1,
+    "paper_space_entity_count": 0,
+    "layouts": [
+      {
+        "name": "Layout1",
+        "entity_count": 0
+      }
+    ]
+  },
+  "dominant_geometric_orientations": {
+    "dominant_angles_deg": [
+      90.0,
+      0.0,
+      27.0,
+      153.0
+    ],
+    "principal_axes_deg": [
+      90.0,
+      0.0
+    ],
+    "plan_rotation_deg": 0.0,
+    "orthogonality_index": 0.988,
+    "is_predominantly_orthogonal": true,
+    "angle_distribution": {
+      "90deg": 136224.83,
+      "0deg": 86585.01,
+      "27deg": 1330.47,
+      "153deg": 1330.47
+    }
+  },
+  "recurring_parallel_offset_clusters": [
+    {
+      "nominal_offset_mm": 112.5,
+      "cluster_discovery_support_count": 283,
+      "min_offset_mm": 100.5,
+      "max_offset_mm": 124.5,
+      "architectural_interpretation": "Candidate Wall Offset (~113mm)"
+    },
+    {
+      "nominal_offset_mm": 56.0,
+      "cluster_discovery_support_count": 196,
+      "min_offset_mm": 50.0,
+      "max_offset_mm": 69.2,
+      "architectural_interpretation": "Candidate Wall Offset (~56mm)"
+    },
+    {
+      "nominal_offset_mm": 198.3,
+      "cluster_discovery_support_count": 7,
+      "min_offset_mm": 188.3,
+      "max_offset_mm": 200.0,
+      "architectural_interpretation": "Candidate Wall Offset (~198mm)"
+    },
+    {
+      "nominal_offset_mm": 234.2,
+      "cluster_discovery_support_count": 6,
+      "min_offset_mm": 231.9,
+      "max_offset_mm": 238.3,
+      "architectural_interpretation": "Candidate Wall Offset (~234mm)"
+    },
+    {
+      "nominal_offset_mm": 574.0,
+      "cluster_discovery_support_count": 4,
+      "min_offset_mm": 569.5,
+      "max_offset_mm": 575.8,
+      "architectural_interpretation": "Candidate Wall Offset (~574mm)"
+    }
+  ],
+  "probable_drawing_regions": [
+    {
+      "region_id": "REGION-01",
+      "bounds": [
+        20542779.5,
+        -395291.9,
+        20549717.0,
+        -379016.9
+      ],
+      "width_mm": 6937.5,
+      "height_mm": 16275.0,
+      "centroid": [
+        20546248.3,
+        -387154.4
+      ],
+      "entity_count": 411,
+      "density": 4e-06,
+      "classification": "PRIMARY_ARCHITECTURAL_PLAN",
+      "unique_entity_count": 411,
+      "unique_linear_primitive_count": 396,
+      "entity_counts_by_type": {
+        "LINE": 391,
+        "ARC": 18,
+        "LWPOLYLINE": 2
+      },
+      "entity_counts_by_layer": {
+        "0": 178,
+        "WINDOWS": 48,
+        "DOORS": 183,
+        "A520": 2
+      },
+      "assigned_handles": [
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "7A",
+        "7B",
+        "7C",
+        "7D",
+        "7E",
+        "7F",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "8A",
+        "8B",
+        "8C",
+        "8D",
+        "8E",
+        "8F",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "9A",
+        "9B",
+        "9C",
+        "9D",
+        "9E",
+        "9F",
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "AA",
+        "AB",
+        "AC",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "CA",
+        "CB",
+        "CC",
+        "CD",
+        "CE",
+        "CF",
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "DA",
+        "DB",
+        "DC",
+        "DD",
+        "DE",
+        "DF",
+        "E0",
+        "E1",
+        "FC",
+        "FD",
+        "FE",
+        "FF",
+        "14F",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "157",
+        "158",
+        "159",
+        "15A",
+        "15B",
+        "15C",
+        "15D",
+        "15E",
+        "15F",
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "166",
+        "167",
+        "168",
+        "169",
+        "16A",
+        "16B",
+        "16C",
+        "16D",
+        "16E",
+        "16F",
+        "170",
+        "171",
+        "172",
+        "173",
+        "174",
+        "175",
+        "176",
+        "177",
+        "178",
+        "179",
+        "17A",
+        "17B",
+        "17C",
+        "17D",
+        "17E",
+        "17F",
+        "180",
+        "181",
+        "182",
+        "183",
+        "184",
+        "185",
+        "186",
+        "187",
+        "188",
+        "189",
+        "18A",
+        "18B",
+        "18C",
+        "18D",
+        "18E",
+        "18F",
+        "190",
+        "191",
+        "192",
+        "193",
+        "194",
+        "195",
+        "196",
+        "197",
+        "198",
+        "199",
+        "19A",
+        "19B",
+        "19C",
+        "1A0",
+        "1A1",
+        "1A2",
+        "1A3",
+        "1A4",
+        "1A5",
+        "1A6",
+        "1A7",
+        "1A8",
+        "1A9",
+        "1AA",
+        "1AB",
+        "1AC",
+        "1AD",
+        "1AE",
+        "1AF",
+        "1B0",
+        "1B1",
+        "1B2",
+        "1B3",
+        "1B4",
+        "1B5",
+        "1B6",
+        "1B7",
+        "1B8",
+        "1B9",
+        "1BA",
+        "1BB",
+        "1BC",
+        "1BD",
+        "1BE",
+        "1BF",
+        "1C0",
+        "1C1",
+        "1C2",
+        "1C3",
+        "1C4",
+        "1C5",
+        "1C6",
+        "1C7",
+        "1C8",
+        "1C9",
+        "1CA",
+        "1CB",
+        "1CC",
+        "1CD",
+        "1CE",
+        "1CF",
+        "1D0",
+        "1D1",
+        "1D2",
+        "1D3",
+        "1D4",
+        "1D5",
+        "1D6",
+        "1D7",
+        "1D8",
+        "1D9",
+        "1DA",
+        "1DB",
+        "1DC",
+        "1DD",
+        "1DE",
+        "1DF",
+        "1E0",
+        "1E1",
+        "1E2",
+        "1E3",
+        "1E4",
+        "1E5",
+        "1E6",
+        "1E7",
+        "1E8",
+        "1E9",
+        "1EA",
+        "1EB",
+        "1EC",
+        "1ED",
+        "1EE",
+        "1EF",
+        "1F0",
+        "1F1",
+        "1F2",
+        "1F3",
+        "1F4",
+        "1F5",
+        "1F6",
+        "1F7",
+        "1F8",
+        "1F9",
+        "1FA",
+        "1FB",
+        "1FC",
+        "1FD",
+        "1FE",
+        "1FF",
+        "200",
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "20A",
+        "20B",
+        "20C",
+        "20D",
+        "20E",
+        "20F",
+        "210",
+        "211",
+        "212",
+        "213",
+        "221",
+        "222",
+        "223",
+        "224",
+        "225",
+        "226",
+        "227",
+        "228",
+        "229",
+        "22A",
+        "22B",
+        "22C",
+        "22D",
+        "22E",
+        "22F",
+        "230",
+        "231",
+        "232",
+        "233",
+        "234",
+        "235",
+        "236",
+        "237",
+        "238",
+        "239",
+        "23A",
+        "23B",
+        "23C",
+        "23D",
+        "23E",
+        "23F",
+        "240",
+        "241",
+        "242",
+        "243",
+        "244",
+        "245",
+        "246",
+        "247",
+        "248",
+        "249",
+        "24A",
+        "24B",
+        "24C",
+        "24D",
+        "24E",
+        "24F",
+        "250",
+        "251",
+        "252",
+        "253",
+        "254",
+        "255",
+        "256",
+        "257",
+        "258",
+        "259",
+        "25A",
+        "25B",
+        "25C",
+        "25D",
+        "25E",
+        "25F",
+        "260",
+        "261",
+        "262",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267",
+        "268",
+        "269",
+        "26A",
+        "26B",
+        "26C",
+        "26D",
+        "26E",
+        "26F",
+        "270",
+        "271",
+        "272",
+        "273",
+        "274",
+        "275",
+        "276",
+        "277",
+        "278",
+        "279",
+        "27A",
+        "27B",
+        "289",
+        "28F",
+        "290",
+        "291",
+        "292",
+        "293",
+        "294",
+        "295",
+        "296",
+        "297",
+        "298",
+        "299",
+        "29A",
+        "29B",
+        "2AC",
+        "2AE",
+        "2B2",
+        "2DA",
+        "2DB",
+        "2DC",
+        "2DD",
+        "2DE",
+        "300",
+        "301",
+        "329",
+        "32A",
+        "32B",
+        "32C",
+        "32D",
+        "32E"
+      ],
+      "unassigned_or_outlier_count": 0,
+      "annotation_entity_count": 0,
+      "percentage_of_model_space_entities": 92.78,
+      "percentage_of_eligible_linework": 100.0
+    }
+  ],
+  "unsupported_entity_types": [],
+  "detected_risks_and_limitations": [
+    {
+      "category": "LARGE_COORDINATE_OFFSET",
+      "severity": "MEDIUM",
+      "description": "Primary architectural plan region centroid is offset by 20,549,895.5 mm from CAD origin. Large projected or survey-coordinate offset; coordinate reference system unknown. Coordinate normalization is recommended if numerical issues arise.",
+      "metric_value": 20549895.5
+    },
+    {
+      "category": "REMOTE_CONTROL_POINTS_PRESENT",
+      "severity": "LOW",
+      "description": "Detected 20 remote control points (DIMENSION_BLOCK_INSERTION_BASE_POINT). Model-space graphical extents protected from inflation.",
+      "metric_value": 20,
+      "entity_handles": [
+        "AD",
+        "E2",
+        "EF",
+        "101",
+        "10E"
+      ]
+    }
+  ]
+}

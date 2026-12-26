@@ -1,0 +1,373 @@
+{
+  "manifest_type": "HOLDOUT_02_TWO_FLANK_APERTURE_SHADOW_V2_VERIFICATION_MANIFEST",
+  "generated_utc": "2026-12-01T19:27:48.719103+00:00",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "pinned_input_and_dependency_sha256_verified": {
+    "reports/holdout_02_downstream_report_hardening_codex_verify/verification_manifest.json": {
+      "expected": "C4541B069EA25C77E077078BB6600A449D3FEA64858A327F784F389621BEA095",
+      "actual": "C4541B069EA25C77E077078BB6600A449D3FEA64858A327F784F389621BEA095",
+      "matched": true
+    },
+    "reports/holdout_02_downstream_report_hardening_codex_verify/downstream_evidence_package.json": {
+      "expected": "DD2FA4363F1EF54FC207E134718204AC3CA88BCB70B0EF2BE1BEAA4A0320E893",
+      "actual": "DD2FA4363F1EF54FC207E134718204AC3CA88BCB70B0EF2BE1BEAA4A0320E893",
+      "matched": true
+    },
+    "reports/holdout_02_downstream_report_hardening_codex_verify/summary.md": {
+      "expected": "5C625B4527633DDC75BD69832E6EDCBAB6D696A58DE1D013DFB6A0FF2C71C734",
+      "actual": "5C625B4527633DDC75BD69832E6EDCBAB6D696A58DE1D013DFB6A0FF2C71C734",
+      "matched": true
+    },
+    "reports/holdout_02_shadow_readiness_contract_codex_verify/verification.json": {
+      "expected": "7376E6C0AF14D7ADD3C4E2982DDF877999BA5DF4BC46A0F3ABE04447A580763B",
+      "actual": "7376E6C0AF14D7ADD3C4E2982DDF877999BA5DF4BC46A0F3ABE04447A580763B",
+      "matched": true
+    },
+    "input/holdout_plan_03.dxf": {
+      "expected": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "actual": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "matched": true
+    },
+    "reports/holdout_plan_03_wall_network_completion.json": {
+      "expected": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+      "actual": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+      "matched": true
+    },
+    "reports/holdout_plan_03_opening_clusters.json": {
+      "expected": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+      "actual": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+      "matched": true
+    },
+    "reports/holdout_plan_03_opening_wall_associations.json": {
+      "expected": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "actual": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "matched": true
+    },
+    "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json": {
+      "expected": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+      "actual": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+      "matched": true
+    },
+    "reports/holdout_02_residual_readiness/verification.json": {
+      "expected": "34573D8F7580C64D59044BDA0D3D88E25A57926BFC2C92C11B8FB6130235A433",
+      "actual": "34573D8F7580C64D59044BDA0D3D88E25A57926BFC2C92C11B8FB6130235A433",
+      "matched": true
+    },
+    "reports/holdout_02_residual_readiness/summary.md": {
+      "expected": "054497E9C8C3F438E3E5D77BE1CAF33CB1CB527C7EC7EE70377DF36192C529F4",
+      "actual": "054497E9C8C3F438E3E5D77BE1CAF33CB1CB527C7EC7EE70377DF36192C529F4",
+      "matched": true
+    },
+    "reports/holdout_02_residual_readiness/e20_shadow_sensitivity.md": {
+      "expected": "DEB4040B869C896615603FD055C7F9BF837274A2BF9E4C634986FC51826B4C12",
+      "actual": "DEB4040B869C896615603FD055C7F9BF837274A2BF9E4C634986FC51826B4C12",
+      "matched": true
+    },
+    "input/favour_ground_floor.dxf": {
+      "expected": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "actual": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "matched": true
+    },
+    "reports/favour_ground_floor_wall_network_completion.json": {
+      "expected": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+      "actual": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+      "matched": true
+    },
+    "reports/favour_ground_floor_opening_clusters.json": {
+      "expected": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+      "actual": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+      "matched": true
+    },
+    "input/holdout_plan_02.dxf": {
+      "expected": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "actual": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "matched": true
+    },
+    "reports/holdout_plan_02_wall_network_completion.json": {
+      "expected": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+      "actual": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+      "matched": true
+    },
+    "reports/holdout_plan_02_opening_clusters.json": {
+      "expected": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60",
+      "actual": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60",
+      "matched": true
+    },
+    "reports/holdout_02_manual_review_packet_v2/manifest.json": {
+      "expected": "E94D2BFFC614B3A8A416D1A19BF0DAAB261BB3190CC5FC730B777F521DC346BF",
+      "actual": "E94D2BFFC614B3A8A416D1A19BF0DAAB261BB3190CC5FC730B777F521DC346BF",
+      "matched": true
+    },
+    "reports/holdout_02_two_flank_aperture_shadow/two_flank_aperture_shadow_contract.json": {
+      "expected": "E88CA58E6F3AD6F36419B6D72E725E6E8354B41195689C1020B5CCD66199954E",
+      "actual": "E88CA58E6F3AD6F36419B6D72E725E6E8354B41195689C1020B5CCD66199954E",
+      "matched": true
+    },
+    "reports/holdout_02_two_flank_aperture_shadow/summary.md": {
+      "expected": "318AB5190E3AC700A17DF900882BFE4ECAF6CFB3E600231FFA54DBBE82C62A6A",
+      "actual": "318AB5190E3AC700A17DF900882BFE4ECAF6CFB3E600231FFA54DBBE82C62A6A",
+      "matched": true
+    },
+    "reports/holdout_02_two_flank_aperture_shadow/verification_manifest.json": {
+      "expected": "C3C9B770A36BA9CC27BD1D4A0EB51A836BDF1F5789FCBDF8E588882169D64761",
+      "actual": "C3C9B770A36BA9CC27BD1D4A0EB51A836BDF1F5789FCBDF8E588882169D64761",
+      "matched": true
+    }
+  },
+  "all_pinned_inputs_verified": true,
+  "v1_shadow_contract_preserved_sha256": {
+    "two_flank_aperture_shadow_contract.json": "E88CA58E6F3AD6F36419B6D72E725E6E8354B41195689C1020B5CCD66199954E",
+    "summary.md": "318AB5190E3AC700A17DF900882BFE4ECAF6CFB3E600231FFA54DBBE82C62A6A",
+    "verification_manifest.json": "C3C9B770A36BA9CC27BD1D4A0EB51A836BDF1F5789FCBDF8E588882169D64761"
+  },
+  "stage_separation_and_falsification_check": {
+    "valid_records_passed": true,
+    "records_with_frozen_vs_shadow_stage_diff": 6,
+    "tampered_records_rejected": 6,
+    "full_batch_falsification_rejected": true,
+    "passed": true
+  },
+  "reconciliation_checks": {
+    "distinct_two_flank_openings_reconciled": 9,
+    "expected_nine_distinct_openings": 9,
+    "all_nine_supported_without_duplication": true,
+    "excluded_or_review_count": 0,
+    "verified_shadow_windows_count": 7,
+    "legacy_provisional_gaps_corroborated_count": 2,
+    "records_changed_between_frozen_and_shadow_stage": 6,
+    "v2_p06_to_p14_stage_reconciliation": [
+      {
+        "panel_id": "P06",
+        "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "15C",
+          "15D",
+          "160",
+          "161",
+          "162",
+          "78",
+          "79",
+          "7A",
+          "82",
+          "83"
+        ],
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-123E3377",
+        "shadow_stage": "AMBIGUOUS_HOST / None",
+        "changed_between_stages": true
+      },
+      {
+        "panel_id": "P07",
+        "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "151",
+          "152",
+          "155",
+          "157",
+          "158",
+          "71",
+          "72",
+          "73",
+          "75",
+          "76"
+        ],
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-EF5B561F",
+        "shadow_stage": "AMBIGUOUS_HOST / None",
+        "changed_between_stages": true
+      },
+      {
+        "panel_id": "P08",
+        "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "153",
+          "154",
+          "159",
+          "15A",
+          "15B",
+          "72",
+          "73",
+          "74",
+          "76",
+          "77"
+        ],
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-23602D5F",
+        "shadow_stage": "AMBIGUOUS_HOST / None",
+        "changed_between_stages": true
+      },
+      {
+        "panel_id": "P09",
+        "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "167",
+          "168",
+          "197",
+          "198",
+          "199",
+          "32B",
+          "32C",
+          "99",
+          "9A",
+          "A1",
+          "A2"
+        ],
+        "frozen_pre_completion": "UNHOSTED_NETWORK_COVERAGE / None",
+        "shadow_stage": "AMBIGUOUS_HOST / None",
+        "changed_between_stages": true
+      },
+      {
+        "panel_id": "P10",
+        "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "175",
+          "176",
+          "182",
+          "183",
+          "184",
+          "9D",
+          "9E",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "frozen_pre_completion": "REJECTED_GEOMETRIC_MISMATCH / None",
+        "shadow_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-887C937C",
+        "changed_between_stages": true
+      },
+      {
+        "panel_id": "P11",
+        "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "16D",
+          "16E",
+          "188",
+          "189",
+          "18A",
+          "32B",
+          "32C",
+          "9A",
+          "9B",
+          "A3"
+        ],
+        "frozen_pre_completion": "REJECTED_GEOMETRIC_MISMATCH / None",
+        "shadow_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-3A3FD284",
+        "changed_between_stages": true
+      },
+      {
+        "panel_id": "P12",
+        "opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "evidence_tier": "VERIFIED_SHADOW_TWO_FLANK_WINDOW",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "15E",
+          "15F",
+          "163",
+          "164",
+          "165",
+          "98",
+          "99",
+          "A0",
+          "A1",
+          "A2"
+        ],
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-C4BFABDA",
+        "shadow_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-C4BFABDA",
+        "changed_between_stages": false
+      },
+      {
+        "panel_id": "P13",
+        "opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "evidence_tier": "LEGACY_PROVISIONAL_GAP_CORROBORATED_TWO_FLANK",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "177",
+          "178",
+          "17F",
+          "180",
+          "181",
+          "9E",
+          "9F",
+          "A7",
+          "A8"
+        ],
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-2E745B7D",
+        "shadow_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-2E745B7D",
+        "changed_between_stages": false
+      },
+      {
+        "panel_id": "P14",
+        "opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "evidence_tier": "LEGACY_PROVISIONAL_GAP_CORROBORATED_TWO_FLANK",
+        "exact_key_handle_match": true,
+        "key_handles": [
+          "16F",
+          "170",
+          "185",
+          "186",
+          "187",
+          "9B",
+          "9C",
+          "A3",
+          "A4"
+        ],
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-F923B338",
+        "shadow_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-F923B338",
+        "changed_between_stages": false
+      }
+    ],
+    "unchanged_28_original_associations": true,
+    "unchanged_2_legacy_provisional_gaps": true,
+    "unchanged_network_accounting": {
+      "walls": 35,
+      "physical_endpoints": 70,
+      "physically_attached": 0,
+      "virtual_attachments": 32,
+      "virtual_junctions": 21,
+      "virtual_components": 14
+    },
+    "zero_aperture_interference": {
+      "proper_centerline_crossings_count": 0,
+      "collinear_aperture_interior_overlaps_count": 0,
+      "permitted_endpoint_contacts_count": 24,
+      "safe_no_contact_count": 956,
+      "newly_accepted_walls_crossings_count": 0,
+      "newly_accepted_walls_overlaps_count": 0,
+      "seed_walls_overlaps_count": 0,
+      "audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+      "audit_description": "Zero aperture interference across full completed network (zero newly accepted wall violations and zero seed wall overlaps).",
+      "newly_accepted_walls_interference_summary": {
+        "crossings_count": 0,
+        "overlaps_count": 0,
+        "status": "PASSED"
+      },
+      "seed_walls_interference_summary": {
+        "overlaps_count": 0,
+        "status": "ZERO_SEED_INTERFERENCE"
+      }
+    },
+    "src_and_tests_hashes_unchanged": true,
+    "src_and_tests_file_count": 87
+  },
+  "outputs": {
+    "two_flank_aperture_shadow_contract.json": {
+      "path": "reports/holdout_02_two_flank_aperture_shadow_v2/two_flank_aperture_shadow_contract.json",
+      "size_bytes": 61804,
+      "sha256": "420416A4B22E63220A196A07C60FFB31C29B024A1F51D2E1967B2A852A6F14BC"
+    },
+    "summary.md": {
+      "path": "reports/holdout_02_two_flank_aperture_shadow_v2/summary.md",
+      "size_bytes": 4674,
+      "sha256": "B1F00A66E95A4E9097E181EF1D7FB52ED57CCF9C1C02EA82298D233B4BF7D205"
+    }
+  }
+}

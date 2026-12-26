@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.1",
+  "phase": "Phase 1.5E3D2R1: Calibration Evidence-Ranking and Typed Completion-Blocker Closure",
+  "audit_timestamp_iso": "2026-11-25T17:56:27.905579+00:00",
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "producing_command": "calibration-contract-delta-audit",
+  "completion_artifact_preservation": {
+    "artifact_path": "reports/holdout_plan_02_wall_network_completion.json",
+    "artifact_sha256": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "artifact_preserved_unmodified": true
+  },
+  "calibration_contract_evaluation": {
+    "contract_status": "PASS",
+    "contract_error": null,
+    "completion_eligibility": "ELIGIBLE",
+    "is_completion_eligible": true,
+    "blocking_codes": [],
+    "typed_blockers_computed": [],
+    "uncertainty_reasons": [],
+    "selected_primary_reason": "Rank #1 evidence score (129.64; support=138, HIGH+MEDIUM=90/165) outranked 5 competing cluster(s)",
+    "is_completion_gate_cleared": true
+  },
+  "scored_cluster_ledger": [
+    {
+      "nominal_offset_mm": 225.0,
+      "support_count": 138,
+      "assigned_candidate_count": 165,
+      "high_count": 27,
+      "medium_count": 63,
+      "high_ambiguous_count": 11,
+      "low_count": 64,
+      "credible_candidate_count": 90,
+      "wall_like_candidate_ratio": 0.5455,
+      "has_candidate_breakdown": true,
+      "mean_length_mm": 919.8,
+      "max_length_mm": 8000.0,
+      "mean_span_ratio": 4.09,
+      "semantic_rejection_ratio": 0.2485,
+      "total_rejection_ratio": 0.4848,
+      "scoring_components": {
+        "support_score": 40.0,
+        "candidate_quality_score": 50.0,
+        "candidate_ratio_score": 13.64,
+        "detail_penalty": 0.0,
+        "continuity_aspect_score": 15.0,
+        "semantic_evidence_score": 6.0,
+        "dimensional_prior_score": 5.0
+      },
+      "total_evidence_score": 129.64,
+      "rank": 1,
+      "eligibility": "ELIGIBLE",
+      "disposition": "SELECTED_PRIMARY",
+      "disposition_reason": "Rank #1 evidence score (129.64; support=138, HIGH+MEDIUM=90/165) outranked 5 competing cluster(s)"
+    },
+    {
+      "nominal_offset_mm": 115.5,
+      "support_count": 118,
+      "assigned_candidate_count": 131,
+      "high_count": 2,
+      "medium_count": 1,
+      "high_ambiguous_count": 1,
+      "low_count": 127,
+      "credible_candidate_count": 3,
+      "wall_like_candidate_ratio": 0.0229,
+      "has_candidate_breakdown": true,
+      "mean_length_mm": 314.7,
+      "max_length_mm": 7900.0,
+      "mean_span_ratio": 2.77,
+      "semantic_rejection_ratio": 0.9695,
+      "total_rejection_ratio": 0.9695,
+      "scoring_components": {
+        "support_score": 40.0,
+        "candidate_quality_score": 8.0,
+        "candidate_ratio_score": 0.57,
+        "detail_penalty": 0.0,
+        "continuity_aspect_score": 15.0,
+        "semantic_evidence_score": 6.0,
+        "dimensional_prior_score": 5.0
+      },
+      "total_evidence_score": 74.57,
+      "rank": 2,
+      "eligibility": "ELIGIBLE",
+      "disposition": "PRESERVED_PARTITION",
+      "disposition_reason": "Preserved as secondary partition band distinct from primary 225_PRIMARY"
+    },
+    {
+      "nominal_offset_mm": 50.0,
+      "support_count": 116,
+      "assigned_candidate_count": 152,
+      "high_count": 0,
+      "medium_count": 0,
+      "high_ambiguous_count": 0,
+      "low_count": 152,
+      "credible_candidate_count": 0,
+      "wall_like_candidate_ratio": 0.0,
+      "has_candidate_breakdown": true,
+      "mean_length_mm": 286.0,
+      "max_length_mm": 800.0,
+      "mean_span_ratio": 5.69,
+      "semantic_rejection_ratio": 1.0,
+      "total_rejection_ratio": 1.0,
+      "scoring_components": {
+        "support_score": 40.0,
+        "candidate_quality_score": 0.0,
+        "candidate_ratio_score": 0.0,
+        "detail_penalty": -25.0,
+        "continuity_aspect_score": 5.0,
+        "semantic_evidence_score": -25.0,
+        "dimensional_prior_score": 3.0
+      },
+      "total_evidence_score": -2.0,
+      "rank": 3,
+      "eligibility": "REJECTED",
+      "disposition": "REJECTED_AS_DETAIL",
+      "disposition_reason": "Rejected by excluded semantic or short/detail geometry evidence with zero credible wall candidates"
+    },
+    {
+      "nominal_offset_mm": 300.0,
+      "support_count": 38,
+      "assigned_candidate_count": 63,
+      "high_count": 0,
+      "medium_count": 0,
+      "high_ambiguous_count": 0,
+      "low_count": 63,
+      "credible_candidate_count": 0,
+      "wall_like_candidate_ratio": 0.0,
+      "has_candidate_breakdown": true,
+      "mean_length_mm": 224.0,
+      "max_length_mm": 389.5,
+      "mean_span_ratio": 0.75,
+      "semantic_rejection_ratio": 0.7778,
+      "total_rejection_ratio": 1.0,
+      "scoring_components": {
+        "support_score": 15.2,
+        "candidate_quality_score": 0.0,
+        "candidate_ratio_score": 0.0,
+        "detail_penalty": -25.0,
+        "continuity_aspect_score": -30.0,
+        "semantic_evidence_score": 0.0,
+        "dimensional_prior_score": 5.0
+      },
+      "total_evidence_score": -34.8,
+      "rank": 4,
+      "eligibility": "REJECTED",
+      "disposition": "REJECTED_AS_SPATIAL",
+      "disposition_reason": "Zero credible HIGH/MEDIUM wall candidates (63 LOW) and non-wall aspect/span (span_ratio=0.75, offset=300.0mm)"
+    },
+    {
+      "nominal_offset_mm": 70.0,
+      "support_count": 63,
+      "assigned_candidate_count": 81,
+      "high_count": 0,
+      "medium_count": 0,
+      "high_ambiguous_count": 0,
+      "low_count": 81,
+      "credible_candidate_count": 0,
+      "wall_like_candidate_ratio": 0.0,
+      "has_candidate_breakdown": true,
+      "mean_length_mm": 127.6,
+      "max_length_mm": 390.0,
+      "mean_span_ratio": 1.86,
+      "semantic_rejection_ratio": 1.0,
+      "total_rejection_ratio": 1.0,
+      "scoring_components": {
+        "support_score": 25.2,
+        "candidate_quality_score": 0.0,
+        "candidate_ratio_score": 0.0,
+        "detail_penalty": -25.0,
+        "continuity_aspect_score": -15.0,
+        "semantic_evidence_score": -25.0,
+        "dimensional_prior_score": 3.0
+      },
+      "total_evidence_score": -36.8,
+      "rank": 5,
+      "eligibility": "REJECTED",
+      "disposition": "REJECTED_AS_DETAIL",
+      "disposition_reason": "Rejected by excluded semantic or short/detail geometry evidence with zero credible wall candidates"
+    },
+    {
+      "nominal_offset_mm": 483.1,
+      "support_count": 21,
+      "assigned_candidate_count": 29,
+      "high_count": 0,
+      "medium_count": 0,
+      "high_ambiguous_count": 0,
+      "low_count": 29,
+      "credible_candidate_count": 0,
+      "wall_like_candidate_ratio": 0.0,
+      "has_candidate_breakdown": true,
+      "mean_length_mm": 225.0,
+      "max_length_mm": 225.0,
+      "mean_span_ratio": 0.46,
+      "semantic_rejection_ratio": 0.4483,
+      "total_rejection_ratio": 1.0,
+      "scoring_components": {
+        "support_score": 8.4,
+        "candidate_quality_score": 0.0,
+        "candidate_ratio_score": 0.0,
+        "detail_penalty": -25.0,
+        "continuity_aspect_score": -30.0,
+        "semantic_evidence_score": 0.0,
+        "dimensional_prior_score": -15.0
+      },
+      "total_evidence_score": -61.6,
+      "rank": 6,
+      "eligibility": "REJECTED",
+      "disposition": "REJECTED_AS_SPATIAL",
+      "disposition_reason": "Zero credible HIGH/MEDIUM wall candidates (29 LOW) and non-wall aspect/span (span_ratio=0.46, offset=483.1mm)"
+    }
+  ],
+  "baseline_vs_repaired_calibration_delta": {
+    "calibration_status": {
+      "baseline": "CALIBRATED",
+      "repaired": "CALIBRATED",
+      "match": true
+    },
+    "primary_nominal_thickness_mm": {
+      "baseline": 225.0,
+      "repaired": 225.0,
+      "match": true
+    },
+    "primary_band_id": {
+      "baseline": "225_PRIMARY",
+      "repaired": "225_PRIMARY",
+      "match": true
+    },
+    "calibrated_bands_count": {
+      "baseline": 6,
+      "repaired": 6,
+      "match": true
+    },
+    "tolerances_delta": {
+      "parallel_angle_tol_deg": {
+        "baseline": 2.0,
+        "repaired": 2.0,
+        "match": true
+      },
+      "collinear_distance_tol_mm": {
+        "baseline": 25.0,
+        "repaired": 25.0,
+        "match": true
+      },
+      "collinear_angle_tol_deg": {
+        "baseline": 3.0,
+        "repaired": 3.0,
+        "match": true
+      },
+      "junction_snap_tol_mm": {
+        "baseline": 56.2,
+        "repaired": 56.2,
+        "match": true
+      },
+      "association_corridor_mm": {
+        "baseline": 75.0,
+        "repaired": 75.0,
+        "match": true
+      },
+      "min_wall_length_mm": {
+        "baseline": 225.0,
+        "repaired": 225.0,
+        "match": true
+      },
+      "max_wall_thickness_mm": {
+        "baseline": 600.0,
+        "repaired": 600.0,
+        "match": true
+      },
+      "min_opening_width_mm": {
+        "baseline": 500.0,
+        "repaired": 500.0,
+        "match": true
+      },
+      "max_opening_width_mm": {
+        "baseline": 3500.0,
+        "repaired": 3500.0,
+        "match": true
+      },
+      "endpoint_snap_tolerance_mm": {
+        "baseline": 18.0,
+        "repaired": 18.0,
+        "match": true
+      },
+      "virtual_junction_max_extension_mm": {
+        "baseline": 193.8,
+        "repaired": 193.8,
+        "match": true
+      },
+      "candidate_junction_evidence_tol_mm": {
+        "baseline": 250.0,
+        "repaired": 250.0,
+        "match": true
+      },
+      "virtual_junction_drafting_margin_mm": {
+        "baseline": 35.8,
+        "repaired": 35.8,
+        "match": true
+      },
+      "virtual_junction_cluster_radius_mm": {
+        "baseline": 35.8,
+        "repaired": 35.8,
+        "match": true
+      },
+      "virtual_junction_forward_direction_allowance_mm": {
+        "baseline": 15.8,
+        "repaired": 15.8,
+        "match": true
+      },
+      "virtual_junction_aperture_clearance_mm": {
+        "baseline": 5.6,
+        "repaired": 5.6,
+        "match": true
+      }
+    }
+  },
+  "completion_metrics_invariance": {
+    "total_completed_wall_count": 65,
+    "total_completed_wall_length_mm": 95798.5,
+    "total_newly_accepted_wall_count": 4,
+    "total_unique_wall_primitives": 153,
+    "live_verified_on_repaired_engine": true,
+    "status": "STRICTLY_INVARIANT",
+    "regression_drift": "ZERO_REGRESSION"
+  },
+  "overall_verdict": "EXACT_MATCH_ZERO_REGRESSION"
+}

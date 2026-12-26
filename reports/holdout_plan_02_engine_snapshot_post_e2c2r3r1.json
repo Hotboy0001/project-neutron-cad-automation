@@ -1,0 +1,204 @@
+{
+  "snapshot_metadata": {
+    "engine_phase": "Phase 1.5E2C2R3R1: Post-Endpoint-Incidence-Accounting-and-Aperture-Safe-Segmentation Production Source Snapshot",
+    "timestamp_iso": "2026-10-25T16:41:08.325265+00:00",
+    "status": "POST_E2C2R3R1_VERIFIED",
+    "target_drawing": "input/holdout_plan_02.dxf",
+    "target_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "regression_baseline_drawing": "input/favour_ground_floor.dxf",
+    "regression_baseline_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD"
+  },
+  "total_source_files": 38,
+  "production_source_files": {
+    "src/cad_automation\\__init__.py": {
+      "sha256": "684f236c2f0e92364cfaf19669bc6bf72d76a7b0cd3633534d47caedf6d984ed",
+      "line_count": 3,
+      "byte_count": 88
+    },
+    "src/cad_automation\\__main__.py": {
+      "sha256": "82b06df491bd1cc9ceff1ffc30f4eb46d0caac79ad84e29719da8cbd601ea67f",
+      "line_count": 6,
+      "byte_count": 124
+    },
+    "src/cad_automation\\assembly\\__init__.py": {
+      "sha256": "1ea6c0f14613899bcc5e762a65159384aa18e9bb7fa3ad7ffaa4b962f772730b",
+      "line_count": 69,
+      "byte_count": 1807
+    },
+    "src/cad_automation\\assembly\\association_models.py": {
+      "sha256": "1a6ba22d66ad092af736c7089c74b6552153c161302e5eb989cf85f650dbcc91",
+      "line_count": 403,
+      "byte_count": 27661
+    },
+    "src/cad_automation\\assembly\\completion_audits.py": {
+      "sha256": "c1db5be63c9ad6db3af8dfc83fce05b391dbacfe989b0e8ed0d032418f1ef8c2",
+      "line_count": 1484,
+      "byte_count": 71985
+    },
+    "src/cad_automation\\assembly\\models.py": {
+      "sha256": "7303755435d7b56f3e90ffdd1fc26942947d50f3721e214010a3d99c930ebb00",
+      "line_count": 292,
+      "byte_count": 15518
+    },
+    "src/cad_automation\\assembly\\opening_clustering.py": {
+      "sha256": "1259c6044c8e7df53d2e4b7b7df521b7da7529a85ee96688c6897076aa6d8081",
+      "line_count": 2078,
+      "byte_count": 104295
+    },
+    "src/cad_automation\\assembly\\opening_wall_association.py": {
+      "sha256": "9ba321d0a03ed9ab8bcf2ef7a16624cf6f718130a728bfd42367b32c3f47c54a",
+      "line_count": 1980,
+      "byte_count": 107966
+    },
+    "src/cad_automation\\assembly\\virtual_junctions.py": {
+      "sha256": "be1b05f1dcf3dfcd23c96f4f5dc4c0576f91279412e6244f1d0ba5887555d316",
+      "line_count": 1160,
+      "byte_count": 54866
+    },
+    "src/cad_automation\\assembly\\wall_candidate.py": {
+      "sha256": "af968c4ec568b7b8a754d80eaae657ac4cc855ef6b370c2fc8f05bf7ea57edd7",
+      "line_count": 1227,
+      "byte_count": 57315
+    },
+    "src/cad_automation\\assembly\\wall_network.py": {
+      "sha256": "9f3158d29b179c4fef4d37433d97235c01c8f24a4a34b42ebb64b9dd686f6455",
+      "line_count": 1725,
+      "byte_count": 82036
+    },
+    "src/cad_automation\\assembly\\wall_network_completion.py": {
+      "sha256": "ed61063e1ea1e38c72ed638eda1dea9502d7af349d4c6af9427300c13494e6a6",
+      "line_count": 3777,
+      "byte_count": 206858
+    },
+    "src/cad_automation\\cli.py": {
+      "sha256": "6bc6fe8e125e7802c6ad15f900a562034c5c2baf1e8869a9ac04abc24a778ac2",
+      "line_count": 1185,
+      "byte_count": 64674
+    },
+    "src/cad_automation\\config.py": {
+      "sha256": "0b9ba0000c955a26aa069c5ded48548a07f60528d36256cfb89ceae5bfcb8a2a",
+      "line_count": 55,
+      "byte_count": 2305
+    },
+    "src/cad_automation\\engine.py": {
+      "sha256": "23db26647cf0ef5dd87f68c5a2c385557bf3b00076be54d8196ab630158ba411",
+      "line_count": 153,
+      "byte_count": 5961
+    },
+    "src/cad_automation\\generalization\\__init__.py": {
+      "sha256": "6bec4f6e7b3c2b441e2334ad244a707fd2297ae7d604ffa61c233ddc28b70175",
+      "line_count": 42,
+      "byte_count": 1106
+    },
+    "src/cad_automation\\generalization\\calibration.py": {
+      "sha256": "dc379a9076c1deed2ac6de3416710bcfa25fcac60082d7188141cd81db5909d3",
+      "line_count": 449,
+      "byte_count": 22425
+    },
+    "src/cad_automation\\generalization\\consistency.py": {
+      "sha256": "101c50202de624521e0e289936529dc693110a20e8465ac9784472deaaeff992",
+      "line_count": 251,
+      "byte_count": 9431
+    },
+    "src/cad_automation\\generalization\\manifest.py": {
+      "sha256": "866526d0adbb79536a33900c247211df186d30bda7e5a806a606948611b8a0fb",
+      "line_count": 130,
+      "byte_count": 5214
+    },
+    "src/cad_automation\\generalization\\models.py": {
+      "sha256": "c10b8876a8f7c8808dd702d569fa1c8931faf77b71a5f3cb1db45c7020e6c4e8",
+      "line_count": 292,
+      "byte_count": 15123
+    },
+    "src/cad_automation\\generalization\\preflight.py": {
+      "sha256": "db810aa55ef62540d320c7e14af61d94ed0a9f741adf8a93a52e4c618a0ac9fe",
+      "line_count": 1482,
+      "byte_count": 73765
+    },
+    "src/cad_automation\\integrity.py": {
+      "sha256": "f0e765ffd43d0ef91b276edc67743991a90ce658c1479f81af2532f6958ccbf5",
+      "line_count": 685,
+      "byte_count": 26214
+    },
+    "src/cad_automation\\models\\__init__.py": {
+      "sha256": "46c5ad1ebd7e350153ab49f4c68cd86cb05a39652cda7028d6093d49c80dfbf4",
+      "line_count": 25,
+      "byte_count": 514
+    },
+    "src/cad_automation\\models\\geometry.py": {
+      "sha256": "e55247d93dc0cbbbd389f8d04b49bdb0fb39d8e97cbfdea8e66c38b0853b0d53",
+      "line_count": 47,
+      "byte_count": 1795
+    },
+    "src/cad_automation\\models\\issue.py": {
+      "sha256": "9aa682604a8d416ff9f5d2f064b335417036d9135be0b9e7a2c4b9a3a5e03058",
+      "line_count": 105,
+      "byte_count": 5280
+    },
+    "src/cad_automation\\normalization\\__init__.py": {
+      "sha256": "b92f39cf929b650a3220466244d6118631aa7dda68c818f5122181e5927f9375",
+      "line_count": 5,
+      "byte_count": 143
+    },
+    "src/cad_automation\\normalization\\normalizer.py": {
+      "sha256": "2d8f23618e26e36213f0269ad403cce0886c48a209bbdf7f5725b675ad998580",
+      "line_count": 138,
+      "byte_count": 5408
+    },
+    "src/cad_automation\\parser\\__init__.py": {
+      "sha256": "d11a96fdc5bc440d9fd5eff4ca38aeb05aad2a07591d150122987f67dcc46d2d",
+      "line_count": 5,
+      "byte_count": 131
+    },
+    "src/cad_automation\\parser\\dxf_parser.py": {
+      "sha256": "23eef5cdad607a9ffd5bc8ea2f70283a13cd2d4e9ac50281cef0952fc1fa3965",
+      "line_count": 158,
+      "byte_count": 5845
+    },
+    "src/cad_automation\\reporting\\__init__.py": {
+      "sha256": "7b3de3dad3e264aa766fbe2da9d51e77478617963a410c4fbec4e4f082bbfc64",
+      "line_count": 5,
+      "byte_count": 126
+    },
+    "src/cad_automation\\reporting\\report_generator.py": {
+      "sha256": "afd33931a6d4b216849f50bbc4978947bc77ddd2f74314255fff27ad396dd5ad",
+      "line_count": 168,
+      "byte_count": 6618
+    },
+    "src/cad_automation\\semantic_resolver.py": {
+      "sha256": "25482c13eeaab917fe92a3e272ab7731f90503047d8952c1de9d37fcb1f2757a",
+      "line_count": 137,
+      "byte_count": 5529
+    },
+    "src/cad_automation\\units.py": {
+      "sha256": "df579c65863b9b3bacfbe0ec9dcaf5f165fb85356b6780e44743e7e61a78f791",
+      "line_count": 89,
+      "byte_count": 2856
+    },
+    "src/cad_automation\\validators\\__init__.py": {
+      "sha256": "5f3fa915ead867d79dc66636177844f7a7f8dea90338b999a5280d5c5db0e803",
+      "line_count": 14,
+      "byte_count": 431
+    },
+    "src/cad_automation\\validators\\base.py": {
+      "sha256": "83edeb46a42a1ae794d15fef838bc11a7fe4cd90114eedaefb5c3f2d7a7e85cf",
+      "line_count": 64,
+      "byte_count": 2051
+    },
+    "src/cad_automation\\validators\\duplicates.py": {
+      "sha256": "ee946a838ecc8a250f7ddb17284b6cd71da9a12c0159684eec6cf8b4d85adf14",
+      "line_count": 246,
+      "byte_count": 9573
+    },
+    "src/cad_automation\\validators\\openings.py": {
+      "sha256": "a38c03e9cd16bcc7535a2c78806104c2263cd738021675b5b48f800f2e16b635",
+      "line_count": 177,
+      "byte_count": 7647
+    },
+    "src/cad_automation\\validators\\walls.py": {
+      "sha256": "304c0e49e1f960f3959c57055b3c4c8f46b40c27ff8b11c60b76d3abc61286ad",
+      "line_count": 232,
+      "byte_count": 10259
+    }
+  }
+}

@@ -1,0 +1,1623 @@
+{
+  "report_type": "OPT_IN_TWO_FLANK_APERTURE_SHADOW_REPORT",
+  "generated_utc": "2026-12-01T20:37:50.073264+00:00",
+  "shadow_reporting_only": true,
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "constraints": {
+    "unique_host_promoted": false,
+    "frozen_associations_modified": false,
+    "frozen_gaps_modified": false,
+    "adds_graph_edge": false,
+    "physical_attachment_promoted": false,
+    "continuity_through_aperture": false,
+    "default_cad_outputs_changed": false
+  },
+  "source_integrity": {
+    "dxf": {
+      "path": "input/holdout_plan_03.dxf",
+      "sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2"
+    },
+    "completion_json": {
+      "path": "reports/holdout_plan_03_wall_network_completion.json",
+      "sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4"
+    },
+    "dependencies": {
+      "seed_wall_network": {
+        "path": "reports\\holdout_plan_03_wall_network.json",
+        "sha256": "5D782DD6C73D07EF9ACDE148C0217E38295604ADE520DF57A8E70EABCD5C210E"
+      },
+      "opening_clusters": {
+        "path": "reports\\holdout_plan_03_opening_clusters.json",
+        "sha256": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F"
+      },
+      "opening_wall_associations": {
+        "path": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334"
+      }
+    },
+    "shadow_comparison_json": {
+      "path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+      "sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+    }
+  },
+  "calibration": {
+    "unit": "millimetres",
+    "scale_to_mm": 1.0,
+    "default_wall_thickness_mm": 113.4
+  },
+  "wall_network_counts": {
+    "base_completed_walls_count": 29,
+    "evaluated_walls_count": 35,
+    "frozen_associations_count": 28,
+    "preserved_gaps_count": 26
+  },
+  "summary": {
+    "evaluated_openings_count": 28,
+    "admitted_count": 9,
+    "verified_unprotected_two_flank_windows_count": 7,
+    "legacy_protected_gap_corroborated_count": 2,
+    "excluded_or_review_count": 19,
+    "stage_difference_count": 6,
+    "tolerances": {
+      "angular_tolerance_deg": 15.0,
+      "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+      "host_corridor_tolerance_mm": 75.6,
+      "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+      "max_flank_endpoint_distance_mm": 200.0,
+      "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+      "aperture_interior_overlap_tolerance_mm": 5.0,
+      "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+      "min_usable_flank_length_mm": 25.0,
+      "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+      "unit_scale_used": 1.0,
+      "detected_unit": "millimetres",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "default_wall_thickness_mm": 113.4
+    }
+  },
+  "admitted_records": [
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "160",
+        "161",
+        "162"
+      ],
+      "aperture_endpoints": [
+        [
+          20542835.75,
+          -381618.0
+        ],
+        [
+          20542835.75,
+          -380414.0
+        ]
+      ],
+      "aperture_width_mm": 1204.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "primitive_handles": [
+          "79",
+          "7A",
+          "83"
+        ],
+        "projected_interval_mm": [
+          -2284.0,
+          4.0
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "15D",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-123E3377",
+        "primitive_handles": [
+          "78",
+          "82"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          2488.5
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "15C",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-123E3377",
+        "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-B90940F4",
+          "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-123E3377",
+          "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "AMBIGUOUS_HOST",
+        "host_wall_id": null,
+        "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-35D1B693",
+        "score_margin": 0.0,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-8CF637B5",
+          "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+          "opening_type": "WINDOW",
+          "association_status": "AMBIGUOUS_HOST",
+          "host_wall_id": null,
+          "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-35D1B693",
+          "runner_up_candidate_score": 0.751,
+          "score_margin": 0.0,
+          "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-123E3377 (score 0.75) and WALL-WALL-GEOM-35D1B693 (score 0.75) with close score margin (0.00 <= 0.10)",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": true,
+        "host_changed": true,
+        "changed_between_stages": true,
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-123E3377",
+        "shadow_or_post_stage": "AMBIGUOUS_HOST / None"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+      "opening_type": "WINDOW",
+      "evidence_tier": "LEGACY_PROTECTED_GAP_CORROBORATED_TWO_FLANK",
+      "source_primitive_handles": [
+        "17F",
+        "180",
+        "181"
+      ],
+      "aperture_endpoints": [
+        [
+          20549660.75,
+          -394362.0
+        ],
+        [
+          20549660.75,
+          -393158.0
+        ]
+      ],
+      "aperture_width_mm": 1204.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+        "primitive_handles": [
+          "9F",
+          "A8"
+        ],
+        "projected_interval_mm": [
+          -817.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "178",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "primitive_handles": [
+          "9E",
+          "A7"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          2104.5
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "177",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-39E5BDC6",
+        "score_margin": 0.001,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-6A33F863",
+          "opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-39E5BDC6",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-39E5BDC6",
+        "score_margin": 0.001,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-6A33F863",
+          "opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-39E5BDC6",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": false,
+        "host_changed": false,
+        "changed_between_stages": false,
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-2E745B7D",
+        "shadow_or_post_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-2E745B7D"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      },
+      "original_gap": {
+        "gap_id": "GAP-EXP-018",
+        "gap_status": "PROVISIONAL_GAP",
+        "host_wall_assembly_id": "WALL-WALL-GEOM-2E745B7D",
+        "matched_oa_gap_id": null,
+        "source_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+        "source_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "preserved_unchanged": true
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "182",
+        "183",
+        "184"
+      ],
+      "aperture_endpoints": [
+        [
+          20549660.75,
+          -392257.5
+        ],
+        [
+          20549660.75,
+          -391053.5
+        ]
+      ],
+      "aperture_width_mm": 1204.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "primitive_handles": [
+          "9E",
+          "A7"
+        ],
+        "projected_interval_mm": [
+          -904.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "176",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "primitive_handles": [
+          "9D",
+          "A5",
+          "A6"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          2650.0
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "175",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+        "host_wall_id": null,
+        "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-3F9A27E0",
+          "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+          "opening_type": "WINDOW",
+          "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+          "host_wall_id": null,
+          "winning_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+          "winning_candidate_score": 0.75,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "Nearest wall WALL-WALL-GEOM-2E745B7D nearby but rejected: Longitudinal distance too far from wall endpoints (602.0mm > 600mm)",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-887C937C",
+        "winning_candidate_id": "WALL-WALL-GEOM-887C937C",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+        "score_margin": 0.001,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-5841B8A9",
+          "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-887C937C",
+          "winning_candidate_id": "WALL-WALL-GEOM-887C937C",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-2E745B7D",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm before_start); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": true,
+        "host_changed": true,
+        "changed_between_stages": true,
+        "frozen_pre_completion": "REJECTED_GEOMETRIC_MISMATCH / None",
+        "shadow_or_post_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-887C937C"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "188",
+        "189",
+        "18A"
+      ],
+      "aperture_endpoints": [
+        [
+          20549660.75,
+          -386130.5
+        ],
+        [
+          20549660.75,
+          -384926.5
+        ]
+      ],
+      "aperture_width_mm": 1204.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "primitive_handles": [
+          "9B",
+          "A3"
+        ],
+        "projected_interval_mm": [
+          -622.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "16E",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "primitive_handles": [
+          "32B",
+          "32C",
+          "9A"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          2245.0
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "16D",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+        "host_wall_id": null,
+        "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-38E7ECAE",
+          "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+          "opening_type": "WINDOW",
+          "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+          "host_wall_id": null,
+          "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+          "winning_candidate_score": 0.75,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "Nearest wall WALL-WALL-GEOM-F923B338 nearby but rejected: Longitudinal distance too far from wall endpoints (602.0mm > 600mm)",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "winning_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "score_margin": 0.001,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-942F69F9",
+          "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "winning_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-F923B338",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm before_start); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": true,
+        "host_changed": true,
+        "changed_between_stages": true,
+        "frozen_pre_completion": "REJECTED_GEOMETRIC_MISMATCH / None",
+        "shadow_or_post_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-3A3FD284"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "163",
+        "164",
+        "165"
+      ],
+      "aperture_endpoints": [
+        [
+          20549660.75,
+          -381618.0
+        ],
+        [
+          20549660.75,
+          -380414.0
+        ]
+      ],
+      "aperture_width_mm": 1204.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "primitive_handles": [
+          "99",
+          "A1",
+          "A2"
+        ],
+        "projected_interval_mm": [
+          -1667.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "15F",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "primitive_handles": [
+          "98",
+          "A0"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          2488.5
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "15E",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "winning_candidate_id": "WALL-WALL-GEOM-C4BFABDA",
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-C461D69C",
+          "opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-C4BFABDA",
+          "winning_candidate_id": "WALL-WALL-GEOM-C4BFABDA",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "winning_candidate_id": "WALL-WALL-GEOM-C4BFABDA",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+        "score_margin": 0.001,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-C461D69C",
+          "opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-C4BFABDA",
+          "winning_candidate_id": "WALL-WALL-GEOM-C4BFABDA",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": false,
+        "host_changed": false,
+        "changed_between_stages": false,
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-C4BFABDA",
+        "shadow_or_post_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-C4BFABDA"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "155",
+        "157",
+        "158"
+      ],
+      "aperture_endpoints": [
+        [
+          20543895.5,
+          -379073.25
+        ],
+        [
+          20545095.5,
+          -379073.25
+        ]
+      ],
+      "aperture_width_mm": 1200.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-EF5B561F",
+        "primitive_handles": [
+          "71",
+          "75"
+        ],
+        "projected_interval_mm": [
+          -1003.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "151",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "primitive_handles": [
+          "72",
+          "73",
+          "76"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          3383.5
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "152",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 0.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-EF5B561F",
+        "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-DF09F92B",
+          "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+          "winning_candidate_score": 0.75,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (600.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "AMBIGUOUS_HOST",
+        "host_wall_id": null,
+        "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+        "score_margin": 0.0,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-6A9CDAF8",
+          "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+          "opening_type": "WINDOW",
+          "association_status": "AMBIGUOUS_HOST",
+          "host_wall_id": null,
+          "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+          "winning_candidate_score": 0.75,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.0,
+          "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-EF5B561F (score 0.75) and WALL-WALL-GEOM-354B21E2 (score 0.75) with close score margin (0.00 <= 0.10)",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": true,
+        "host_changed": true,
+        "changed_between_stages": true,
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-EF5B561F",
+        "shadow_or_post_stage": "AMBIGUOUS_HOST / None"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "159",
+        "15A",
+        "15B"
+      ],
+      "aperture_endpoints": [
+        [
+          20547279.0,
+          -379073.25
+        ],
+        [
+          20548479.0,
+          -379073.25
+        ]
+      ],
+      "aperture_width_mm": 1200.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "primitive_handles": [
+          "72",
+          "73",
+          "76"
+        ],
+        "projected_interval_mm": [
+          -2183.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "153",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-23602D5F",
+        "primitive_handles": [
+          "74",
+          "77"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          2325.5
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "154",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 0.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-23602D5F",
+        "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-D3F6F358",
+          "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-23602D5F",
+          "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+          "winning_candidate_score": 0.75,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (600.0mm before_start); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "AMBIGUOUS_HOST",
+        "host_wall_id": null,
+        "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+        "score_margin": 0.0,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-FF2E217F",
+          "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+          "opening_type": "WINDOW",
+          "association_status": "AMBIGUOUS_HOST",
+          "host_wall_id": null,
+          "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+          "winning_candidate_score": 0.75,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.0,
+          "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-23602D5F (score 0.75) and WALL-WALL-GEOM-354B21E2 (score 0.75) with close score margin (0.00 <= 0.10)",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": true,
+        "host_changed": true,
+        "changed_between_stages": true,
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-23602D5F",
+        "shadow_or_post_stage": "AMBIGUOUS_HOST / None"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+      "opening_type": "WINDOW",
+      "evidence_tier": "LEGACY_PROTECTED_GAP_CORROBORATED_TWO_FLANK",
+      "source_primitive_handles": [
+        "185",
+        "186",
+        "187"
+      ],
+      "aperture_endpoints": [
+        [
+          20549660.75,
+          -387953.0
+        ],
+        [
+          20549660.75,
+          -386749.0
+        ]
+      ],
+      "aperture_width_mm": 1204.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-E559F80D",
+        "primitive_handles": [
+          "9C",
+          "A4"
+        ],
+        "projected_interval_mm": [
+          -501.5,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "170",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "primitive_handles": [
+          "9B",
+          "A3"
+        ],
+        "projected_interval_mm": [
+          1200.0,
+          1822.5
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "16F",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-F923B338",
+        "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+        "score_margin": 0.001,
+        "matched_gap_id": "GAP-OPN-001",
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-01EDBEAC",
+          "opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-F923B338",
+          "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": "GAP-OPN-001"
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "PROVISIONAL_HOST",
+        "host_wall_id": "WALL-WALL-GEOM-F923B338",
+        "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+        "score_margin": 0.001,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-01EDBEAC",
+          "opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+          "opening_type": "WINDOW",
+          "association_status": "PROVISIONAL_HOST",
+          "host_wall_id": "WALL-WALL-GEOM-F923B338",
+          "winning_candidate_id": "WALL-WALL-GEOM-F923B338",
+          "winning_candidate_score": 0.751,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-E559F80D",
+          "runner_up_candidate_score": 0.75,
+          "score_margin": 0.001,
+          "status_selection_reason": "Opening aperture projects outside reconstructed wall span (598.0mm after_end); wall network segment terminates before opening center",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": false,
+        "host_changed": false,
+        "changed_between_stages": false,
+        "frozen_pre_completion": "PROVISIONAL_HOST / WALL-WALL-GEOM-F923B338",
+        "shadow_or_post_stage": "PROVISIONAL_HOST / WALL-WALL-GEOM-F923B338"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      },
+      "original_gap": {
+        "gap_id": "GAP-EXP-025",
+        "gap_status": "PROVISIONAL_GAP",
+        "host_wall_assembly_id": "WALL-WALL-GEOM-F923B338",
+        "matched_oa_gap_id": "GAP-OPN-001",
+        "source_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+        "source_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "preserved_unchanged": true
+      }
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+      "opening_type": "WINDOW",
+      "evidence_tier": "VERIFIED_UNPROTECTED_TWO_FLANK_WINDOW",
+      "source_primitive_handles": [
+        "197",
+        "198",
+        "199"
+      ],
+      "aperture_endpoints": [
+        [
+          20549660.75,
+          -383885.5
+        ],
+        [
+          20549660.75,
+          -383281.5
+        ]
+      ],
+      "aperture_width_mm": 604.0,
+      "before_flank": {
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "primitive_handles": [
+          "32B",
+          "32C",
+          "9A"
+        ],
+        "projected_interval_mm": [
+          -1045.0,
+          0.0
+        ],
+        "distance_to_jamb_mm": 0.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "168",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 0.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "after_flank": {
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "primitive_handles": [
+          "99",
+          "A1",
+          "A2"
+        ],
+        "projected_interval_mm": [
+          600.0,
+          2267.5
+        ],
+        "distance_to_jamb_mm": 4.0,
+        "normal_offset_mm": 0.0,
+        "angular_difference_deg": 0.0,
+        "jamb_end_caps": [
+          {
+            "handle": "167",
+            "layer": "0",
+            "length_mm": 112.5,
+            "distance_to_jamb_mm": 4.0,
+            "angle_to_wall_deg": 90.0
+          }
+        ]
+      },
+      "calibrated_overlap_mm": 4.0,
+      "max_angular_difference_deg": 0.0,
+      "reversal_direction_invariant": true,
+      "disjoint_primitive_ownership": true,
+      "aperture_interference_free": true,
+      "shadow_unique_host_wall_id": null,
+      "adds_graph_edge": false,
+      "physical_attachment_promoted": false,
+      "continuity_through_aperture": false,
+      "frozen_pre_completion_association": {
+        "stage": "FROZEN_PRE_COMPLETION_BASELINE",
+        "source_artifact": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "association_status": "UNHOSTED_NETWORK_COVERAGE",
+        "host_wall_id": null,
+        "winning_candidate_id": null,
+        "runner_up_candidate_id": null,
+        "score_margin": null,
+        "matched_gap_id": null,
+        "record_mutated": false,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-0052861C",
+          "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+          "opening_type": "WINDOW",
+          "association_status": "UNHOSTED_NETWORK_COVERAGE",
+          "host_wall_id": null,
+          "winning_candidate_id": null,
+          "winning_candidate_score": null,
+          "runner_up_candidate_id": null,
+          "runner_up_candidate_score": null,
+          "score_margin": null,
+          "status_selection_reason": "No reconstructed wall assemblies within search radius (1,500mm)",
+          "matched_gap_id": null
+        }
+      },
+      "shadow_or_post_stage_association": {
+        "stage": "SHADOW_STAGE_POST_REPAIR",
+        "derived_from_shadow_evaluation": true,
+        "source_artifact": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "source_artifact_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+        "association_status": "AMBIGUOUS_HOST",
+        "host_wall_id": null,
+        "winning_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+        "runner_up_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+        "score_margin": 0.002,
+        "matched_gap_id": null,
+        "snapshot": {
+          "association_id": "ASSOC-WIN-0052861C",
+          "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+          "opening_type": "WINDOW",
+          "association_status": "AMBIGUOUS_HOST",
+          "host_wall_id": null,
+          "winning_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+          "winning_candidate_score": 0.876,
+          "runner_up_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+          "runner_up_candidate_score": 0.874,
+          "score_margin": 0.002,
+          "status_selection_reason": "Two competitive host walls detected: WALL-WALL-GEOM-5C32BCF2 (score 0.88) and WALL-WALL-GEOM-3A3FD284 (score 0.87) with close score margin (0.00 <= 0.10)",
+          "matched_gap_id": null
+        }
+      },
+      "stage_difference": {
+        "status_changed": true,
+        "host_changed": false,
+        "changed_between_stages": true,
+        "frozen_pre_completion": "UNHOSTED_NETWORK_COVERAGE / None",
+        "shadow_or_post_stage": "AMBIGUOUS_HOST / None"
+      },
+      "source_provenance": {
+        "dxf_path": "input/holdout_plan_03.dxf",
+        "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "completion_path": "reports/holdout_plan_03_wall_network_completion.json",
+        "completion_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+        "shadow_comparison_path": "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json",
+        "shadow_comparison_sha256": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4"
+      }
+    }
+  ],
+  "excluded_or_review_records": [
+    {
+      "opening_id": "OBJ-DOOR-GEOM-5DD0CD64",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_OPENING_REVIEW",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_OPENING_REVIEW",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-6264E427",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "PROVISIONAL_HOST",
+      "frozen_pre_completion_host": "WALL-WALL-GEOM-91D75C47",
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-91D75C47",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "UNHOSTED_NETWORK_COVERAGE",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-782B091C",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-B286295C",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "UNHOSTED_NETWORK_COVERAGE",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-2F50495F",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-69B6B179",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-CF82FF57",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-A5A1281C",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-216C7A8A",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "PROVISIONAL_HOST",
+      "frozen_pre_completion_host": "WALL-WALL-GEOM-FBF175A4",
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-FBF175A4",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-3301C152",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-8D3F41E6",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-EFDD232D",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "UNHOSTED_NETWORK_COVERAGE",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-865BFF69",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-DOOR-GEOM-27DC1DCA",
+      "opening_type": "DOOR",
+      "exclusion_status": "REJECTED_NON_WINDOW_OPENING",
+      "reason": "Opening type 'DOOR' is excluded from two-flank window evidence",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-EC862C6C",
+      "opening_type": "WINDOW",
+      "exclusion_status": "REJECTED_ONE_SIDED_OR_MISSING_FLANK",
+      "reason": "Aperture lacks longitudinal wall bracketing evidence on both sides.",
+      "frozen_pre_completion_status": "UNHOSTED_NETWORK_COVERAGE",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "UNHOSTED_NETWORK_COVERAGE",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-B87BE43E",
+      "opening_type": "WINDOW",
+      "exclusion_status": "REJECTED_ONE_SIDED_OR_MISSING_FLANK",
+      "reason": "Aperture lacks longitudinal wall bracketing evidence on both sides.",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "shadow_or_post_stage_host": null,
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+      "opening_type": "WINDOW",
+      "exclusion_status": "REJECTED_ONE_SIDED_OR_MISSING_FLANK",
+      "reason": "Flanking wall present on after-gap side (WALL-WALL-GEOM-732AF5C2) only; missing before-gap flanking wall.",
+      "frozen_pre_completion_status": "PROVISIONAL_HOST",
+      "frozen_pre_completion_host": "WALL-WALL-GEOM-732AF5C2",
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-732AF5C2",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-A0C09B7C",
+      "opening_type": "WINDOW",
+      "exclusion_status": "REJECTED_ONE_SIDED_OR_MISSING_FLANK",
+      "reason": "Flanking wall present on after-gap side (WALL-WALL-GEOM-91D0A883) only; missing before-gap flanking wall.",
+      "frozen_pre_completion_status": "PROVISIONAL_HOST",
+      "frozen_pre_completion_host": "WALL-WALL-GEOM-91D0A883",
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-91D0A883",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+      "opening_type": "WINDOW",
+      "exclusion_status": "REJECTED_ONE_SIDED_OR_MISSING_FLANK",
+      "reason": "Flanking wall present on after-gap side (WALL-WALL-GEOM-35D1B693) only; missing before-gap flanking wall.",
+      "frozen_pre_completion_status": "UNHOSTED_NETWORK_COVERAGE",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-35D1B693",
+      "gap_id": null,
+      "gap_status": null
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+      "opening_type": "WINDOW",
+      "exclusion_status": "EXCLUDED_PROTECTED_AMBIGUOUS_GAP",
+      "reason": "Existing protected gap GAP-EXP-017 (status=AMBIGUOUS_GAP) is excluded",
+      "frozen_pre_completion_status": "AMBIGUOUS_HOST",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "AMBIGUOUS_HOST",
+      "shadow_or_post_stage_host": null,
+      "gap_id": "GAP-EXP-017",
+      "gap_status": "AMBIGUOUS_GAP"
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-61774476",
+      "opening_type": "WINDOW",
+      "exclusion_status": "REJECTED_ONE_SIDED_OR_MISSING_FLANK",
+      "reason": "Flanking wall present on before-gap side (WALL-WALL-GEOM-887C937C) only; missing after-gap flanking wall.",
+      "frozen_pre_completion_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "frozen_pre_completion_host": null,
+      "shadow_or_post_stage_status": "PROVISIONAL_HOST",
+      "shadow_or_post_stage_host": "WALL-WALL-GEOM-887C937C",
+      "gap_id": null,
+      "gap_status": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "evaluation_type": "AGGREGATE_SYNTHESIS_READINESS_AUDIT",
+    "timestamp": "2026-11-25T18:25:10.480197+00:00",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_command": "audit-completion",
+    "producing_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+    "producing_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "schema_version": "1.0"
+  },
+  "shadow_completion_geometry_status": "SHADOW_COMPLETION_GEOMETRY_PASSED",
+  "overall_synthesis_ready": false,
+  "downstream_semantic_synthesis_ready": false,
+  "downstream_semantic_synthesis_status": "REVIEW_REQUIRED",
+  "downstream_automatic_correction_allowed": false,
+  "readiness_verdict": "REVIEW_REQUIRED",
+  "verdict_description": "SHADOW_COMPLETION_GEOMETRY_PASSED: Completed wall geometry, two-sided gap bracketing, and zero new wall-aperture interference all passed. Downstream semantic synthesis and automatic correction are fail-closed (REVIEW_REQUIRED) until manual/visual topology review resolves: 35/58 physical endpoints remain unresolved (ratio=0.6034); 15 virtual connected component(s) remain; 5 isolated single-wall component(s) require manual/visual topology review. Not a geometry collision failure.",
+  "total_blocking_reasons": 1,
+  "blocking_reasons": [
+    "TOPOLOGY_REVIEW_REQUIRED: Topology quality audit requires manual/visual topology review (REVIEW_REQUIRED)."
+  ],
+  "review_findings": [
+    "35/58 physical endpoints remain unresolved (ratio=0.6034)",
+    "15 virtual connected component(s) remain",
+    "5 isolated single-wall component(s) require manual/visual topology review"
+  ],
+  "prerequisite_audit_verdicts": {
+    "source_integrity": "VERIFIED",
+    "calibration": "CALIBRATED",
+    "dependency_closure": "VERIFIED",
+    "geometry_reconciliation": "VERIFIED_EXACT_RECONCILIATION",
+    "aperture_interference": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+    "gap_bracketing": "PASSED_ZERO_DISCREPANCIES",
+    "topology_consistency": "PASSED_WITH_REVIEW_FINDINGS",
+    "topology_quality": "REVIEW_REQUIRED"
+  },
+  "source_artifact_hashes": {
+    "source_dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_completion_json_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "gap_bracketing_geometry_audit_sha256": "129DF4EF6B34596EC259A6A584C9422676A237B338291851CE708E0C3C399B97",
+    "full_network_aperture_interference_audit_sha256": "B4D0DE278C1E9CFB47141F5E9F2555F0B2328F9CA0EF4B1496C3C1FC354F8A92",
+    "wall_network_completion_consistency_audit_sha256": "3AF2404186370B677053540519DDB0EB6607B637796BEA7FF84BEFD8C7A6DF20",
+    "virtual_junction_audit_sha256": "CD8FFA77B4FC66155EF673DEFE2B1E53D6C112325D85E6375388F1CD3F6328BD",
+    "topology_quality_audit_sha256": "86B2808F5785A33D50C743F9630100C860B1FB1E18A1C2776437934445814521",
+    "endpoint_incidence_audit_sha256": "E49F08EB655B825CA85E27EF6A01B2973DB7A4CED6F78BA643BB24FB7D68E970"
+  }
+}

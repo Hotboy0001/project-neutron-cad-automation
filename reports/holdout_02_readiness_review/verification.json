@@ -1,0 +1,3257 @@
+{
+  "verification_metadata": {
+    "evaluation_type": "HOLDOUT_02_SHADOW_READINESS_REVIEW",
+    "timestamp_utc": "2026-11-26T16:45:56.947458+00:00",
+    "shadow_mode": true,
+    "downstream_synthesis_readiness": "REVIEW_REQUIRED",
+    "production_readiness_flags_unchanged": true,
+    "codex_reproduced_source_comparison": "reports/holdout_02_topology_shadow_repair_codex_verify/holdout_plan_03_shadow_comparison.json",
+    "codex_reproduced_verification": "reports/holdout_02_topology_shadow_repair_codex_verify/verification.json"
+  },
+  "source_and_input_integrity": {
+    "input/holdout_plan_03.dxf": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "reports/holdout_plan_03_wall_network_completion.json": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "reports/holdout_plan_03_opening_clusters.json": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+    "reports/holdout_plan_03_opening_wall_associations.json": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+    "reports/holdout_02_topology_shadow_repair_codex_verify/holdout_plan_03_shadow_comparison.json": "1B3ACA4D3DAED583BB38C5223ED92ACE9DD79B7DCDDAF79DC5287E415E727D29",
+    "reports/holdout_02_topology_shadow_repair_codex_verify/verification.json": "CF7300DF7E4F57F6B587397C199D289C18CA4C5EAF38F66245A7ED6A63AAD36C",
+    "reports/holdout_02_topology_shadow_repair/summary.md": "958EBA9237C4F2CD01EF62BB42D0AFD00C1425E8BB81F71E273EAD1D4D5CAB0B",
+    "reports/holdout_plan_03_endpoint_topology_review.md": "1E6522CA31A9C25EF6F08DBB1CE7FA9ED8F4D02A355583F1B8DDFB6BB8BCA24B"
+  },
+  "physical_vs_virtual_cross_checks": {
+    "baseline_frozen": {
+      "walls_count": 29,
+      "total_length_mm": 43838.5,
+      "unique_wall_primitives": 73,
+      "physical_connections": "0/58 (unresolved: 58)",
+      "virtual_attachments": "23/58 (unattached: 35)",
+      "corners_t_cross": [
+        9,
+        5,
+        0
+      ],
+      "virtual_edges_components": [
+        14,
+        15
+      ]
+    },
+    "shadow_codex_verify": {
+      "walls_count": 34,
+      "total_length_mm": 52472.5,
+      "unique_wall_primitives": 88,
+      "physical_connections": "0/68 (unresolved: 68)",
+      "virtual_attachments": "29/68 (unattached: 39)",
+      "corners_t_cross": [
+        10,
+        9,
+        0
+      ],
+      "virtual_edges_components": [
+        19,
+        15
+      ]
+    },
+    "reconciliation_equation_verified": "35 frozen - 6 resolved + 10 new = 39 shadow unattached virtual endpoints",
+    "physical_and_virtual_kept_separate": true,
+    "review_candidates_not_counted_as_resolved": true
+  },
+  "geometry_ownership_gap_invariance": {
+    "duplicate_primitive_ownership": false,
+    "wall_vs_opening_primitive_overlap": [],
+    "preserved_provisional_gaps": [
+      {
+        "id": "GAP-EXP-018",
+        "status": "PROVISIONAL_GAP",
+        "width_mm": 1204.0,
+        "walls": [
+          "WALL-WALL-GEOM-2E745B7D",
+          "WALL-WALL-GEOM-39E5BDC6"
+        ]
+      },
+      {
+        "id": "GAP-EXP-025",
+        "status": "PROVISIONAL_GAP",
+        "width_mm": 1204.0,
+        "walls": [
+          "WALL-WALL-GEOM-E559F80D",
+          "WALL-WALL-GEOM-F923B338"
+        ]
+      }
+    ],
+    "e16_e22_break_preserved_unresolved": true,
+    "ff_owners": [],
+    "e26_virtual_l_preserved": {
+      "coordinate": [
+        20546448.2,
+        -384398.2
+      ],
+      "walls": [
+        "WALL-WALL-GEOM-6CABDE16",
+        "WALL-WALL-GEOM-7C4A8F80"
+      ],
+      "overshoot_mm": 56.2,
+      "face_turns": {
+        "outer_corner": [
+          20546391.95,
+          -384341.95
+        ],
+        "inner_corner": [
+          20546504.45,
+          -384454.45
+        ],
+        "outer_face_handles": [
+          "2B2",
+          "8F"
+        ],
+        "outer_snap_distances_mm": [
+          0.07,
+          0.07
+        ],
+        "inner_face_handles": [
+          "C5",
+          "91"
+        ],
+        "inner_snap_distances_mm": [
+          0.07,
+          0.07
+        ]
+      }
+    },
+    "full_network_aperture_interference": {
+      "proper_centerline_crossings_count": 0,
+      "collinear_aperture_interior_overlaps_count": 0,
+      "permitted_endpoint_contacts_count": 24,
+      "safe_no_contact_count": 928,
+      "newly_accepted_walls_crossings_count": 0,
+      "newly_accepted_walls_overlaps_count": 0,
+      "seed_walls_overlaps_count": 0,
+      "audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+      "audit_description": "Zero aperture interference across full completed network (zero newly accepted wall violations and zero seed wall overlaps).",
+      "newly_accepted_walls_interference_summary": {
+        "crossings_count": 0,
+        "overlaps_count": 0,
+        "status": "PASSED"
+      },
+      "seed_walls_interference_summary": {
+        "overlaps_count": 0,
+        "status": "ZERO_SEED_INTERFERENCE"
+      }
+    }
+  },
+  "endpoint_reconciliation": {
+    "resolved_original_endpoints_count": 6,
+    "resolved_original_endpoints": [
+      {
+        "marker": "E25",
+        "wall_id": "WALL-WALL-GEOM-865BFF69",
+        "endpoint_role": "START",
+        "endpoint_coordinate": [
+          20542892.0,
+          -383397.8
+        ],
+        "virtual_node_id": "VJ-NODE-010",
+        "junction_type": "T_JUNCTION",
+        "node_coordinate": [
+          20542835.8,
+          -383397.8
+        ],
+        "connected_walls": [
+          "WALL-WALL-GEOM-35D1B693",
+          "WALL-WALL-GEOM-865BFF69"
+        ],
+        "physical_status_unchanged": "UNRESOLVED_ENDPOINT"
+      },
+      {
+        "marker": "E26",
+        "wall_id": "WALL-WALL-GEOM-7C4A8F80",
+        "endpoint_role": "START",
+        "endpoint_coordinate": [
+          20546448.2,
+          -384342.0
+        ],
+        "virtual_node_id": "VJ-NODE-015",
+        "junction_type": "CORNER_L",
+        "node_coordinate": [
+          20546448.2,
+          -384398.2
+        ],
+        "connected_walls": [
+          "WALL-WALL-GEOM-6CABDE16",
+          "WALL-WALL-GEOM-7C4A8F80"
+        ],
+        "physical_status_unchanged": "UNRESOLVED_ENDPOINT"
+      },
+      {
+        "marker": "E28",
+        "wall_id": "WALL-WALL-GEOM-DE475995",
+        "endpoint_role": "START",
+        "endpoint_coordinate": [
+          20546248.2,
+          -379129.5
+        ],
+        "virtual_node_id": "VJ-NODE-013",
+        "junction_type": "T_JUNCTION",
+        "node_coordinate": [
+          20546248.2,
+          -379073.2
+        ],
+        "connected_walls": [
+          "WALL-WALL-GEOM-354B21E2",
+          "WALL-WALL-GEOM-DE475995"
+        ],
+        "physical_status_unchanged": "UNRESOLVED_ENDPOINT"
+      },
+      {
+        "marker": "E29",
+        "wall_id": "WALL-WALL-GEOM-6CABDE16",
+        "endpoint_role": "END",
+        "endpoint_coordinate": [
+          20549604.5,
+          -384398.2
+        ],
+        "virtual_node_id": "VJ-NODE-016",
+        "junction_type": "T_JUNCTION",
+        "node_coordinate": [
+          20549660.8,
+          -384398.2
+        ],
+        "connected_walls": [
+          "WALL-WALL-GEOM-3A3FD284",
+          "WALL-WALL-GEOM-6CABDE16"
+        ],
+        "physical_status_unchanged": "UNRESOLVED_ENDPOINT"
+      },
+      {
+        "marker": "E30",
+        "wall_id": "WALL-WALL-GEOM-BE28653A",
+        "endpoint_role": "END",
+        "endpoint_coordinate": [
+          20549604.5,
+          -390123.2
+        ],
+        "virtual_node_id": "VJ-NODE-017",
+        "junction_type": "T_JUNCTION",
+        "node_coordinate": [
+          20549660.8,
+          -390123.2
+        ],
+        "connected_walls": [
+          "WALL-WALL-GEOM-887C937C",
+          "WALL-WALL-GEOM-BE28653A"
+        ],
+        "physical_status_unchanged": "UNRESOLVED_ENDPOINT"
+      },
+      {
+        "marker": "E32",
+        "wall_id": "WALL-WALL-GEOM-68DE941F",
+        "endpoint_role": "END",
+        "endpoint_coordinate": [
+          20549604.5,
+          -382785.8
+        ],
+        "virtual_node_id": "VJ-NODE-018",
+        "junction_type": "T_JUNCTION",
+        "node_coordinate": [
+          20549660.8,
+          -382785.8
+        ],
+        "connected_walls": [
+          "WALL-WALL-GEOM-5C32BCF2",
+          "WALL-WALL-GEOM-68DE941F"
+        ],
+        "physical_status_unchanged": "UNRESOLVED_ENDPOINT"
+      }
+    ],
+    "unattached_virtual_endpoints_count": 39,
+    "disposition_category_totals": {
+      "protected opening boundary": 32,
+      "unresolved evidence": 5,
+      "source-backed intentional end": 1,
+      "evidence-backed connection candidate": 1
+    },
+    "new_host_endpoints_count": 10,
+    "retained_original_endpoints_count": 29,
+    "all_39_unattached_endpoints": [
+      {
+        "marker": "NEW-E28-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['152'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-AFE6CD09 (aperture dist 0.0mm, bbox dist 0.0mm); nearest non-host wall is 1154.1mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "endpoint_role": "END",
+        "coordinate": [
+          20545095.5,
+          -379073.2
+        ],
+        "wall_handles": [
+          "72",
+          "73",
+          "76"
+        ],
+        "end_cap_handles": [
+          "152"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-DE475995",
+        "nearest_other_wall_distance_mm": 1154.1,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "152",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "158",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "157",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "155",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E28-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['153'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-7952E1A3 (aperture dist 0.0mm, bbox dist 0.0mm); nearest non-host wall is 1032.3mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-354B21E2",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547279.0,
+          -379073.2
+        ],
+        "wall_handles": [
+          "72",
+          "73",
+          "76"
+        ],
+        "end_cap_handles": [
+          "153"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-DE475995",
+        "nearest_other_wall_distance_mm": 1032.3,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "153",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "15B",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "15A",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "159",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E25-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['166'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-8C98AF93 (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 507.3mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.8,
+          -383902.0
+        ],
+        "wall_handles": [
+          "79",
+          "7A",
+          "83"
+        ],
+        "end_cap_handles": [
+          "166"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-865BFF69",
+        "nearest_other_wall_distance_mm": 507.3,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "166",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "18D",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 598.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "18B",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "18C",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E25-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['15D'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-10D7B59F (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 1196.0mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-35D1B693",
+        "endpoint_role": "START",
+        "coordinate": [
+          20542835.8,
+          -381614.0
+        ],
+        "wall_handles": [
+          "79",
+          "7A",
+          "83"
+        ],
+        "end_cap_handles": [
+          "15D"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-123E3377",
+        "nearest_other_wall_distance_mm": 1196.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "15D",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "162",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "160",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "161",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E29-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['168'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-709122E9 (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 515.8mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.8,
+          -383885.5
+        ],
+        "wall_handles": [
+          "32B",
+          "32C",
+          "9A"
+        ],
+        "end_cap_handles": [
+          "168"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-6CABDE16",
+        "nearest_other_wall_distance_mm": 515.8,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "168",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "199",
+            "layer": "WINDOWS",
+            "distance_mm": 4.0,
+            "length_mm": 598.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "198",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "197",
+            "layer": "WINDOWS",
+            "distance_mm": 56.34,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E29-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['16D'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-05E20792 (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 535.3mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.8,
+          -384930.5
+        ],
+        "wall_handles": [
+          "32B",
+          "32C",
+          "9A"
+        ],
+        "end_cap_handles": [
+          "16D"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-6CABDE16",
+        "nearest_other_wall_distance_mm": 535.3,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "16D",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "18A",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "188",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "189",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E32-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['15F'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-851A3F7D (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 1169.2mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.8,
+          -381618.0
+        ],
+        "wall_handles": [
+          "99",
+          "A1",
+          "A2"
+        ],
+        "end_cap_handles": [
+          "15F"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-68DE941F",
+        "nearest_other_wall_distance_mm": 1169.2,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "15F",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "165",
+            "layer": "WINDOWS",
+            "distance_mm": 4.0,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "164",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "163",
+            "layer": "WINDOWS",
+            "distance_mm": 56.34,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E32-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['167'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-709122E9 (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 502.9mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.8,
+          -383285.5
+        ],
+        "wall_handles": [
+          "99",
+          "A1",
+          "A2"
+        ],
+        "end_cap_handles": [
+          "167"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-68DE941F",
+        "nearest_other_wall_distance_mm": 502.9,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "167",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "199",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 598.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "197",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "198",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E30-H2",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['16A'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-61774476 (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 518.8mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.8,
+          -389607.5
+        ],
+        "wall_handles": [
+          "9D",
+          "A5",
+          "A6"
+        ],
+        "end_cap_handles": [
+          "16A"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-BE28653A",
+        "nearest_other_wall_distance_mm": 518.8,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-61774476",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "16A",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "196",
+            "layer": "WINDOWS",
+            "distance_mm": 4.0,
+            "length_mm": 598.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "195",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "194",
+            "layer": "WINDOWS",
+            "distance_mm": 56.34,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "NEW-E30-H1",
+        "origin": "NEW_PERIMETER_HOST_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None for topology; opening association ambiguity across adjacent window jamb handled as shadow review item.",
+        "evidentiary_rationale": "Reconstructed local perimeter pier terminates at explicit 112.5mm transverse CAD end cap ['175'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-F5C2DE6F (aperture dist 0.1mm, bbox dist 0.0mm); nearest non-host wall is 936.0mm away; zero aperture intrusion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-887C937C",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.8,
+          -391057.5
+        ],
+        "wall_handles": [
+          "9D",
+          "A5",
+          "A6"
+        ],
+        "end_cap_handles": [
+          "175"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-BE28653A",
+        "nearest_other_wall_distance_mm": 936.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.1,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "175",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "184",
+            "layer": "WINDOWS",
+            "distance_mm": 0.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "182",
+            "layer": "WINDOWS",
+            "distance_mm": 56.2,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "183",
+            "layer": "WINDOWS",
+            "distance_mm": 56.3,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E01",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-69B6B179; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['1E1'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-69B6B179 (DOORS frame handles ['1EB', '1E9', '1F0', '1EE', '1E7'], bbox dist 0.0mm, aperture dist 52.5mm; gap status REJECTED_INVALID_GEOMETRY). Proximity to walls 1007.8mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-E6C6E471",
+        "endpoint_role": "END",
+        "coordinate": [
+          20543842.0,
+          -388498.75
+        ],
+        "wall_handles": [
+          "C7",
+          "CB"
+        ],
+        "end_cap_handles": [
+          "1E1"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-732AF5C2",
+        "nearest_other_wall_distance_mm": 1007.8,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-69B6B179",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 52.5,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "1E1",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1EB",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1E9",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1F0",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 117.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1EE",
+            "layer": "DOORS",
+            "distance_mm": 77.15,
+            "length_mm": 20.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1E7",
+            "layer": "DOORS",
+            "distance_mm": 91.39,
+            "length_mm": 799.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          }
+        ]
+      },
+      {
+        "marker": "E02",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['176'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-F5C2DE6F (aperture dist 0.0mm, bbox dist 0.0mm; gap status REJECTED_INVALID_GEOMETRY).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -392257.5
+        ],
+        "wall_handles": [
+          "9E",
+          "A7"
+        ],
+        "end_cap_handles": [
+          "176"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-887C937C",
+        "nearest_other_wall_distance_mm": 1200.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "176",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "184",
+            "layer": "WINDOWS",
+            "distance_mm": 4.01,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "183",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "182",
+            "layer": "WINDOWS",
+            "distance_mm": 56.39,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E03",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve verified provisional gap flank (GAP-EXP-018).",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['177'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-B29710D2 (preserves GAP-EXP-018) (aperture dist 0.0mm, bbox dist 0.0mm; gap status PROVISIONAL_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-2E745B7D",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.75,
+          -393162.0
+        ],
+        "wall_handles": [
+          "9E",
+          "A7"
+        ],
+        "end_cap_handles": [
+          "177"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-39E5BDC6",
+        "nearest_other_wall_distance_mm": 1200.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "PROVISIONAL_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "177",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "181",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "17F",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "180",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E04",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-216C7A8A; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['24D'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-216C7A8A (DOORS frame handles ['24C', '23C', '23F', '23D'], bbox dist 0.0mm, aperture dist 176.0mm; gap status REVIEW_GAP). Proximity to walls 908.0mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-FBF175A4",
+        "endpoint_role": "START",
+        "coordinate": [
+          20548754.5,
+          -388510.75
+        ],
+        "wall_handles": [
+          "CA",
+          "CF"
+        ],
+        "end_cap_handles": [
+          "24D"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-E559F80D",
+        "nearest_other_wall_distance_mm": 908.0,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-216C7A8A",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 176.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "24C",
+            "layer": "DOORS",
+            "distance_mm": 0.0,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "24D",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "23C",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "23F",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "23D",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E05",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Quarantined review door (OBJ-DOOR-GEOM-6264E427 collision zone); preserve wall boundary.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['1B3'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-6264E427 (DOORS frame handles ['1B1', '1A1', '1B2'], bbox dist 0.0mm, aperture dist 175.9mm; gap status None). Proximity to walls 1931.0mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-91D75C47",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547291.0,
+          -395235.75
+        ],
+        "wall_handles": [
+          "DA",
+          "DD"
+        ],
+        "end_cap_handles": [
+          "1B3"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-FA351FBF",
+        "nearest_other_wall_distance_mm": 1931.0,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-6264E427",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 175.9,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": null,
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "1B1",
+            "layer": "DOORS",
+            "distance_mm": 0.0,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1B3",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1A1",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1B2",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E06",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['1B6'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-581C2A07 (aperture dist 0.0mm, bbox dist 0.0mm; gap status AMBIGUOUS_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-91D75C47",
+        "endpoint_role": "END",
+        "coordinate": [
+          20548022.0,
+          -395235.75
+        ],
+        "wall_handles": [
+          "DA",
+          "DD"
+        ],
+        "end_cap_handles": [
+          "1B6"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-FA351FBF",
+        "nearest_other_wall_distance_mm": 1200.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "AMBIGUOUS_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "1B6",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1B8",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1B9",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1BA",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E07",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-27DC1DCA; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['2DE'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-27DC1DCA (DOORS frame handles ['298', '296', '2DD', '294', '295'], bbox dist 0.0mm, aperture dist 52.9mm; gap status REJECTED_INVALID_GEOMETRY). Proximity to walls 2065.0mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-91D0A883",
+        "endpoint_role": "START",
+        "coordinate": [
+          20542835.75,
+          -385967.0
+        ],
+        "wall_handles": [
+          "7B",
+          "84"
+        ],
+        "end_cap_handles": [
+          "2DE"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-35D1B693",
+        "nearest_other_wall_distance_mm": 2065.0,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-27DC1DCA",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 52.9,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "2DE",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "298",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "296",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "2DD",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "294",
+            "layer": "DOORS",
+            "distance_mm": 91.39,
+            "length_mm": 800.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "295",
+            "layer": "DOORS",
+            "distance_mm": 91.39,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E08",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['16B'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-A0C09B7C (aperture dist 0.0mm, bbox dist 0.0mm; gap status REVIEW_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-91D0A883",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.75,
+          -386630.5
+        ],
+        "wall_handles": [
+          "7B",
+          "84"
+        ],
+        "end_cap_handles": [
+          "16B"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-E6C6E471",
+        "nearest_other_wall_distance_mm": 1869.1,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-A0C09B7C",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "16B",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "17B",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "179",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "17A",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E09",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['16E'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-05E20792 (aperture dist 0.0mm, bbox dist 0.0mm; gap status REJECTED_INVALID_GEOMETRY).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -386130.5
+        ],
+        "wall_handles": [
+          "9B",
+          "A3"
+        ],
+        "end_cap_handles": [
+          "16E"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-3A3FD284",
+        "nearest_other_wall_distance_mm": 1200.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "16E",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "18A",
+            "layer": "WINDOWS",
+            "distance_mm": 4.01,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "189",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "188",
+            "layer": "WINDOWS",
+            "distance_mm": 56.39,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E10",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve verified provisional gap flank (GAP-EXP-025).",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['16F'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-E9B1A295 (preserves GAP-EXP-025) (aperture dist 0.0mm, bbox dist 0.0mm; gap status PROVISIONAL_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-F923B338",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.75,
+          -386753.0
+        ],
+        "wall_handles": [
+          "9B",
+          "A3"
+        ],
+        "end_cap_handles": [
+          "16F"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-E559F80D",
+        "nearest_other_wall_distance_mm": 1200.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "PROVISIONAL_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "16F",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "187",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "185",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "186",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E11",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['15C'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-10D7B59F (aperture dist 0.0mm, bbox dist 0.0mm; gap status REVIEW_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-123E3377",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.75,
+          -380418.0
+        ],
+        "wall_handles": [
+          "78",
+          "82"
+        ],
+        "end_cap_handles": [
+          "15C"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-35D1B693",
+        "nearest_other_wall_distance_mm": 1196.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "15C",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "162",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "160",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "161",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E12",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['15E'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-851A3F7D (aperture dist 0.0mm, bbox dist 0.0mm; gap status REVIEW_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "endpoint_role": "END",
+        "coordinate": [
+          20549660.75,
+          -380418.0
+        ],
+        "wall_handles": [
+          "98",
+          "A0"
+        ],
+        "end_cap_handles": [
+          "15E"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-5C32BCF2",
+        "nearest_other_wall_distance_mm": 1200.0,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "15E",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "165",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "163",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "164",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E13",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['154'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-7952E1A3 (aperture dist 0.0mm, bbox dist 0.0mm; gap status REVIEW_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-23602D5F",
+        "endpoint_role": "START",
+        "coordinate": [
+          20548479.0,
+          -379073.25
+        ],
+        "wall_handles": [
+          "74",
+          "77"
+        ],
+        "end_cap_handles": [
+          "154"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-C4BFABDA",
+        "nearest_other_wall_distance_mm": 1183.1,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "154",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "15B",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "159",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "15A",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E14",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['151'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-AFE6CD09 (aperture dist 0.0mm, bbox dist 0.0mm; gap status REVIEW_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-EF5B561F",
+        "endpoint_role": "END",
+        "coordinate": [
+          20543895.5,
+          -379073.25
+        ],
+        "wall_handles": [
+          "71",
+          "75"
+        ],
+        "end_cap_handles": [
+          "151"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-123E3377",
+        "nearest_other_wall_distance_mm": 1061.2,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "151",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "158",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "155",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "157",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E15",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve verified provisional gap flank (GAP-EXP-018).",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['178'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-B29710D2 (preserves GAP-EXP-018) (aperture dist 0.0mm, bbox dist 0.0mm; gap status PROVISIONAL_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -394362.0
+        ],
+        "wall_handles": [
+          "9F",
+          "A8"
+        ],
+        "end_cap_handles": [
+          "178"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-FA351FBF",
+        "nearest_other_wall_distance_mm": 875.6,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "PROVISIONAL_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "178",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "181",
+            "layer": "WINDOWS",
+            "distance_mm": 4.01,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "180",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "17F",
+            "layer": "WINDOWS",
+            "distance_mm": 56.39,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E16",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "unresolved evidence",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve E16/E22 break and single axial handle FF unresolved; escalate only with explicit drafter confirmation that FF is a wall centerline.",
+        "evidentiary_rationale": "Capped at 112.5mm transverse cap ['225'] opposite single 1,849.0mm axial line FF (0.25mm offset) with zero independent parallel face pair across the break; closest aperture OBJ-DOOR-GEOM-9D7CB3FA is 1217.8mm away. FF has zero primitive ownership and zero synthesized spans in the shadow completion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-423565B4",
+        "endpoint_role": "START",
+        "coordinate": [
+          20544948.25,
+          -393292.0
+        ],
+        "wall_handles": [
+          "FC",
+          "14F"
+        ],
+        "end_cap_handles": [
+          "225"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-BBE37633",
+        "nearest_other_wall_distance_mm": 634.2,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 1217.8,
+        "nearest_opening_bbox_distance_mm": 1013.2,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "225",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "FF",
+            "layer": "0",
+            "distance_mm": 0.25,
+            "length_mm": 1849.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E17",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['1B7'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-581C2A07 (aperture dist 0.0mm, bbox dist 0.0mm; gap status AMBIGUOUS_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-FA351FBF",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549222.0,
+          -395235.75
+        ],
+        "wall_handles": [
+          "DB",
+          "DE"
+        ],
+        "end_cap_handles": [
+          "1B7"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-39E5BDC6",
+        "nearest_other_wall_distance_mm": 442.3,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "AMBIGUOUS_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "1B7",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1B8",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1B9",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1BA",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E18",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve window opening boundary; keep gap status review unless separate bracketing promotes it.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['301'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-4FA42B65 (aperture dist 0.0mm, bbox dist 0.0mm; gap status REVIEW_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-732AF5C2",
+        "endpoint_role": "END",
+        "coordinate": [
+          20542835.75,
+          -389358.0
+        ],
+        "wall_handles": [
+          "7D",
+          "85"
+        ],
+        "end_cap_handles": [
+          "301"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-E6C6E471",
+        "nearest_other_wall_distance_mm": 861.1,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "301",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "190",
+            "layer": "WINDOWS",
+            "distance_mm": 0.25,
+            "length_mm": 598.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "18E",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "18F",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 600.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E19",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "Preserve verified provisional gap flank (GAP-EXP-025).",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['170'] (0.0mm) directly abutting protected window aperture OBJ-WINDOW-GEOM-E9B1A295 (preserves GAP-EXP-025) (aperture dist 0.0mm, bbox dist 0.0mm; gap status PROVISIONAL_GAP).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-E559F80D",
+        "endpoint_role": "START",
+        "coordinate": [
+          20549660.75,
+          -387953.0
+        ],
+        "wall_handles": [
+          "9C",
+          "A4"
+        ],
+        "end_cap_handles": [
+          "170"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-FBF175A4",
+        "nearest_other_wall_distance_mm": 560.6,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 0.0,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "PROVISIONAL_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "170",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "187",
+            "layer": "WINDOWS",
+            "distance_mm": 4.01,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "186",
+            "layer": "WINDOWS",
+            "distance_mm": 56.25,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "185",
+            "layer": "WINDOWS",
+            "distance_mm": 56.39,
+            "length_mm": 1200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E20",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "unresolved evidence",
+        "confidence": "MEDIUM",
+        "action_required": true,
+        "action_note": "Review seed segmentation of 72889112 (7E vs 7F/86) north toward window 4FA42B65 (327.5mm away); do not synthesize automatically.",
+        "evidentiary_rationale": "Wall lacks a 112.5mm transverse end cap; outer face 86 and unassigned inner face 7F extend 327.5mm past START to window 4FA42B65 while assigned inner face 7E stops at -390285.5 (previously rejected in PROP-WALL-0002 due to primitive exclusivity conflict).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-72889112",
+        "endpoint_role": "START",
+        "coordinate": [
+          20542835.75,
+          -390285.5
+        ],
+        "wall_handles": [
+          "7E",
+          "86"
+        ],
+        "end_cap_handles": [],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-E3266430",
+        "nearest_other_wall_distance_mm": 528.8,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 327.5,
+        "nearest_opening_bbox_distance_mm": 327.5,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "7F",
+            "layer": "0",
+            "distance_mm": 56.25,
+            "length_mm": 1148.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E21",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "unresolved evidence",
+        "confidence": "MEDIUM",
+        "action_required": true,
+        "action_note": "Review door 9D7CB3FA frame and primitive splitting along shared upper face DF before considering west extension E0.",
+        "evidentiary_rationale": "Wall START stops at -393923.75 beside door 9D7CB3FA jamb (bbox 56.2mm, DOORS lines 1F2/1F3/1F5) and colinear 112.5mm segment 202 without a full transverse wall cap; top face DF continues west paired with unassigned E0 (blocked by PROP-WALL-0123 primitive exclusivity conflict).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-BBE37633",
+        "endpoint_role": "START",
+        "coordinate": [
+          20544204.5,
+          -393923.75
+        ],
+        "wall_handles": [
+          "DF",
+          "E1"
+        ],
+        "end_cap_handles": [],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-423565B4",
+        "nearest_other_wall_distance_mm": 745.9,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 248.8,
+        "nearest_opening_bbox_distance_mm": 56.2,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "1F3",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "202",
+            "layer": "0",
+            "distance_mm": 56.25,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1F2",
+            "layer": "DOORS",
+            "distance_mm": 106.25,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1F5",
+            "layer": "DOORS",
+            "distance_mm": 106.25,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E22",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "unresolved evidence",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve E16/E22 break and single axial handle FF unresolved; escalate only with explicit drafter confirmation that FF is a wall centerline.",
+        "evidentiary_rationale": "Capped at 112.5mm transverse cap ['223'] opposite single 1,849.0mm axial line FF (0.25mm offset) with zero independent parallel face pair across the break; closest aperture OBJ-WINDOW-GEOM-B87BE43E is 2112.5mm away. FF has zero primitive ownership and zero synthesized spans in the shadow completion.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-4181C0FB",
+        "endpoint_role": "END",
+        "coordinate": [
+          20544948.25,
+          -391443.0
+        ],
+        "wall_handles": [
+          "222",
+          "224"
+        ],
+        "end_cap_handles": [
+          "223"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-E3266430",
+        "nearest_other_wall_distance_mm": 634.2,
+        "nearest_opening_id": "OBJ-WINDOW-GEOM-B87BE43E",
+        "nearest_opening_type": "WINDOW",
+        "nearest_aperture_distance_mm": 2112.5,
+        "nearest_opening_bbox_distance_mm": 2056.2,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "223",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "FF",
+            "layer": "0",
+            "distance_mm": 0.25,
+            "length_mm": 1849.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E23",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-CF82FF57; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['19B'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-CF82FF57 (DOORS frame handles ['212', '20D', '20B', '210', '209'], bbox dist 0.0mm, aperture dist 53.2mm; gap status REJECTED_INVALID_GEOMETRY). Proximity to walls 1499.9mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-C20F0932",
+        "endpoint_role": "START",
+        "coordinate": [
+          20544948.25,
+          -386015.0
+        ],
+        "wall_handles": [
+          "24F",
+          "253",
+          "94",
+          "A9"
+        ],
+        "end_cap_handles": [
+          "19B"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-7C4A8F80",
+        "nearest_other_wall_distance_mm": 1499.9,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-CF82FF57",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 53.2,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "19B",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "212",
+            "layer": "DOORS",
+            "distance_mm": 0.0,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "20D",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "20B",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "210",
+            "layer": "DOORS",
+            "distance_mm": 77.15,
+            "length_mm": 20.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "209",
+            "layer": "DOORS",
+            "distance_mm": 91.39,
+            "length_mm": 799.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          }
+        ]
+      },
+      {
+        "marker": "E24",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-3301C152; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['256'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-3301C152 (DOORS frame handles ['265', '258', '25A', '266'], bbox dist 0.0mm, aperture dist 863.5mm; gap status REVIEW_GAP). Proximity to walls 189.8mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-C20F0932",
+        "endpoint_role": "END",
+        "coordinate": [
+          20544948.25,
+          -383216.5
+        ],
+        "wall_handles": [
+          "24F",
+          "253",
+          "94",
+          "A9"
+        ],
+        "end_cap_handles": [
+          "256"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-865BFF69",
+        "nearest_other_wall_distance_mm": 189.8,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 863.5,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "256",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "265",
+            "layer": "DOORS",
+            "distance_mm": 0.0,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "258",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "25A",
+            "layer": "DOORS",
+            "distance_mm": 50.0,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "252",
+            "layer": "0",
+            "distance_mm": 56.25,
+            "length_mm": 125.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "266",
+            "layer": "DOORS",
+            "distance_mm": 56.25,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E27",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-3301C152; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['251'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-3301C152 (DOORS frame handles ['264', '25F', '262'], bbox dist 56.3mm, aperture dist 93.6mm; gap status REVIEW_GAP). Proximity to walls 958.0mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+        "endpoint_role": "END",
+        "coordinate": [
+          20544892.0,
+          -382260.2
+        ],
+        "wall_handles": [
+          "250",
+          "254",
+          "255",
+          "257"
+        ],
+        "end_cap_handles": [
+          "251"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-C20F0932",
+        "nearest_other_wall_distance_mm": 958.0,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 93.6,
+        "nearest_opening_bbox_distance_mm": 56.3,
+        "nearest_opening_gap_status": "REVIEW_GAP",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "251",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "264",
+            "layer": "DOORS",
+            "distance_mm": 56.3,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "25F",
+            "layer": "DOORS",
+            "distance_mm": 106.3,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "262",
+            "layer": "DOORS",
+            "distance_mm": 106.33,
+            "length_mm": 20.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          }
+        ]
+      },
+      {
+        "marker": "E31",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "protected opening boundary",
+        "confidence": "HIGH",
+        "action_required": true,
+        "action_note": "Preserve door boundary against OBJ-DOOR-GEOM-D0EB6D75; keep door-gap disposition in review.",
+        "evidentiary_rationale": "Terminates at explicit 112.5mm transverse layer-0 end cap ['AB'] (0.0mm) directly adjacent to door OBJ-DOOR-GEOM-D0EB6D75 (DOORS frame handles ['1D7', '1DF', '1D9'], bbox dist 3.7mm, aperture dist 707.2mm; gap status None). Proximity to walls 862.4mm is across the protected doorway.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-68DE941F",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547492.0,
+          -382785.8
+        ],
+        "wall_handles": [
+          "8B",
+          "8E"
+        ],
+        "end_cap_handles": [
+          "AB"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-782B091C",
+        "nearest_other_wall_distance_mm": 862.4,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 707.2,
+        "nearest_opening_bbox_distance_mm": 3.7,
+        "nearest_opening_gap_status": null,
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "AB",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1D7",
+            "layer": "DOORS",
+            "distance_mm": 56.2,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1DF",
+            "layer": "DOORS",
+            "distance_mm": 56.2,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1D9",
+            "layer": "DOORS",
+            "distance_mm": 106.2,
+            "length_mm": 230.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E33",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "source-backed intentional end",
+        "confidence": "HIGH",
+        "action_required": false,
+        "action_note": "None; preserve open free-standing stub end.",
+        "evidentiary_rationale": "Wall terminates cleanly at 112.5mm transverse layer-0 end cap ['289'] (0.0mm) with zero adjacent opening (nearest OBJ-DOOR-GEOM-D0EB6D75 at 549.9mm aperture / 512.5mm bbox) and zero continuing face primitives ahead.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-782B091C",
+        "endpoint_role": "START",
+        "coordinate": [
+          20545992.0,
+          -383648.2
+        ],
+        "wall_handles": [
+          "1BC",
+          "1BE",
+          "1BF",
+          "C1",
+          "C2"
+        ],
+        "end_cap_handles": [
+          "289"
+        ],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-DE475995",
+        "nearest_other_wall_distance_mm": 262.3,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 549.9,
+        "nearest_opening_bbox_distance_mm": 512.5,
+        "nearest_opening_gap_status": null,
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "289",
+            "layer": "0",
+            "distance_mm": 0.0,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          }
+        ]
+      },
+      {
+        "marker": "E34",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "evidence-backed connection candidate",
+        "confidence": "MEDIUM",
+        "action_required": true,
+        "action_note": "Optional narrow shadow review of unassigned paired pier AA/AC (PROP-WALL-0061, REVIEW_REQUIRED, 750.0mm) bridging south to 6CABDE16; keep unaccepted pending review.",
+        "evidentiary_rationale": "Wall END meets unassigned interior paired wall faces AA (750.0mm) and AC (637.5mm) at 112.5mm separation with zero primitive conflict, corner return C1/C2, and 176.1mm / 224.0mm aperture clearance to doors B286295C / D0EB6D75 (currently quarantined as short interior uncorroborated candidate PROP-WALL-0061 REVIEW_REQUIRED).",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-782B091C",
+        "endpoint_role": "END",
+        "coordinate": [
+          20547492.0,
+          -383648.2
+        ],
+        "wall_handles": [
+          "1BC",
+          "1BE",
+          "1BF",
+          "C1",
+          "C2"
+        ],
+        "end_cap_handles": [],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-6CABDE16",
+        "nearest_other_wall_distance_mm": 750.0,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 217.6,
+        "nearest_opening_bbox_distance_mm": 0.0,
+        "nearest_opening_gap_status": null,
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "AC",
+            "layer": "0",
+            "distance_mm": 56.3,
+            "length_mm": 637.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1D1",
+            "layer": "DOORS",
+            "distance_mm": 56.42,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1E0",
+            "layer": "DOORS",
+            "distance_mm": 56.42,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          },
+          {
+            "handle": "1BB",
+            "layer": "0",
+            "distance_mm": 87.5,
+            "length_mm": 112.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1CE",
+            "layer": "DOORS",
+            "distance_mm": 87.5,
+            "length_mm": 225.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "1CF",
+            "layer": "DOORS",
+            "distance_mm": 104.05,
+            "length_mm": 50.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": false
+          }
+        ]
+      },
+      {
+        "marker": "E35",
+        "origin": "RETAINED_ORIGINAL_END",
+        "primary_disposition": "unresolved evidence",
+        "confidence": "MEDIUM",
+        "action_required": true,
+        "action_note": "Keep unaccepted (flagged UNCERTAIN_NON_PERIMETER_INTERIOR); interior junction across 112.5mm mouth on C9/CD/CE lacks exterior perimeter support and faces adjacent doors.",
+        "evidentiary_rationale": "Interior stem faces 112.5mm open mouth between 200mm stubs CD/CE and continuous handle C9 (512.5mm), nearest doors OBJ-DOOR-GEOM-A5A1281C at 307.3mm / 256.2mm bbox; rejected by perimeter host rule as UNCERTAIN_NON_PERIMETER_INTERIOR.",
+        "clearance_verified_zero_intrusion": true,
+        "wall_id": "WALL-WALL-GEOM-6049A2A4",
+        "endpoint_role": "START",
+        "coordinate": [
+          20547748.2,
+          -388567.0
+        ],
+        "wall_handles": [
+          "D5",
+          "D7"
+        ],
+        "end_cap_handles": [],
+        "nearest_other_wall_id": "WALL-WALL-GEOM-FBF175A4",
+        "nearest_other_wall_distance_mm": 1007.9,
+        "nearest_opening_id": "OBJ-DOOR-GEOM-A5A1281C",
+        "nearest_opening_type": "DOOR",
+        "nearest_aperture_distance_mm": 307.3,
+        "nearest_opening_bbox_distance_mm": 256.2,
+        "nearest_opening_gap_status": "REJECTED_INVALID_GEOMETRY",
+        "nearby_unassigned_dxf": [
+          {
+            "handle": "CD",
+            "layer": "0",
+            "distance_mm": 56.2,
+            "length_mm": 200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "CE",
+            "layer": "0",
+            "distance_mm": 56.3,
+            "length_mm": 200.0,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          },
+          {
+            "handle": "C9",
+            "layer": "0",
+            "distance_mm": 112.5,
+            "length_mm": 512.5,
+            "assigned_to_wall": false,
+            "perpendicular_to_wall": true
+          }
+        ]
+      }
+    ]
+  },
+  "immutable_28_record_pre_completion_baseline": {
+    "path": "reports/holdout_plan_03_opening_wall_associations.json",
+    "sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+    "total_openings_evaluated": 28,
+    "status_counts": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 10,
+      "UNHOSTED_NETWORK_COVERAGE": 6,
+      "REJECTED_GEOMETRIC_MISMATCH": 10,
+      "AMBIGUOUS_HOST": 1
+    }
+  },
+  "post_completion_association_passes_comparison": {
+    "frozen_post_completion_without_synthesized_gaps": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 13,
+      "REJECTED_GEOMETRIC_MISMATCH": 11,
+      "UNHOSTED_NETWORK_COVERAGE": 2,
+      "AMBIGUOUS_HOST": 1
+    },
+    "frozen_post_gap_diagnostic_association": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 13,
+      "REJECTED_GEOMETRIC_MISMATCH": 11,
+      "UNHOSTED_NETWORK_COVERAGE": 2,
+      "AMBIGUOUS_HOST": 1
+    },
+    "shadow_repaired_post_completion_association": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 14,
+      "REJECTED_GEOMETRIC_MISMATCH": 7,
+      "UNHOSTED_NETWORK_COVERAGE": 1,
+      "AMBIGUOUS_HOST": 5
+    },
+    "baseline_unchanged_and_existing_gaps_preserved": true
+  },
+  "four_newly_ambiguous_window_audits": [
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+      "opening_primitive_handles": [
+        "160",
+        "161",
+        "162"
+      ],
+      "aperture_segment_wkt": "LINESTRING (20542835.75 -381618, 20542835.75 -380414)",
+      "aperture_width_mm": 1204.0,
+      "status_progression": {
+        "pre_completion_baseline_28_record": "PROVISIONAL_HOST",
+        "frozen_post_completion_without_gaps": "PROVISIONAL_HOST",
+        "frozen_post_gap_diagnostic": "PROVISIONAL_HOST",
+        "shadow_repaired_post_completion": "AMBIGUOUS_HOST"
+      },
+      "non_circular_two_sided_bracketing": {
+        "bracketing_predicate_passed": true,
+        "distinct_flanks": true,
+        "max_interior_overlap_mm": 4.0,
+        "before_flank": {
+          "wall_id": "WALL-WALL-GEOM-35D1B693",
+          "provenance_source": "SHADOW_LOCAL_PERIMETER_HOST",
+          "primitive_handles": [
+            "79",
+            "7A",
+            "83"
+          ],
+          "wall_length_mm": 2288.0,
+          "projected_interval_mm": [
+            -2284.0,
+            4.0
+          ],
+          "endpoint_distance_to_aperture_mm": 4.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        },
+        "after_flank": {
+          "wall_id": "WALL-WALL-GEOM-123E3377",
+          "provenance_source": "FROZEN_SEED",
+          "primitive_handles": [
+            "78",
+            "82"
+          ],
+          "wall_length_mm": 1288.5,
+          "projected_interval_mm": [
+            1200.0,
+            2488.5
+          ],
+          "endpoint_distance_to_aperture_mm": 4.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        }
+      },
+      "narrow_lintel_and_aperture_interference": {
+        "narrow_window_check": "Width 1204.0mm >= calibrated min_opening_width_mm (500.0mm); standard narrow-slit exclusion not triggered.",
+        "aperture_interference_violation": false,
+        "max_jamb_overlap_mm": 4.0,
+        "tolerance_limit_mm": 5.0
+      },
+      "competing_host_evaluations": [
+        {
+          "wall_id": "WALL-WALL-GEOM-123E3377",
+          "primitive_handles": [
+            "78",
+            "82"
+          ],
+          "longitudinal_position": "AFTER_END",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 4.0,
+          "score": 0.751,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-35D1B693",
+          "primitive_handles": [
+            "79",
+            "7A",
+            "83"
+          ],
+          "longitudinal_position": "BEFORE_START",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 4.0,
+          "score": 0.751,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        }
+      ],
+      "winning_candidate_id": "WALL-WALL-GEOM-123E3377",
+      "runner_up_candidate_id": "WALL-WALL-GEOM-35D1B693",
+      "score_margin": 0.0,
+      "supported_opening_gap_vs_unique_host_distinction": "SUPPORTED TWO-SIDED OPENING-GAP INTERPRETATION (35D1B693 & 123E3377 bracket 1204.0mm aperture cleanly within 5.0mm), but NO UNIQUE HOST WALL SELECTED because both viable collinear flanking walls score within margin 0.000 <= 0.10 without gap synthesis/host-selection policy.",
+      "shadow_disposition": "SHADOW_SUPPORTED_GAP_REQUIRES_HOST_POLICY_DECISION",
+      "host_wall_id_kept_null_in_shadow": true
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+      "opening_primitive_handles": [
+        "197",
+        "198",
+        "199"
+      ],
+      "aperture_segment_wkt": "LINESTRING (20549660.75 -383885.5, 20549660.75 -383281.5)",
+      "aperture_width_mm": 604.0,
+      "status_progression": {
+        "pre_completion_baseline_28_record": "UNHOSTED_NETWORK_COVERAGE",
+        "frozen_post_completion_without_gaps": "REJECTED_GEOMETRIC_MISMATCH",
+        "frozen_post_gap_diagnostic": "REJECTED_GEOMETRIC_MISMATCH",
+        "shadow_repaired_post_completion": "AMBIGUOUS_HOST"
+      },
+      "non_circular_two_sided_bracketing": {
+        "bracketing_predicate_passed": true,
+        "distinct_flanks": true,
+        "max_interior_overlap_mm": 4.0,
+        "before_flank": {
+          "wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "provenance_source": "SHADOW_LOCAL_PERIMETER_HOST",
+          "primitive_handles": [
+            "32B",
+            "32C",
+            "9A"
+          ],
+          "wall_length_mm": 1045.0,
+          "projected_interval_mm": [
+            -1045.0,
+            0.0
+          ],
+          "endpoint_distance_to_aperture_mm": 0.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        },
+        "after_flank": {
+          "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+          "provenance_source": "SHADOW_LOCAL_PERIMETER_HOST",
+          "primitive_handles": [
+            "99",
+            "A1",
+            "A2"
+          ],
+          "wall_length_mm": 1667.5,
+          "projected_interval_mm": [
+            600.0,
+            2267.5
+          ],
+          "endpoint_distance_to_aperture_mm": 4.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        }
+      },
+      "narrow_lintel_and_aperture_interference": {
+        "narrow_window_check": "Width 604.0mm >= calibrated min_opening_width_mm (500.0mm); standard narrow-slit exclusion not triggered. (600mm-class window aperture between two shadow perimeter piers E29 and E32; zero narrow-lintel defect or aperture interference).",
+        "aperture_interference_violation": false,
+        "max_jamb_overlap_mm": 4.0,
+        "tolerance_limit_mm": 5.0
+      },
+      "competing_host_evaluations": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6CABDE16",
+          "primitive_handles": [
+            "8F",
+            "90",
+            "91"
+          ],
+          "longitudinal_position": "AFTER_END",
+          "jamb_distance_mm": 758.5,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.377,
+          "disposition": "REJECTED_GEOMETRY",
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-68DE941F",
+          "primitive_handles": [
+            "8B",
+            "8E"
+          ],
+          "longitudinal_position": "AFTER_END",
+          "jamb_distance_mm": 741.5,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.377,
+          "disposition": "REJECTED_GEOMETRY",
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-5C32BCF2",
+          "primitive_handles": [
+            "99",
+            "A1",
+            "A2"
+          ],
+          "longitudinal_position": "BEFORE_START",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 4.0,
+          "score": 0.876,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-3A3FD284",
+          "primitive_handles": [
+            "32B",
+            "32C",
+            "9A"
+          ],
+          "longitudinal_position": "AFTER_END",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.874,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        }
+      ],
+      "winning_candidate_id": "WALL-WALL-GEOM-5C32BCF2",
+      "runner_up_candidate_id": "WALL-WALL-GEOM-3A3FD284",
+      "score_margin": 0.002,
+      "supported_opening_gap_vs_unique_host_distinction": "SUPPORTED TWO-SIDED OPENING-GAP INTERPRETATION (3A3FD284 & 5C32BCF2 bracket 604.0mm aperture cleanly within 5.0mm), but NO UNIQUE HOST WALL SELECTED because both viable collinear flanking walls score within margin 0.002 <= 0.10 without gap synthesis/host-selection policy.",
+      "shadow_disposition": "SHADOW_SUPPORTED_GAP_REQUIRES_HOST_POLICY_DECISION",
+      "host_wall_id_kept_null_in_shadow": true
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+      "opening_primitive_handles": [
+        "159",
+        "15A",
+        "15B"
+      ],
+      "aperture_segment_wkt": "LINESTRING (20547279 -379073.25, 20548479 -379073.25)",
+      "aperture_width_mm": 1200.0,
+      "status_progression": {
+        "pre_completion_baseline_28_record": "PROVISIONAL_HOST",
+        "frozen_post_completion_without_gaps": "PROVISIONAL_HOST",
+        "frozen_post_gap_diagnostic": "PROVISIONAL_HOST",
+        "shadow_repaired_post_completion": "AMBIGUOUS_HOST"
+      },
+      "non_circular_two_sided_bracketing": {
+        "bracketing_predicate_passed": true,
+        "distinct_flanks": true,
+        "max_interior_overlap_mm": 0.0,
+        "before_flank": {
+          "wall_id": "WALL-WALL-GEOM-354B21E2",
+          "provenance_source": "SHADOW_LOCAL_PERIMETER_HOST",
+          "primitive_handles": [
+            "72",
+            "73",
+            "76"
+          ],
+          "wall_length_mm": 2183.5,
+          "projected_interval_mm": [
+            -2183.5,
+            0.0
+          ],
+          "endpoint_distance_to_aperture_mm": 0.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        },
+        "after_flank": {
+          "wall_id": "WALL-WALL-GEOM-23602D5F",
+          "provenance_source": "FROZEN_SEED",
+          "primitive_handles": [
+            "74",
+            "77"
+          ],
+          "wall_length_mm": 1125.5,
+          "projected_interval_mm": [
+            1200.0,
+            2325.5
+          ],
+          "endpoint_distance_to_aperture_mm": 0.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        }
+      },
+      "narrow_lintel_and_aperture_interference": {
+        "narrow_window_check": "Width 1200.0mm >= calibrated min_opening_width_mm (500.0mm); standard narrow-slit exclusion not triggered.",
+        "aperture_interference_violation": false,
+        "max_jamb_overlap_mm": 0.0,
+        "tolerance_limit_mm": 5.0
+      },
+      "competing_host_evaluations": [
+        {
+          "wall_id": "WALL-WALL-GEOM-23602D5F",
+          "primitive_handles": [
+            "74",
+            "77"
+          ],
+          "longitudinal_position": "BEFORE_START",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.75,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-354B21E2",
+          "primitive_handles": [
+            "72",
+            "73",
+            "76"
+          ],
+          "longitudinal_position": "BEFORE_START",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.75,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        }
+      ],
+      "winning_candidate_id": "WALL-WALL-GEOM-23602D5F",
+      "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+      "score_margin": 0.0,
+      "supported_opening_gap_vs_unique_host_distinction": "SUPPORTED TWO-SIDED OPENING-GAP INTERPRETATION (354B21E2 & 23602D5F bracket 1200.0mm aperture cleanly within 5.0mm), but NO UNIQUE HOST WALL SELECTED because both viable collinear flanking walls score within margin 0.000 <= 0.10 without gap synthesis/host-selection policy.",
+      "shadow_disposition": "SHADOW_SUPPORTED_GAP_REQUIRES_HOST_POLICY_DECISION",
+      "host_wall_id_kept_null_in_shadow": true
+    },
+    {
+      "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+      "opening_primitive_handles": [
+        "155",
+        "157",
+        "158"
+      ],
+      "aperture_segment_wkt": "LINESTRING (20543895.5 -379073.25, 20545095.5 -379073.25)",
+      "aperture_width_mm": 1200.0,
+      "status_progression": {
+        "pre_completion_baseline_28_record": "PROVISIONAL_HOST",
+        "frozen_post_completion_without_gaps": "PROVISIONAL_HOST",
+        "frozen_post_gap_diagnostic": "PROVISIONAL_HOST",
+        "shadow_repaired_post_completion": "AMBIGUOUS_HOST"
+      },
+      "non_circular_two_sided_bracketing": {
+        "bracketing_predicate_passed": true,
+        "distinct_flanks": true,
+        "max_interior_overlap_mm": 0.0,
+        "before_flank": {
+          "wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "provenance_source": "FROZEN_SEED",
+          "primitive_handles": [
+            "71",
+            "75"
+          ],
+          "wall_length_mm": 1003.5,
+          "projected_interval_mm": [
+            -1003.5,
+            0.0
+          ],
+          "endpoint_distance_to_aperture_mm": 0.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        },
+        "after_flank": {
+          "wall_id": "WALL-WALL-GEOM-354B21E2",
+          "provenance_source": "SHADOW_LOCAL_PERIMETER_HOST",
+          "primitive_handles": [
+            "72",
+            "73",
+            "76"
+          ],
+          "wall_length_mm": 2183.5,
+          "projected_interval_mm": [
+            1200.0,
+            3383.5
+          ],
+          "endpoint_distance_to_aperture_mm": 0.0,
+          "angular_difference_deg": 0.0,
+          "normal_offset_mm": 0.0
+        }
+      },
+      "narrow_lintel_and_aperture_interference": {
+        "narrow_window_check": "Width 1200.0mm >= calibrated min_opening_width_mm (500.0mm); standard narrow-slit exclusion not triggered.",
+        "aperture_interference_violation": false,
+        "max_jamb_overlap_mm": 0.0,
+        "tolerance_limit_mm": 5.0
+      },
+      "competing_host_evaluations": [
+        {
+          "wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "primitive_handles": [
+            "71",
+            "75"
+          ],
+          "longitudinal_position": "AFTER_END",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.75,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-354B21E2",
+          "primitive_handles": [
+            "72",
+            "73",
+            "76"
+          ],
+          "longitudinal_position": "AFTER_END",
+          "jamb_distance_mm": 0.0,
+          "aperture_span_overlap_mm": 0.0,
+          "score": 0.75,
+          "disposition": "VIABLE_COMPETITOR",
+          "rejection_reason": null
+        }
+      ],
+      "winning_candidate_id": "WALL-WALL-GEOM-EF5B561F",
+      "runner_up_candidate_id": "WALL-WALL-GEOM-354B21E2",
+      "score_margin": 0.0,
+      "supported_opening_gap_vs_unique_host_distinction": "SUPPORTED TWO-SIDED OPENING-GAP INTERPRETATION (EF5B561F & 354B21E2 bracket 1200.0mm aperture cleanly within 5.0mm), but NO UNIQUE HOST WALL SELECTED because both viable collinear flanking walls score within margin 0.000 <= 0.10 without gap synthesis/host-selection policy.",
+      "shadow_disposition": "SHADOW_SUPPORTED_GAP_REQUIRES_HOST_POLICY_DECISION",
+      "host_wall_id_kept_null_in_shadow": true
+    }
+  ],
+  "unresolved_blockers_and_narrow_scope": {
+    "readiness_verdict": "REVIEW_REQUIRED",
+    "blockers": [
+      {
+        "id": "BLK-01-WINDOW-GAP-SYNTHESIS-AND-HOST-POLICY",
+        "severity": "MATERIAL_AMBIGUITY",
+        "scope": "4 newly ambiguous windows (OBJ-WINDOW-GEOM-10D7B59F, 709122E9, 7952E1A3, AFE6CD09) + 4 newly PROVISIONAL_HOST windows bounded by the 5 shadow perimeter piers.",
+        "detail": "All 4 newly ambiguous windows pass calibrated two-sided longitudinal bracketing (supporting an opening-gap interpretation), but OpeningWallAssociator leaves host_wall_id=null (AMBIGUOUS_HOST, score margin <= 0.002 <= 0.10) because no shadow gap records were synthesized and no policy selects one host across co-equal jamb piers."
+      },
+      {
+        "id": "BLK-02-UNRESOLVED-INTERIOR-EVIDENCE",
+        "severity": "REVIEW_FINDING",
+        "scope": "E16/E22 (FF), E20 (7E/7F), E21 (DF/E0 behind 9D7CB3FA), E34 (AA/AC PROP-WALL-0061), E35 (C9/CD/CE interior), and quarantined/unhosted door ends.",
+        "detail": "Shadow evaluation properly keeps 5 unresolved-evidence ends and 1 review-only candidate (E34 / PROP-WALL-0061) unaccepted; if connection of E34 is ever desired, it requires a separate narrowly scoped interior short-pier corroboration proposal and independent Codex verification."
+      }
+    ],
+    "no_new_auto_correction_applied": true,
+    "stop_for_codex_verification": true
+  },
+  "review_artifacts": {
+    "holdout_plan_03_readiness_review_overlay.svg": "7D08A2A593EEA968555A523874AC7BC0E85C739E19226157AF2CAC3055C25F7C",
+    "verification.json": "B4682B768FA222B87AAF4E7B0070778AC6EA5F7A2B01335A24B841BD0DD82440"
+  }
+}

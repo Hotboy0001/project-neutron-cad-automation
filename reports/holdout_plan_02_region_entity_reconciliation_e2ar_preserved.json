@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "producing_command": "generalization-preflight",
+  "production_timestamp": "2026-10-17T15:44:41.435413",
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "file_size_bytes": 962982,
+  "reconciliation_summary": {
+    "total_model_space_entities": 774,
+    "assigned_to_drawing_regions_count": 738,
+    "annotation_and_control_geometry_count": 36,
+    "excluded_nonarchitectural_geometry_count": 0,
+    "unresolved_outliers_count": 0,
+    "total_reconciled": 774,
+    "is_balanced": true,
+    "discrepancy": 0,
+    "breakdown_by_type": {
+      "assigned_to_drawing_regions": {
+        "LINE": 716,
+        "ARC": 22
+      },
+      "annotation_and_control_geometry": {
+        "DIMENSION": 14,
+        "TEXT": 22
+      },
+      "excluded_nonarchitectural_geometry": {},
+      "unresolved_outliers": {}
+    },
+    "breakdown_by_layer": {
+      "assigned_to_drawing_regions": {
+        "0": 303,
+        "DOORS": 265,
+        "WINDOWS": 170
+      },
+      "annotation_and_control_geometry": {
+        "0": 14,
+        "reinforcement": 22
+      },
+      "excluded_nonarchitectural_geometry": {},
+      "unresolved_outliers": {}
+    }
+  },
+  "entity_support_by_scope": {
+    "model_space_inference_entities": {
+      "total_count": 774,
+      "supported_count": 774,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "paper_space_entities": {
+      "total_count": 0,
+      "supported_count": 0,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "block_definition_sub_entities": {
+      "total_count": 126,
+      "supported_count": 98,
+      "unsupported_count": 28,
+      "supported_percentage": 77.78,
+      "unsupported_types": [
+        {
+          "entity_type": "SOLID",
+          "count": 28
+        }
+      ]
+    },
+    "eligible_architectural_primitives": {
+      "total_count": 738,
+      "supported_count": 738,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    },
+    "annotation_only_entities": {
+      "total_count": 36,
+      "supported_count": 36,
+      "unsupported_count": 0,
+      "supported_percentage": 100.0,
+      "unsupported_types": []
+    }
+  },
+  "drawing_regions": [
+    {
+      "region_id": "REGION-01",
+      "classification": "PRIMARY_ARCHITECTURAL_PLAN",
+      "bounds_mm": [
+        20521715.1,
+        -394687.4,
+        20537715.1,
+        -380687.4
+      ],
+      "dimensions_mm": [
+        16000.0,
+        14000.0
+      ],
+      "centroid_mm": [
+        20529715.1,
+        -387687.4
+      ],
+      "unique_entity_count": 738,
+      "unique_linear_primitive_count": 716,
+      "entity_counts_by_type": {
+        "LINE": 716,
+        "ARC": 22
+      },
+      "entity_counts_by_layer": {
+        "0": 303,
+        "DOORS": 265,
+        "WINDOWS": 170
+      },
+      "percentage_of_model_space_entities": 95.35,
+      "percentage_of_eligible_linework": 100.0,
+      "assigned_handles_sample": [
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "7A",
+        "7B",
+        "7C",
+        "7D",
+        "7E",
+        "7F",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "total_assigned_handles": 738
+    }
+  ]
+}

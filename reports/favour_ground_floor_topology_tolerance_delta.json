@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.1",
+  "phase": "Phase 1.5E2C2R3",
+  "drawing_stem": "favour_ground_floor",
+  "source_filename": "favour_ground_floor.dxf",
+  "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+  "decoupled_tolerances": {
+    "physical_endpoint_snap_tolerance_mm": 18.1,
+    "virtual_junction_max_extension_mm": 194.6,
+    "candidate_junction_evidence_tol_mm": 251.2,
+    "display_junction_snap_tol_mm": 56.5
+  },
+  "physical_topology": {
+    "description": "True coincident endpoint clustering within physical drafting noise (<= 18.1 mm)",
+    "wall_assembly_connected_components_count": 54,
+    "wall_nodes_count": 108,
+    "wall_edges_count": 54,
+    "corners_count": 0,
+    "t_junctions_count": 0,
+    "cross_junctions_count": 0,
+    "unresolved_endpoints_count": 108,
+    "degree_distribution": {
+      "1": 108
+    }
+  },
+  "virtual_junction_topology": {
+    "description": "Evidence-based virtual projection bounded by opposing wall thickness envelopes (<= 194.6 mm)",
+    "virtual_connected_components_count": 30,
+    "accepted_virtual_junctions_count": 24,
+    "corners_count": 10,
+    "t_junctions_count": 14,
+    "cross_junctions_count": 0,
+    "unresolved_endpoints_count": 42,
+    "unresolved_endpoint_ratio": 0.3889,
+    "component_reduction_pct": 44.4,
+    "rejected_hypotheses_count": 6003,
+    "aperture_conflicts_rejected_count": 1200,
+    "ambiguous_hypotheses_count": 2,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_for_downstream_synthesis": true
+  },
+  "regression_artifact_reconciliation": {
+    "authoritative_state": {
+      "status": "AUTHORITATIVE_PRODUCTION",
+      "completed_walls_count": 54,
+      "newly_accepted_walls_count": 26,
+      "total_completed_wall_length_mm": 131551.5,
+      "total_unique_wall_primitives": 243,
+      "candidate_selection_ratio": 24.76,
+      "artifact_path": "reports/favour_ground_floor_wall_network_completion.json"
+    },
+    "legacy_diagnostic_state": {
+      "status": "DIAGNOSTIC_ONLY_PRE_DECOUPLING",
+      "completed_walls_count": 54,
+      "total_completed_wall_length_mm": 132339.5,
+      "total_unique_wall_primitives": 242,
+      "cause_of_discrepancy": "In Phase 1.5E2C2R2, proposal scoring checked min(d_start, d_end) <= self.junction_snap_tol_mm. Lowering junction_snap_tol_mm to 56.5 mm deprived WALL-WALL-GEOM-7ECCB673 of junction evidence, inadvertently selecting WALL-WALL-GEOM-FDBFC7B9 (4,542.5 mm). Decoupling proposal scoring to candidate_junction_evidence_tol_mm (251.2 mm) restores the authoritative 131,551.5 mm / 243 primitives baseline invariantly."
+    },
+    "reconciliation_verdict": "Authoritative 131,551.5 mm / 243 primitives state verified and preserved. Alternate 132,339.5 mm / 242 primitives state is retired as diagnostic-only."
+  }
+}

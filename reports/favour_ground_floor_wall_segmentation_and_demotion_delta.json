@@ -1,0 +1,153 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "document_type": "WALL_SEGMENTATION_AND_DEMOTION_DELTA",
+    "timestamp": "2026-10-25T16:39:42.161954+00:00",
+    "source_filename": "favour_ground_floor.dxf",
+    "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD"
+  },
+  "baseline_pre_r3r1": {
+    "phase": "Phase 1.5E2C2R3R",
+    "wall_count": 54,
+    "centerline_length_mm": 131551.5,
+    "unique_primitives_count": 243,
+    "proper_centerline_crossings_count": 3,
+    "collinear_aperture_interior_overlaps_count": 6,
+    "interference_audit_verdict": "FAILED_NEW_WALL_INTERFERENCE",
+    "consistency_audit_status": "FAILED_INVARIANTS",
+    "aggregate_synthesis_ready": false,
+    "readiness_verdict": "BLOCKED_FAIL_CLOSED",
+    "readiness_label": "false (BLOCKED_FAIL_CLOSED)"
+  },
+  "invalid_perpendicular_proposal_demotions": {
+    "demoted_proposals_count": 3,
+    "total_length_demoted_mm": 14166.0,
+    "total_primitives_released": 29,
+    "demoted_proposals": [
+      {
+        "wall_id": "WALL-WALL-GEOM-146869C6",
+        "length_mm": 4766.0,
+        "primitive_count": 10,
+        "interfering_opening_id": "DOOR-9214D164",
+        "rejection_reason": "PERPENDICULAR_APERTURE_PENETRATION",
+        "primitives_disposition": "RELEASED_TO_UNASSIGNED_POOL"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-1E23A1A6",
+        "length_mm": 4650.0,
+        "primitive_count": 10,
+        "interfering_opening_id": "DOOR-32FD8AF9",
+        "rejection_reason": "PERPENDICULAR_APERTURE_PENETRATION",
+        "primitives_disposition": "RELEASED_TO_UNASSIGNED_POOL"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B512CD82",
+        "length_mm": 4750.0,
+        "primitive_count": 9,
+        "interfering_opening_id": "DOOR-8BC7FD89",
+        "rejection_reason": "PERPENDICULAR_APERTURE_PENETRATION",
+        "primitives_disposition": "RELEASED_TO_UNASSIGNED_POOL"
+      }
+    ]
+  },
+  "legitimate_host_wall_segmentations": {
+    "segmented_parent_walls_count": 2,
+    "child_spans_produced_count": 7,
+    "net_walls_added": 5,
+    "total_gap_length_removed_mm": 1502.5,
+    "segmented_walls": [
+      {
+        "parent_wall_id": "WALL-WALL-GEOM-F03A30E9",
+        "parent_length_mm": 11185.0,
+        "primitive_count": 20,
+        "spanned_openings": [
+          {
+            "opening_id": "WINDOW-023E28F8",
+            "width_mm": 250.0
+          },
+          {
+            "opening_id": "WINDOW-5ACDB060",
+            "width_mm": 250.0
+          }
+        ],
+        "child_spans_count": 3,
+        "child_span_ids": [
+          "WALL-WALL-GEOM-F03A30E9-SPAN-01",
+          "WALL-WALL-GEOM-F03A30E9-SPAN-02",
+          "WALL-WALL-GEOM-F03A30E9-SPAN-03"
+        ],
+        "child_spans_lengths_mm": [
+          4875.0,
+          4810.0,
+          1000.0
+        ],
+        "child_spans_total_length_mm": 10685.0,
+        "opening_gap_removed_mm": 500.0
+      },
+      {
+        "parent_wall_id": "WALL-WALL-GEOM-DF391AF4",
+        "parent_length_mm": 13917.5,
+        "primitive_count": 24,
+        "spanned_openings": [
+          {
+            "opening_id": "WINDOW-DCC8E490",
+            "width_mm": 250.0
+          },
+          {
+            "opening_id": "WINDOW-6878CE47",
+            "width_mm": 502.5
+          },
+          {
+            "opening_id": "WINDOW-DCB03ED1",
+            "width_mm": 250.0
+          }
+        ],
+        "child_spans_count": 4,
+        "child_span_ids": [
+          "WALL-WALL-GEOM-DF391AF4-SPAN-01",
+          "WALL-WALL-GEOM-DF391AF4-SPAN-02",
+          "WALL-WALL-GEOM-DF391AF4-SPAN-03",
+          "WALL-WALL-GEOM-DF391AF4-SPAN-04"
+        ],
+        "child_spans_lengths_mm": [
+          1000.0,
+          4810.0,
+          4805.0,
+          2300.0
+        ],
+        "child_spans_total_length_mm": 12915.0,
+        "opening_gap_removed_mm": 1002.5
+      }
+    ]
+  },
+  "post_r3r1_completed_network": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "wall_count": 56,
+    "centerline_length_mm": 115883.0,
+    "unique_primitives_count": 214,
+    "proper_centerline_crossings_count": 0,
+    "collinear_aperture_interior_overlaps_count": 0,
+    "permitted_endpoint_contacts_count": 34,
+    "interference_audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+    "consistency_audit_status": "PASSED_WITH_REVIEW_FINDINGS",
+    "aggregate_synthesis_ready": true,
+    "topology_summary": {
+      "corners_count": 7,
+      "t_junctions_count": 9,
+      "cross_junctions_count": 0,
+      "unresolved_endpoints_count": 89,
+      "connected_components_count": 40,
+      "total_physical_endpoints_count": 112,
+      "resolved_endpoints_count": 23,
+      "unresolved_endpoint_ratio": 0.7946
+    },
+    "readiness_verdict": "SYNTHESIS_READY_WITH_REVIEW_FINDINGS",
+    "readiness_label": "true (SYNTHESIS_READY_WITH_REVIEW_FINDINGS)"
+  },
+  "exact_reconciliation_balance": {
+    "wall_count_delta": "54 (baseline) - 3 (demotions) + 5 (net segmentation spans) = 56",
+    "length_mm_delta": "131551.5 (baseline) - 14166.0 (demotions) - 1502.5 (gap intervals) = 115883.0",
+    "primitives_count_delta": "243 (baseline) - 29 (released from demotions) = 214 (primitives conserved exactly)",
+    "conflicts_delta": "9 aperture conflicts (3 crossings + 6 overlaps) -> 0 conflicts (100% closed)"
+  }
+}

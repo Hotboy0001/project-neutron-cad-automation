@@ -1,0 +1,125 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "evaluation_type": "WALL_NETWORK_COMPLETION_CONSISTENCY_AUDIT",
+    "timestamp": "2026-11-25T18:25:10.292670+00:00",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_command": "complete-wall-network",
+    "producing_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+    "producing_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "schema_version": "1.0"
+  },
+  "dependency_closure_audit": {
+    "status": "VERIFIED",
+    "total_dependencies_verified": 3,
+    "total_dependencies_required": 3,
+    "dependencies": {
+      "seed_wall_network": {
+        "path": "reports\\holdout_plan_03_wall_network.json",
+        "source_filename": "holdout_plan_03.dxf",
+        "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "artifact_sha256": "5D782DD6C73D07EF9ACDE148C0217E38295604ADE520DF57A8E70EABCD5C210E",
+        "artifact_schema_version": "1.0",
+        "producing_command": "reconstruct-wall-network",
+        "verification_status": "VERIFIED",
+        "status": "VERIFIED"
+      },
+      "opening_clusters": {
+        "path": "reports\\holdout_plan_03_opening_clusters.json",
+        "source_filename": "holdout_plan_03.dxf",
+        "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "artifact_sha256": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+        "artifact_schema_version": "1.0",
+        "producing_command": "cluster-openings",
+        "verification_status": "VERIFIED",
+        "status": "VERIFIED"
+      },
+      "opening_wall_associations": {
+        "path": "reports\\holdout_plan_03_opening_wall_associations.json",
+        "source_filename": "holdout_plan_03.dxf",
+        "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+        "artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+        "artifact_schema_version": "1.0",
+        "producing_command": "associate-openings",
+        "verification_status": "VERIFIED",
+        "status": "VERIFIED"
+      }
+    },
+    "discrepancies": []
+  },
+  "pre_completion_baseline_audit": {
+    "present": true,
+    "record_count": 28,
+    "canonical_content_hash": "2D9CE9E711C829468749C117F04B3E02B99623771767655F293CC320801034A1",
+    "dependency_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+    "verified": true,
+    "discrepancies": []
+  },
+  "geometry_reconciliation_audit": {
+    "seed_wall_count": 20,
+    "newly_accepted_wall_count": 9,
+    "total_completed_wall_count": 29,
+    "seed_centerline_length_mm": 19038.5,
+    "newly_accepted_centerline_length_mm": 24800.0,
+    "total_completed_centerline_length_mm": 43838.5,
+    "total_unique_wall_primitives": 73,
+    "status": "VERIFIED_EXACT_RECONCILIATION"
+  },
+  "coverage_truthfulness_audit": {
+    "status": "VERIFIED_TRUTHFUL",
+    "geometric_span_coverage_status": "NOT_AVAILABLE",
+    "geometric_span_coverage_pct": null,
+    "candidate_hypothesis_length_selection_ratio": 30.08,
+    "primitive_participation_coverage_pct": 41.48,
+    "description": "Candidate hypothesis selection ratio truthfully reported; geometric span coverage confirmed NOT_AVAILABLE with null numeric fields."
+  },
+  "gap_reconciliation_audit": {
+    "total_gap_records": 26,
+    "accepted_gaps_count": 2,
+    "ambiguous_gaps_count": 1,
+    "review_gaps_count": 13,
+    "rejected_geometry_gaps_count": 10,
+    "status": "VERIFIED_ACCEPTED_GAPS_PASS_INVARIANTS",
+    "discrepancies": []
+  },
+  "topology_reconciliation_audit": {
+    "status": "VERIFIED",
+    "applied_junction_snap_tol_mm": 50.0,
+    "wall_assembly_connected_components_count": 15,
+    "wall_nodes_count": 14,
+    "wall_edges_count": 14,
+    "corners_count": 9,
+    "t_junctions_count": 5,
+    "cross_junctions_count": 0,
+    "unresolved_endpoints_count": 35,
+    "degree_distribution": {},
+    "topology_agreement_with_completion_json": true,
+    "discrepancies": []
+  },
+  "overall_evaluation_conclusion": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "status": "PASSED_WITH_REVIEW_FINDINGS",
+    "shadow_completion_geometry_status": "SHADOW_COMPLETION_GEOMETRY_PASSED",
+    "topology_agreement": true,
+    "dependencies_verified": true,
+    "pre_completion_baseline_verified": true,
+    "accepted_gaps_count": 2,
+    "retained_seed_overlaps_count": 0,
+    "newly_accepted_walls_crossings_count": 0,
+    "newly_accepted_walls_overlaps_count": 0,
+    "review_gaps_count": 13,
+    "ambiguous_gaps_count": 1,
+    "rejected_geometry_gaps_count": 10,
+    "virtual_junctions_count": 14,
+    "virtual_connected_components_count": 15,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_VIRTUAL_TOPOLOGY",
+    "downstream_semantic_synthesis_status": "REVIEW_REQUIRED",
+    "readiness_for_downstream_synthesis": false,
+    "topology_review_findings": [
+      "35/58 physical endpoints remain unresolved (ratio=0.6034)",
+      "15 virtual connected component(s) remain",
+      "5 isolated single-wall component(s) require manual/visual topology review"
+    ]
+  }
+}

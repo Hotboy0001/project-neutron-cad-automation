@@ -1,0 +1,493 @@
+{
+  "filename": "holdout_plan_02.dxf",
+  "audit_timestamp": "2026-10-22T13:10:46.417672+00:00",
+  "dxf_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "audit_summary": {
+    "status": "PASSED",
+    "wall_assemblies_count": 61,
+    "total_primitives_used": 122,
+    "total_centerline_length_mm": 69598.5,
+    "connected_components_count": 38,
+    "thickness_bands_verified": true,
+    "stub_demotion_verified": true,
+    "cross_thickness_junction_schema_verified": true,
+    "aperture_non_interference_verified": true
+  },
+  "thickness_serialization_audit": {
+    "calibrated_thickness_bands_found": [
+      "225.0mm",
+      "112.5mm"
+    ],
+    "expected_bands": [
+      "225.0mm",
+      "112.5mm"
+    ],
+    "erroneous_band_110mm_present": false,
+    "distribution_details": {
+      "225.0mm": {
+        "count": 59,
+        "total_length_mm": 64048.5
+      },
+      "112.5mm": {
+        "count": 2,
+        "total_length_mm": 5550.0
+      }
+    },
+    "verification_result": "PASSED - 112.5mm preserved exactly; no round-to-even midpoint distortion"
+  },
+  "extension_records_schema_audit": {
+    "total_accepted_extensions": 32,
+    "same_thickness_band_count": 30,
+    "cross_thickness_junction_count": 2,
+    "misleading_thickness_match_labels_count": 0,
+    "cross_thickness_extensions": [
+      {
+        "candidate_id": "CAND-WALL-C4_C6-E5E8B6",
+        "original_confidence_band": "MEDIUM",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-3797F7FD"
+        ],
+        "topology_evidence": "Corner junction (dist=202.8mm, angle=90.0deg)",
+        "thickness_agreement_mm": 112.5,
+        "thickness_relationship": "CROSS_THICKNESS_JUNCTION",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 225.0,
+        "within_same_band": false,
+        "competing_candidates_rejected": [
+          "CAND-WALL-30B_C4-626F86",
+          "CAND-WALL-C4_C5-C22C3F"
+        ],
+        "acceptance_confidence": 0.596,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=202.8mm, angle=90.0deg) with assembly WALL-WALL-GEOM-3797F7FD (cross-thickness junction: 225.0mm partition/wall meeting 112.5mm assembly)",
+        "cross_thickness_junction_evidence": "Cross-thickness junction: 225.0mm candidate meeting 112.5mm wall via Corner junction (dist=202.8mm, angle=90.0deg)"
+      },
+      {
+        "candidate_id": "CAND-WALL-125_126-33F35A",
+        "original_confidence_band": "MEDIUM",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-17D52CF2"
+        ],
+        "topology_evidence": "Corner junction (dist=202.8mm, angle=90.0deg)",
+        "thickness_agreement_mm": 112.5,
+        "thickness_relationship": "CROSS_THICKNESS_JUNCTION",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 225.0,
+        "within_same_band": false,
+        "competing_candidates_rejected": [
+          "CAND-WALL-125_127-E51F08",
+          "CAND-WALL-125_30D-93C5DE"
+        ],
+        "acceptance_confidence": 0.587,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=202.8mm, angle=90.0deg) with assembly WALL-WALL-GEOM-17D52CF2 (cross-thickness junction: 225.0mm partition/wall meeting 112.5mm assembly)",
+        "cross_thickness_junction_evidence": "Cross-thickness junction: 225.0mm candidate meeting 112.5mm wall via Corner junction (dist=202.8mm, angle=90.0deg)"
+      }
+    ],
+    "verification_result": "PASSED - CROSS_THICKNESS_JUNCTION explicitly typed with full provenance; zero misleading match labels"
+  },
+  "weak_stub_demotion_audit": {
+    "demoted_candidates_count": 1,
+    "demoted_candidates": [
+      {
+        "candidate_id": "CAND-WALL-41F_420-22A97D",
+        "original_confidence_band": "MEDIUM",
+        "length_mm": 225.0,
+        "thickness_mm": 112.5,
+        "demotion_reason": "Short cross-thickness candidate (length=225.0mm <= 2.5*t=281.2mm) lacks opposite-end corroboration or two-sided contact with supporting assembly WALL-WALL-GEOM-074F3CFD; demoted to REVIEW_REQUIRED",
+        "supporting_assembly_id": "WALL-WALL-GEOM-074F3CFD",
+        "disposition": "REVIEW_REQUIRED"
+      }
+    ],
+    "target_stub_id": "CAND-WALL-41F_420-22A97D",
+    "target_stub_demoted": true,
+    "target_stub_in_wall_assemblies": false,
+    "verification_result": "PASSED - Weak short cross-thickness stub successfully excluded from network and routed to REVIEW_REQUIRED"
+  },
+  "coverage_diagnostics_audit": {
+    "selection_ratio_field_present": true,
+    "candidate_hypothesis_length_selection_ratio": 28.61,
+    "geometric_span_coverage": "NOT_AVAILABLE",
+    "coverage_definition": "candidate_hypothesis_length_selection_ratio measures selected wall centerline length divided by the sum of eligible raw candidate-hypothesis lengths. True geometric span coverage is NOT_AVAILABLE without planar union deduplication of overlapping candidate hypotheses.",
+    "verification_result": "PASSED - Truthful metric naming and explicit definition distinguishing selection ratio from spatial span coverage"
+  },
+  "conflict_accounting_audit": {
+    "candidates_actually_rejected_by_selection_count": 14,
+    "candidates_actually_rejected_by_selection": [
+      "CAND-WALL-103_105-9A3526",
+      "CAND-WALL-10D_129-D62926",
+      "CAND-WALL-113_115-21B3DC",
+      "CAND-WALL-11D_11F-34FDB6",
+      "CAND-WALL-122_124-2F9898",
+      "CAND-WALL-125_127-E51F08",
+      "CAND-WALL-7D_8B-E19E06",
+      "CAND-WALL-81_91-39EE03",
+      "CAND-WALL-82_C9-2185B0",
+      "CAND-WALL-83_C8-CC7750",
+      "CAND-WALL-84_C7-169CA7",
+      "CAND-WALL-C4_C5-C22C3F",
+      "CAND-WALL-D2_D4-356558",
+      "CAND-WALL-ED_EE-98832E"
+    ],
+    "competitor_ids_referenced_by_accepted_count": 29,
+    "competitor_ids_referenced_by_accepted": [
+      "CAND-WALL-102_2E3-38186A",
+      "CAND-WALL-103_105-9A3526",
+      "CAND-WALL-103_2F5-AE3115",
+      "CAND-WALL-10B_13D-544DA7",
+      "CAND-WALL-10D_129-D62926",
+      "CAND-WALL-113_115-21B3DC",
+      "CAND-WALL-11C_13D-7AE234",
+      "CAND-WALL-11D_11F-34FDB6",
+      "CAND-WALL-122_124-2F9898",
+      "CAND-WALL-125_127-E51F08",
+      "CAND-WALL-125_30D-93C5DE",
+      "CAND-WALL-137_EF-9F470C",
+      "CAND-WALL-138_EF-864990",
+      "CAND-WALL-13D_1A3-86FD83",
+      "CAND-WALL-1A6_ED-779BB5",
+      "CAND-WALL-2F2_D2-361B8A",
+      "CAND-WALL-30B_C4-626F86",
+      "CAND-WALL-7D_8B-E19E06",
+      "CAND-WALL-81_90-5EFA76",
+      "CAND-WALL-81_91-39EE03",
+      "CAND-WALL-81_CB-7E8515",
+      "CAND-WALL-82_C9-2185B0",
+      "CAND-WALL-83_C8-CC7750",
+      "CAND-WALL-84_C7-169CA7",
+      "CAND-WALL-9A_A6-618F14",
+      "CAND-WALL-9E_AB-20F095",
+      "CAND-WALL-C4_C5-C22C3F",
+      "CAND-WALL-D2_D4-356558",
+      "CAND-WALL-ED_EE-98832E"
+    ],
+    "verification_result": "PASSED - Runtime exclusivity rejections differentiated from static discovery competitor IDs"
+  },
+  "aperture_non_interference_audit": {
+    "total_openings_audited": 51,
+    "door_openings_count": 17,
+    "window_openings_count": 34,
+    "counts_by_status": {
+      "PROPER_CENTERLINE_CROSSING": 0,
+      "COLLINEAR_OVERLAP": 0,
+      "PERMITTED_ENDPOINT_CONTACT": 26,
+      "NO_CONTACT": 25
+    },
+    "proper_centerline_crossings": 0,
+    "collinear_overlaps": 0,
+    "permitted_endpoint_contacts": 26,
+    "no_contacts": 25,
+    "verification_result": "PASSED - Zero interior crossings and zero overlaps; all 51 openings respect wall network boundaries",
+    "records": [
+      {
+        "opening_id": "OBJ-DOOR-GEOM-0739E530",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-229EF39F",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-B8BB1F66",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-EF062A62",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-68E6D92E",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-8FC583F2",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-F9FB128E",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-8C3A4986",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-01B8B3C1",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-A1170F42",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-4B076DB4",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-A501534D",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-076784C2",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-7E0FF0B6",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-C742A61B",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-9A125212",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-DOOR-GEOM-42F973A0",
+        "opening_type": "DOOR",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-F2371A8F",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-F561A209"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-DEDFFA5F",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-357E35A2"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-37B9A689",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-05880D8D"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-E9BB7AC3",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-42265DD6"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-30C81545",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-A7294099",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-71EA4883",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-B551C293",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-01CBCC90",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-1516D15E"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-26F26F7C",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-0FE9B1C5"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-0C0B350A",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-A3ED55C9"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-8C469EE7",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-C1CD5047"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-55DE6E94",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-C5A1A218"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-0B85F3FB",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-31B339BA"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-6B98BD54",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-73DAF65E"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-E160CBE7",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-73DAF65E"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-55AEFD9A",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-08EE67A1"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-0CB69AF7",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-5F7E30E9"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-DF21EEA7",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-4DB8E6EC"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-6F1C88EB",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-B2C25587"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-BFA02254",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-002AC60D"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-AF16C778",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-F55488CC"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-E87C77AE",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-B897C92C"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-AD7B880E",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-377BAEBC"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-C68F5E2B",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-09FC79A7"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-1D07D297",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-8B2BF596",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-C0DA836B",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-276C810B",
+        "opening_type": "WINDOW",
+        "audit_status": "NO_CONTACT",
+        "contact_wall_id": null
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-A115ED81",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-2DD648BA"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-6C51F132",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-260A8B0E"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-E646856A",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-0BC08B09"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-3531B032",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-DBD8287B"
+      },
+      {
+        "opening_id": "OBJ-WINDOW-GEOM-DBE3FAEC",
+        "opening_type": "WINDOW",
+        "audit_status": "PERMITTED_ENDPOINT_CONTACT",
+        "contact_wall_id": "WALL-WALL-GEOM-AB8C3DDD"
+      }
+    ]
+  },
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "schema_version": "1.0",
+  "producing_command": "wall-network-consistency-audit",
+  "production_timestamp": "2026-10-22T09:10:46.417672"
+}

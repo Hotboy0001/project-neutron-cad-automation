@@ -1,0 +1,99 @@
+{
+  "filename": "holdout_plan_03.dxf",
+  "audit_timestamp": "2026-10-25T18:51:04.506746+00:00",
+  "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+  "audit_summary": {
+    "status": "PASSED",
+    "total_openings_evaluated": 28,
+    "doors_evaluated": 12,
+    "windows_evaluated": 16,
+    "confirmed_hosts": 0,
+    "provisional_hosts": 10,
+    "ambiguous_hosts": 1,
+    "unhosted_network_coverage": 6,
+    "rejected_opening_review": 1,
+    "rejected_geometric_mismatch": 10,
+    "unassigned_primitives_count": 12,
+    "accounting_status": "BALANCED",
+    "unassigned_provenance_verified": true,
+    "width_distribution_truthfulness_verified": true,
+    "host_candidate_non_contradiction_verified": true,
+    "four_tier_confidence_separation_verified": true
+  },
+  "unassigned_primitives_provenance_audit": {
+    "unassigned_handles_count": 12,
+    "unassigned_handles": [
+      "1B2",
+      "1B5",
+      "1CF",
+      "1E3",
+      "1F3",
+      "205",
+      "22A",
+      "239",
+      "23D",
+      "267",
+      "26A",
+      "290"
+    ],
+    "upstream_cluster_dependency": "reports/holdout_plan_03_opening_clusters.json",
+    "upstream_cluster_sha256": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+    "upstream_unassigned_handles_count": 12,
+    "exact_handle_set_equality_verified": true,
+    "disjoint_from_assigned_openings": true,
+    "overlapping_opening_handles": [],
+    "disjoint_from_wall_network": true,
+    "overlapping_wall_handles": [],
+    "primitive_balance_equation": "231 source = 219 assigned + 12 unassigned",
+    "primitive_balance_verified": true,
+    "provenance_verified": true
+  },
+  "opening_dimensions_and_width_audit": {
+    "dynamic_width_distribution": {
+      "DOOR": {
+        "389.4mm": 1,
+        "824.2mm": 11
+      },
+      "WINDOW": {
+        "604.0mm": 5,
+        "1200.0mm": 3,
+        "1204.0mm": 8
+      }
+    },
+    "door_widths": {
+      "389.4mm": 1,
+      "824.2mm": 11
+    },
+    "window_widths": {
+      "604.0mm": 5,
+      "1204.0mm": 8,
+      "1200.0mm": 3
+    },
+    "distinct_window_widths_detected": true,
+    "distinct_door_widths_detected": true,
+    "total_doors_reconciled": true,
+    "total_windows_reconciled": true,
+    "all_aperture_widths_positive": true,
+    "distribution_reconciles_all_28_assemblies": true,
+    "width_distribution_truthfulness_verified": true
+  },
+  "host_candidate_evidence_and_non_contradiction_audit": {
+    "selected_hosts_marked_rejected_count": 0,
+    "invalid_candidate_dispositions": [],
+    "score_margin_discrepancies_count": 0,
+    "margin_discrepancies": [],
+    "non_contradiction_verified": true
+  },
+  "confidence_separation_audit": {
+    "continuous_geometric_score_present": true,
+    "categorical_decision_confidence_present": true,
+    "opening_cluster_confidence_preserved": true,
+    "final_association_status_explicit": true,
+    "four_tier_confidence_separation_verified": true
+  },
+  "source_filename": "holdout_plan_03.dxf",
+  "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+  "schema_version": "1.0",
+  "producing_command": "associate-openings",
+  "production_timestamp": "2026-10-25T18:51:04.506746+00:00"
+}

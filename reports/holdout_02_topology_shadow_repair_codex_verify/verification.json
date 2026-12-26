@@ -1,0 +1,263 @@
+{
+  "verification_metadata": {
+    "evaluation_type": "GENERIC_SHADOW_TOPOLOGY_REPAIR_VERIFICATION",
+    "timestamp_utc": "2026-11-25T20:47:51.423495+00:00",
+    "shadow_mode": true,
+    "downstream_synthesis_readiness": "REVIEW_REQUIRED",
+    "entry_point": "scratch/shadow_topology_repair_evaluator.py"
+  },
+  "input_integrity": {
+    "input\\holdout_plan_03.dxf": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "reports\\holdout_plan_03_wall_network_completion.json": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "reports\\holdout_plan_03_opening_clusters.json": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+    "reports\\holdout_plan_03_opening_wall_associations.json": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334"
+  },
+  "primary_before_after_metrics": {
+    "baseline_frozen": {
+      "walls_count": 29,
+      "total_length_mm": 43838.5,
+      "total_primitive_refs": 73,
+      "unique_wall_primitives": 73,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 58,
+        "physical_connected_components_count": 29,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 58,
+        "physical_total_endpoints_count": 58
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 14,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 14,
+        "edges_count": 14,
+        "connected_components_count": 15,
+        "isolated_wall_components_count": 5,
+        "corners_count": 9,
+        "t_junctions_count": 5,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 23,
+        "unresolved_endpoints_count": 35,
+        "total_endpoints_count": 58,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "repair_1_only": {
+      "walls_count": 29,
+      "total_length_mm": 43838.5,
+      "total_primitive_refs": 73,
+      "unique_wall_primitives": 73,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 58,
+        "physical_connected_components_count": 29,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 58,
+        "physical_total_endpoints_count": 58
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 14,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 14,
+        "edges_count": 14,
+        "connected_components_count": 15,
+        "isolated_wall_components_count": 5,
+        "corners_count": 10,
+        "t_junctions_count": 4,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 24,
+        "unresolved_endpoints_count": 34,
+        "total_endpoints_count": 58,
+        "overshoot_corner_reclassifications_count": 1
+      }
+    },
+    "repair_1_plus_repair_2_shadow": {
+      "walls_count": 34,
+      "total_length_mm": 52472.5,
+      "total_primitive_refs": 88,
+      "unique_wall_primitives": 88,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 68,
+        "physical_connected_components_count": 34,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 68,
+        "physical_total_endpoints_count": 68
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 19,
+        "review_virtual_junctions_count": 0,
+        "nodes_count": 19,
+        "edges_count": 19,
+        "connected_components_count": 15,
+        "isolated_wall_components_count": 4,
+        "corners_count": 10,
+        "t_junctions_count": 9,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 29,
+        "unresolved_endpoints_count": 39,
+        "total_endpoints_count": 68,
+        "overshoot_corner_reclassifications_count": 1
+      }
+    },
+    "pre_completion_association_baseline": {
+      "path": "reports\\holdout_plan_03_opening_wall_associations.json",
+      "sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "total_openings_evaluated": 28,
+      "status_counts": {
+        "REJECTED_OPENING_REVIEW": 1,
+        "PROVISIONAL_HOST": 10,
+        "UNHOSTED_NETWORK_COVERAGE": 6,
+        "REJECTED_GEOMETRIC_MISMATCH": 10,
+        "AMBIGUOUS_HOST": 1
+      }
+    },
+    "frozen_post_gap_association_status_counts": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 13,
+      "REJECTED_GEOMETRIC_MISMATCH": 11,
+      "UNHOSTED_NETWORK_COVERAGE": 2,
+      "AMBIGUOUS_HOST": 1
+    },
+    "non_circular_opening_association_status_counts": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 14,
+      "REJECTED_GEOMETRIC_MISMATCH": 7,
+      "UNHOSTED_NETWORK_COVERAGE": 1,
+      "AMBIGUOUS_HOST": 5
+    },
+    "aperture_interference_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE"
+  },
+  "benchmarks": {
+    "regression": {
+      "baseline": {
+        "walls_count": 56,
+        "total_length_mm": 115883.0,
+        "total_primitive_refs": 334,
+        "unique_wall_primitives": 214,
+        "duplicate_primitive_ownership": true,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 112,
+          "physical_connected_components_count": 56,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 112,
+          "physical_total_endpoints_count": 112
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 16,
+          "review_virtual_junctions_count": 2,
+          "nodes_count": 16,
+          "edges_count": 16,
+          "connected_components_count": 40,
+          "isolated_wall_components_count": 29,
+          "corners_count": 7,
+          "t_junctions_count": 9,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 23,
+          "unresolved_endpoints_count": 89,
+          "total_endpoints_count": 112,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "shadow": {
+        "walls_count": 56,
+        "total_length_mm": 115883.0,
+        "total_primitive_refs": 334,
+        "unique_wall_primitives": 214,
+        "duplicate_primitive_ownership": true,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 112,
+          "physical_connected_components_count": 56,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 112,
+          "physical_total_endpoints_count": 112
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 16,
+          "review_virtual_junctions_count": 2,
+          "nodes_count": 16,
+          "edges_count": 16,
+          "connected_components_count": 40,
+          "isolated_wall_components_count": 29,
+          "corners_count": 7,
+          "t_junctions_count": 9,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 23,
+          "unresolved_endpoints_count": 89,
+          "total_endpoints_count": 112,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "zero_drift": true,
+      "flagged_candidates_count": 15
+    },
+    "holdout_01": {
+      "baseline": {
+        "walls_count": 65,
+        "total_length_mm": 95798.5,
+        "total_primitive_refs": 153,
+        "unique_wall_primitives": 153,
+        "duplicate_primitive_ownership": false,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 130,
+          "physical_connected_components_count": 65,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 130,
+          "physical_total_endpoints_count": 130
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 21,
+          "review_virtual_junctions_count": 5,
+          "nodes_count": 21,
+          "edges_count": 21,
+          "connected_components_count": 44,
+          "isolated_wall_components_count": 29,
+          "corners_count": 16,
+          "t_junctions_count": 5,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 37,
+          "unresolved_endpoints_count": 93,
+          "total_endpoints_count": 130,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "shadow": {
+        "walls_count": 65,
+        "total_length_mm": 95798.5,
+        "total_primitive_refs": 153,
+        "unique_wall_primitives": 153,
+        "duplicate_primitive_ownership": false,
+        "physical_endpoint_accounting": {
+          "physical_nodes_count": 130,
+          "physical_connected_components_count": 65,
+          "physical_resolved_endpoints_count": 0,
+          "physical_unresolved_endpoints_count": 130,
+          "physical_total_endpoints_count": 130
+        },
+        "virtual_attachment_topology": {
+          "virtual_junctions_count": 21,
+          "review_virtual_junctions_count": 5,
+          "nodes_count": 21,
+          "edges_count": 21,
+          "connected_components_count": 44,
+          "isolated_wall_components_count": 29,
+          "corners_count": 16,
+          "t_junctions_count": 5,
+          "cross_junctions_count": 0,
+          "resolved_endpoints_count": 37,
+          "unresolved_endpoints_count": 93,
+          "total_endpoints_count": 130,
+          "overshoot_corner_reclassifications_count": 0
+        }
+      },
+      "zero_drift": true,
+      "flagged_candidates_count": 2
+    }
+  },
+  "artifacts": {
+    "holdout_plan_03_shadow_comparison.json": "1B3ACA4D3DAED583BB38C5223ED92ACE9DD79B7DCDDAF79DC5287E415E727D29",
+    "benchmarks_drift_comparison.json": "11AC112C788F90BDFA02CE9F8B5FE906F02543C94A2F857877DA054CBA608D8E",
+    "holdout_plan_03_shadow_before_after_overlay.svg": "D75BF5895B9624F61CD907458036A5EED0688CFA40DE78E098C69807B8F819C2",
+    "holdout_plan_03_shadow_virtual_junctions.svg": "33B194F15C43CE59EE1FFDCED1B68E2FD467976563E6BA56039A0F0810DB4FA4"
+  }
+}

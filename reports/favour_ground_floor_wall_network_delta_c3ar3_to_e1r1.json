@@ -1,0 +1,213 @@
+{
+  "target_drawing": "favour_ground_floor.dxf",
+  "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+  "summary_metrics": {
+    "c3ar3_baseline": {
+      "completed_walls": 54,
+      "newly_accepted_walls": 26,
+      "total_centerline_length_mm": 131551.5,
+      "unique_wall_primitives": 243,
+      "accepted_gaps": 21,
+      "review_gaps": 16
+    },
+    "e1r_unrepaired_state": {
+      "completed_walls": 58,
+      "newly_accepted_walls": 30,
+      "total_centerline_length_mm": 133149.0,
+      "unique_wall_primitives": 258,
+      "delta_walls": "+4",
+      "delta_length_mm": "+1597.5",
+      "delta_primitives": "+15"
+    },
+    "e1r1_repaired_state": {
+      "completed_walls": 54,
+      "newly_accepted_walls": 26,
+      "total_centerline_length_mm": 131551.5,
+      "unique_wall_primitives": 243,
+      "accepted_gaps": 21,
+      "review_gaps": 16,
+      "reconciliation_status": "EXACT_PARITY_VERIFIED"
+    }
+  },
+  "record_by_record_audit": [
+    {
+      "object_id": "WALL-WALL-GEOM-4544BF9D",
+      "entity_handles": [
+        "324",
+        "381",
+        "38E"
+      ],
+      "source_layers": [
+        "A520"
+      ],
+      "thickness_mm": 76.5,
+      "length_mm": 234.0,
+      "aspect_ratio": 3.06,
+      "c3ar3_status": "REJECTED_GEOMETRIC_MISMATCH (outside thickness clusters)",
+      "e1r_status": "ACCEPTED_PROVISIONAL (circularly corroborated by calibrated 75mm partition cluster)",
+      "e1r1_status": "REVIEW_REQUIRED",
+      "repair_rationale": "Thin partition band candidate (76.5mm, length 234.0mm) on layer A520 lacks independent structural/topological corroboration (no seed continuation, no junction topology, no opening bracketing); demoted from provisional wall to review candidate as non-structural frame/jamb detailing."
+    },
+    {
+      "object_id": "WALL-WALL-GEOM-43170B3E",
+      "entity_handles": [
+        "2AF",
+        "2CC",
+        "2DC"
+      ],
+      "source_layers": [
+        "A520"
+      ],
+      "thickness_mm": 80.0,
+      "length_mm": 283.5,
+      "aspect_ratio": 3.54,
+      "c3ar3_status": "REJECTED_GEOMETRIC_MISMATCH (outside thickness clusters)",
+      "e1r_status": "ACCEPTED_PROVISIONAL (circularly corroborated by calibrated 75mm partition cluster)",
+      "e1r1_status": "REVIEW_REQUIRED",
+      "repair_rationale": "Isolated short candidate (80.0mm thickness, 283.5mm length) lacks seed continuation, junction topology, and opening evidence; demoted from provisional wall to review candidate as non-structural frame detailing."
+    },
+    {
+      "object_id": "WALL-WALL-GEOM-60EABEDC",
+      "entity_handles": [
+        "2C3",
+        "2C8",
+        "2DA",
+        "2FD"
+      ],
+      "source_layers": [
+        "A520"
+      ],
+      "thickness_mm": 81.0,
+      "length_mm": 283.5,
+      "aspect_ratio": 3.5,
+      "c3ar3_status": "REJECTED_GEOMETRIC_MISMATCH (outside thickness clusters)",
+      "e1r_status": "ACCEPTED_PROVISIONAL (circularly corroborated by calibrated 75mm partition cluster)",
+      "e1r1_status": "REVIEW_REQUIRED",
+      "repair_rationale": "Isolated short candidate (81.0mm thickness, 283.5mm length) lacks seed continuation, junction topology, and opening evidence; demoted from provisional wall to review candidate as non-structural frame detailing."
+    },
+    {
+      "object_id": "WALL-WALL-GEOM-D8BFAA55",
+      "entity_handles": [
+        "395",
+        "39B",
+        "3BF",
+        "3C6",
+        "3DC",
+        "3E9"
+      ],
+      "source_layers": [
+        "A520"
+      ],
+      "thickness_mm": 100.5,
+      "length_mm": 900.0,
+      "aspect_ratio": 8.96,
+      "c3ar3_status": "REJECTED_GEOMETRIC_MISMATCH (outside thickness clusters)",
+      "e1r_status": "ACCEPTED_PROVISIONAL (from 107mm partition cluster + door proximity)",
+      "e1r1_status": "REVIEW_REQUIRED (short candidate < 1050mm lacking independent structural corroboration)",
+      "repair_rationale": "Candidate (900mm length) on generic layer A520 lacks seed continuation and junction evidence; door proximity alone without two-sided host bracketing is insufficient under scale-aware short candidate gating."
+    },
+    {
+      "object_id": "WALL-WALL-GEOM-A7D1E9D4",
+      "entity_handles": [
+        "399",
+        "3AF",
+        "3BC",
+        "3C2",
+        "3C8",
+        "3EC",
+        "B16"
+      ],
+      "source_layers": [
+        "A520",
+        "0"
+      ],
+      "thickness_mm": 102.0,
+      "length_mm": 1003.5,
+      "aspect_ratio": 9.84,
+      "c3ar3_status": "REJECTED_GEOMETRIC_MISMATCH (outside thickness clusters)",
+      "e1r_status": "ACCEPTED_PROVISIONAL (from 107mm partition cluster + door proximity)",
+      "e1r1_status": "REVIEW_REQUIRED (short candidate < 1050mm lacking independent structural corroboration)",
+      "repair_rationale": "Candidate (1003.5mm length) on generic layer A520 lacks seed continuation and junction evidence; door proximity alone is insufficient under scale-aware short candidate gating."
+    },
+    {
+      "object_id": "WALL-WALL-GEOM-DD4CC979",
+      "entity_handles": [
+        "395",
+        "3BF",
+        "3C6",
+        "3E9",
+        "BAD",
+        "BB0",
+        "D2E",
+        "D31"
+      ],
+      "source_layers": [
+        "A520",
+        "0"
+      ],
+      "thickness_mm": 125.0,
+      "length_mm": 1107.0,
+      "aspect_ratio": 8.86,
+      "c3ar3_status": "ACCEPTED_PROVISIONAL",
+      "e1r_status": "REJECTED_PRIMITIVE_CONFLICT (primitives contested by D8BFAA55)",
+      "e1r1_status": "ACCEPTED_PROVISIONAL (restored as elongated partition candidate >= 1050mm)",
+      "repair_rationale": "With uncorroborated short object D8BFAA55 correctly demoted to review status, DD4CC979 is cleanly restored to its approved C3AR3 provisional partition status with 1107.0mm length."
+    }
+  ],
+  "retained_c3ar3_accepted_walls": [
+    "WALL-WALL-GEOM-1E23A1A6",
+    "WALL-WALL-GEOM-30DE925B",
+    "WALL-WALL-GEOM-7ECCB673",
+    "WALL-WALL-GEOM-893ECE82",
+    "WALL-WALL-GEOM-F03A30E9",
+    "WALL-WALL-GEOM-41A23BF1",
+    "WALL-WALL-GEOM-687AD5FD",
+    "WALL-WALL-GEOM-B512CD82",
+    "WALL-WALL-GEOM-C28C2FD5",
+    "WALL-WALL-GEOM-01D16CEC",
+    "WALL-WALL-GEOM-EA8CA35C",
+    "WALL-WALL-GEOM-0F21EFB8",
+    "WALL-WALL-GEOM-04249DCA",
+    "WALL-WALL-GEOM-C869F583",
+    "WALL-WALL-GEOM-4FEBA449",
+    "WALL-WALL-GEOM-DF391AF4",
+    "WALL-WALL-GEOM-D6B95FF2",
+    "WALL-WALL-GEOM-146869C6",
+    "WALL-WALL-GEOM-5667462E",
+    "WALL-WALL-GEOM-B62DACF3",
+    "WALL-WALL-GEOM-83F8D292",
+    "WALL-WALL-GEOM-DD4CC979",
+    "WALL-WALL-GEOM-FEAE112E",
+    "WALL-WALL-GEOM-8FEFD371",
+    "WALL-WALL-GEOM-1165AFCD",
+    "WALL-WALL-GEOM-A2F88B10"
+  ],
+  "opening_gap_accounting": {
+    "total_records": 45,
+    "CONFIRMED_GAP": 18,
+    "PROVISIONAL_GAP": 3,
+    "REVIEW_GAP": 16,
+    "REJECTED_INVALID_GEOMETRY": 5,
+    "AMBIGUOUS_GAP": 3,
+    "quarantined_entrance_record": "GAP-EXP-QUARANTINE-01",
+    "demoted_unbracketed_records": [
+      "GAP-EXP-007",
+      "GAP-EXP-024",
+      "GAP-EXP-037"
+    ],
+    "max_endpoint_discrepancy_mm": 0.1,
+    "mean_endpoint_discrepancy_mm": 0.005,
+    "discrepancy_compliance_pct": 100.0
+  },
+  "calibration_provenance_audit": {
+    "active_dxf_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "root_artifact_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "calibration_source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "fingerprints_match": true,
+    "calibration_status": "CALIBRATED"
+  },
+  "source_filename": "favour_ground_floor.dxf",
+  "schema_version": "1.0",
+  "producing_command": "audit-wall-network-drift",
+  "production_timestamp": "2026-10-15T20:17:51.835103"
+}

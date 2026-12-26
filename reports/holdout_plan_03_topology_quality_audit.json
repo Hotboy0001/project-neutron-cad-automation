@@ -1,0 +1,52 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "evaluation_type": "TOPOLOGY_QUALITY_READINESS_AUDIT",
+    "timestamp": "2026-11-25T18:25:10.353091+00:00",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_command": "audit-completion",
+    "producing_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+    "producing_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "schema_version": "1.0"
+  },
+  "topology_quality_assessment": {
+    "wall_count": 29,
+    "physical_connected_components_count": 29,
+    "virtual_connected_components_count": 15,
+    "unresolved_endpoint_count": 35,
+    "unresolved_endpoint_ratio": 0.6034,
+    "accepted_virtual_junctions_count": 14,
+    "rejected_virtual_junctions_count": 1646,
+    "ambiguous_virtual_junctions_count": 0,
+    "isolated_single_wall_components_count": 5,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_VIRTUAL_TOPOLOGY",
+    "readiness_rationale": "Virtual topology successfully reconstructed (14 accepted virtual junctions); aperture penetrations were safely rejected and quarantined.",
+    "rejected_virtual_junction_aperture_conflict_hypotheses_count": 317,
+    "rejected_virtual_junction_aperture_conflict_hypotheses_note": "Candidate virtual-junction projection hypotheses pruned pre-acceptance due to predicted aperture intersection; NOT a final completed-network wall-aperture collision count."
+  },
+  "readiness_summary": {
+    "wall_count": 29,
+    "physical_components_count": 29,
+    "virtual_components_count": 15,
+    "component_reduction_pct": 48.3,
+    "unresolved_endpoint_count": 35,
+    "unresolved_endpoint_ratio": 0.6034,
+    "isolated_single_wall_components_count": 5,
+    "accepted_virtual_junctions_count": 14,
+    "rejected_virtual_junctions_count": 1646,
+    "ambiguous_virtual_junctions_count": 0,
+    "rejected_virtual_junction_aperture_conflict_hypotheses_count": 317,
+    "rejected_virtual_junction_aperture_conflict_hypotheses_note": "Candidate virtual-junction projection hypotheses pruned pre-acceptance due to predicted aperture intersection; NOT a final completed-network wall-aperture collision count.",
+    "shadow_completion_geometry_status": "SHADOW_COMPLETION_GEOMETRY_PASSED",
+    "downstream_semantic_synthesis_status": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "readiness_for_downstream_synthesis": false,
+    "review_findings": [
+      "35/58 physical endpoints remain unresolved (ratio=0.6034)",
+      "15 virtual connected component(s) remain",
+      "5 isolated single-wall component(s) require manual/visual topology review"
+    ],
+    "readiness_rationale": "SHADOW_COMPLETION_GEOMETRY_PASSED (zero newly accepted wall-aperture interference); however, downstream semantic synthesis and automatic correction remain REVIEW_REQUIRED (fail-closed) pending manual/visual topology review: 35/58 physical endpoints remain unresolved (ratio=0.6034); 15 virtual connected component(s) remain; 5 isolated single-wall component(s) require manual/visual topology review. Not a geometry collision failure."
+  }
+}

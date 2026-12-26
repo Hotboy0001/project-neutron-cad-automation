@@ -1,0 +1,44 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "evaluation_type": "FULL_NETWORK_APERTURE_INTERFERENCE_AUDIT",
+    "timestamp": "2026-11-25T18:25:10.090133+00:00",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_command": "complete-wall-network",
+    "producing_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+    "producing_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "schema_version": "1.0",
+    "completed_walls_evaluated": 29,
+    "openings_evaluated": 28,
+    "total_pairs_evaluated": 812
+  },
+  "interaction_counts": {
+    "proper centerline crossing": 0,
+    "collinear aperture-interior overlap": 0,
+    "permitted endpoint contact at a jamb": 14,
+    "safe/no contact": 798
+  },
+  "summary": {
+    "proper_centerline_crossings_count": 0,
+    "collinear_aperture_interior_overlaps_count": 0,
+    "permitted_endpoint_contacts_count": 14,
+    "safe_no_contact_count": 798,
+    "newly_accepted_walls_crossings_count": 0,
+    "newly_accepted_walls_overlaps_count": 0,
+    "seed_walls_overlaps_count": 0,
+    "audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+    "audit_description": "Zero aperture interference across full completed network (zero newly accepted wall violations and zero seed wall overlaps).",
+    "newly_accepted_walls_interference_summary": {
+      "crossings_count": 0,
+      "overlaps_count": 0,
+      "status": "PASSED"
+    },
+    "seed_walls_interference_summary": {
+      "overlaps_count": 0,
+      "status": "ZERO_SEED_INTERFERENCE"
+    }
+  },
+  "collinear_interior_overlaps": [],
+  "centerline_crossings": []
+}

@@ -1,0 +1,244 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3B",
+    "timestamp_iso": "2026-10-25T18:10:00.000000+00:00",
+    "evaluation_type": "DISCOVERY_CONSISTENCY_AUDIT",
+    "target_drawing": "holdout_plan_03.dxf",
+    "target_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2"
+  },
+  "status": "ALL_DISCOVERY_CONSISTENCY_CHECKS_PASSED",
+  "total_checks_evaluated": 33,
+  "audit_records": [
+    {
+      "check_id": "VAL_PROV_FILE",
+      "description": "Validation source file match",
+      "status": "PASS",
+      "expected_value": "holdout_plan_03.dxf",
+      "details": "Filename: holdout_plan_03.dxf"
+    },
+    {
+      "check_id": "VAL_PROV_SHA",
+      "description": "Validation source SHA-256 match",
+      "status": "PASS",
+      "expected_value": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "details": "SHA-256: 9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2"
+    },
+    {
+      "check_id": "VAL_STATUS",
+      "description": "Validation overall status FAIL",
+      "status": "PASS",
+      "expected_value": "FAIL",
+      "details": "Uncorrected baseline fails validation"
+    },
+    {
+      "check_id": "VAL_ACCOUNTING",
+      "description": "Validation entity accounting balanced",
+      "status": "PASS",
+      "expected_value": "BALANCED",
+      "details": "Diff: 0"
+    },
+    {
+      "check_id": "VAL_ENTITY_COUNT",
+      "description": "Validation total model space entity count",
+      "status": "PASS",
+      "expected_value": 443,
+      "details": "443 entities"
+    },
+    {
+      "check_id": "WC_PROV_FILE",
+      "description": "Wall candidate source file match",
+      "status": "PASS",
+      "expected_value": "holdout_plan_03.dxf",
+      "details": "Filename: holdout_plan_03.dxf"
+    },
+    {
+      "check_id": "WC_PROV_SHA",
+      "description": "Wall candidate source SHA-256 match",
+      "status": "PASS",
+      "expected_value": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "details": "SHA-256: 9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2"
+    },
+    {
+      "check_id": "WC_TOTAL_CANDIDATES",
+      "description": "Total wall candidates count",
+      "status": "PASS",
+      "expected_value": 286,
+      "details": "286 candidates"
+    },
+    {
+      "check_id": "WC_CONF_HIGH",
+      "description": "HIGH confidence wall candidates count",
+      "status": "PASS",
+      "expected_value": 15,
+      "details": "15 unambiguous HIGH"
+    },
+    {
+      "check_id": "WC_CONF_HIGH_AMBIG",
+      "description": "HIGH_AMBIGUOUS wall candidates count",
+      "status": "PASS",
+      "expected_value": 12,
+      "details": "12 HIGH_AMBIGUOUS"
+    },
+    {
+      "check_id": "WC_CONF_MED",
+      "description": "MEDIUM confidence wall candidates count",
+      "status": "PASS",
+      "expected_value": 28,
+      "details": "28 MEDIUM"
+    },
+    {
+      "check_id": "WC_CONF_LOW",
+      "description": "LOW / rejected candidates count",
+      "status": "PASS",
+      "expected_value": 231,
+      "details": "231 LOW"
+    },
+    {
+      "check_id": "WC_HIGH_PRIMITIVES",
+      "description": "Unique primitives in HIGH candidates",
+      "status": "PASS",
+      "expected_value": 30,
+      "details": "30 unique primitives"
+    },
+    {
+      "check_id": "WC_DOMINANT_THICKNESS",
+      "description": "Dominant wall thickness mode ~113mm",
+      "status": "PASS",
+      "expected_value": 113.4,
+      "details": "82 support pairs"
+    },
+    {
+      "check_id": "OP_PROV_FILE",
+      "description": "Opening cluster source file match",
+      "status": "PASS",
+      "expected_value": "holdout_plan_03.dxf",
+      "details": "Filename: holdout_plan_03.dxf"
+    },
+    {
+      "check_id": "OP_PROV_SHA",
+      "description": "Opening cluster source SHA-256 match",
+      "status": "PASS",
+      "expected_value": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "details": "SHA-256: 9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2"
+    },
+    {
+      "check_id": "OP_TOTAL_ASSEMBLIES",
+      "description": "Total opening assemblies",
+      "status": "PASS",
+      "expected_value": 28,
+      "details": "12 doors + 16 windows"
+    },
+    {
+      "check_id": "OP_DOOR_COUNT",
+      "description": "Door assembly count",
+      "status": "PASS",
+      "expected_value": 12,
+      "details": "12 door assemblies"
+    },
+    {
+      "check_id": "OP_WINDOW_COUNT",
+      "description": "Window assembly count",
+      "status": "PASS",
+      "expected_value": 16,
+      "details": "16 window assemblies"
+    },
+    {
+      "check_id": "OP_DOOR_INPUT_PRIM",
+      "description": "Door input primitives count",
+      "status": "PASS",
+      "expected_value": 183,
+      "details": "183 primitives on DOORS"
+    },
+    {
+      "check_id": "OP_WINDOW_INPUT_PRIM",
+      "description": "Window input primitives count",
+      "status": "PASS",
+      "expected_value": 48,
+      "details": "48 primitives on WINDOWS"
+    },
+    {
+      "check_id": "OP_UNASSIGNED_PRIM",
+      "description": "Unassigned opening primitives count",
+      "status": "PASS",
+      "expected_value": 12,
+      "details": "11 reveal ticks + 1 frame detail"
+    },
+    {
+      "check_id": "OP_MEMBERSHIP_CONFLICTS",
+      "description": "Opening membership conflicts count",
+      "status": "PASS",
+      "expected_value": 0,
+      "details": "Zero conflicts"
+    },
+    {
+      "check_id": "OP_GEOM_INVARIANT_FAILS",
+      "description": "Opening geometric invariant failures count",
+      "status": "PASS",
+      "expected_value": 0,
+      "details": "Zero invariant failures"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_WALL_CANDIDATES",
+      "description": "SVG exists: holdout_plan_03_wall_candidates.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 47119 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_WALL_CANDIDATES_HIGH",
+      "description": "SVG exists: holdout_plan_03_wall_candidates_high.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 32536 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_WALL_CANDIDATES_HIGH_MEDIUM",
+      "description": "SVG exists: holdout_plan_03_wall_candidates_high_medium.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 47119 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_WALL_CANDIDATES_REJECTED",
+      "description": "SVG exists: holdout_plan_03_wall_candidates_rejected.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 76098 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_WALL_CANDIDATES_LABELED",
+      "description": "SVG exists: holdout_plan_03_wall_candidates_labeled.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 34202 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_OPENING_CLUSTERS",
+      "description": "SVG exists: holdout_plan_03_opening_clusters.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 154815 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_DOORS",
+      "description": "SVG exists: holdout_plan_03_doors.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 95353 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_WINDOWS",
+      "description": "SVG exists: holdout_plan_03_windows.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 84927 bytes"
+    },
+    {
+      "check_id": "SVG_EXISTS_HOLDOUT_PLAN_03_DOOR_COLLISION_AUDIT",
+      "description": "SVG exists: holdout_plan_03_door_collision_audit.svg",
+      "status": "PASS",
+      "expected_value": true,
+      "details": "File size: 87785 bytes"
+    }
+  ]
+}

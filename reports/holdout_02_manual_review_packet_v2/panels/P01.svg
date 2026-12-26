@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 762" width="1280" height="762" style="background:#F1F5F9;font-family:Segoe UI,Arial,sans-serif">
+<defs>
+  <clipPath id="clip-P01"><rect x="18.0" y="102.0" width="736.0" height="574.0"/></clipPath>
+</defs>
+<rect x="16" y="12" width="1248" height="56" rx="8" fill="#0F172A"/>
+<rect x="28" y="23" width="44" height="28" rx="5" fill="#DC2626"/>
+<text x="50" y="42" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">P01</text>
+<text x="82" y="37" fill="#FFFFFF" font-size="15.5" font-weight="700">E16 &amp; E22: 423565B4 START / 4181C0FB END across unpaired FF</text>
+<text x="82" y="56" fill="#CBD5E1" font-size="11.5">Category: UNCERTAIN_ENDPOINTS | Scope: Read-Only Shadow Review | Source: input/holdout_plan_03.dxf</text>
+<rect x="1092" y="24" width="156" height="30" rx="6" fill="#DC2626"/>
+<text x="1170" y="44" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">REVIEW_REQUIRED</text>
+<rect x="16.0" y="80.0" width="740.0" height="620.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="28.0" y="97.0" fill="#475569" font-size="10.8" font-weight="600">Geometry View (1:1 aspect, Y-up DXF) | Frame X=[20544550.0..20545350.0] Y=[-394100.0..-390650.0] mm</text>
+<g clip-path="url(#clip-P01)">
+<line x1="327.6" y1="161.6" x2="377.5" y2="161.6" stroke="#E2E8F0" stroke-width="16.4"/>
+<line x1="327.6" y1="161.6" x2="377.5" y2="161.6" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="6,3"/>
+<line x1="385.7" y1="524.0" x2="385.7" y2="608.0" stroke="#E2E8F0" stroke-width="16.4"/>
+<line x1="385.7" y1="524.0" x2="385.7" y2="608.0" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="6,3"/>
+<text x="385.7" y="556.0" text-anchor="middle" fill="#1E293B" font-size="9.5" font-weight="700">423565B4 [FROZEN BASE]</text>
+<line x1="327.6" y1="616.3" x2="377.5" y2="616.3" stroke="#E2E8F0" stroke-width="16.4"/>
+<line x1="327.6" y1="616.3" x2="377.5" y2="616.3" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="6,3"/>
+<line x1="385.7" y1="169.8" x2="385.7" y2="253.8" stroke="#E2E8F0" stroke-width="16.4"/>
+<line x1="385.7" y1="169.8" x2="385.7" y2="253.8" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="6,3"/>
+<text x="385.7" y="201.8" text-anchor="middle" fill="#1E293B" font-size="9.5" font-weight="700">4181C0FB [FROZEN BASE]</text>
+<rect x="327.6" y="624.5" width="4.0" height="4.0" fill="#059669" fill-opacity="0.06" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,2"/>
+<rect x="327.6" y="204.1" width="4.0" height="4.0" fill="#059669" fill-opacity="0.06" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,2"/>
+<line x1="394.0" y1="524.0" x2="394.0" y2="624.5" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="394.0" y1="574.2" x2="394.0" y2="560.2" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="380.2" y="553.2" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="394.0" y="564.2" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">14F</text>
+<line x1="377.5" y1="169.8" x2="377.5" y2="253.8" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="377.5" y1="211.8" x2="377.5" y2="197.8" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="363.8" y="190.8" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="377.5" y="201.8" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">222</text>
+<line x1="394.0" y1="253.8" x2="377.5" y2="253.8" stroke="#D97706" stroke-width="2.4"/>
+<line x1="385.7" y1="253.8" x2="385.7" y2="239.8" stroke="#D97706" stroke-width="0.7" opacity="0.7"/>
+<rect x="372.0" y="232.8" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-width="0.8"/>
+<text x="385.7" y="243.8" text-anchor="middle" fill="#D97706" font-size="9.5" font-weight="700">223</text>
+<line x1="394.0" y1="138.0" x2="394.0" y2="253.8" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="394.0" y1="195.9" x2="394.0" y2="181.9" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="380.2" y="174.9" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="394.0" y="185.9" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">224</text>
+<line x1="394.0" y1="524.0" x2="377.5" y2="524.0" stroke="#D97706" stroke-width="2.4"/>
+<line x1="385.7" y1="524.0" x2="385.7" y2="510.0" stroke="#D97706" stroke-width="0.7" opacity="0.7"/>
+<rect x="372.0" y="503.0" width="27.5" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-width="0.8"/>
+<text x="385.7" y="514.0" text-anchor="middle" fill="#D97706" font-size="9.5" font-weight="700">225</text>
+<line x1="377.5" y1="153.3" x2="377.5" y2="138.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="327.6" y1="153.3" x2="377.5" y2="153.3" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="327.6" y1="169.8" x2="377.5" y2="169.8" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="327.6" y1="608.0" x2="377.5" y2="608.0" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="327.6" y1="624.5" x2="394.0" y2="624.5" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="377.5" y1="524.0" x2="377.5" y2="608.0" stroke="#0F172A" stroke-width="1.7"/>
+<line x1="377.5" y1="566.0" x2="377.5" y2="582.0" stroke="#0F172A" stroke-width="0.7" opacity="0.7"/>
+<rect x="365.5" y="575.0" width="24.0" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-width="0.8"/>
+<text x="377.5" y="586.0" text-anchor="middle" fill="#0F172A" font-size="9.5" font-weight="700">FC</text>
+<line x1="385.8" y1="253.8" x2="385.8" y2="524.0" stroke="#D97706" stroke-width="2.4"/>
+<line x1="385.8" y1="388.9" x2="385.8" y2="374.9" stroke="#D97706" stroke-width="0.7" opacity="0.7"/>
+<rect x="373.8" y="367.9" width="24.0" height="14" rx="2.5" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-width="0.8"/>
+<text x="385.8" y="378.9" text-anchor="middle" fill="#D97706" font-size="9.5" font-weight="700">FF</text>
+<line x1="381.6" y1="524.0" x2="381.6" y2="253.8" stroke="#DC2626" stroke-width="2.6" stroke-dasharray="7,4"/>
+<text x="381.6" y="408.9" text-anchor="middle" fill="#DC2626" font-size="9.5" font-weight="700">[UNVERIFIED/REJECTED] PROP-WALL-0040</text>
+<line x1="389.9" y1="524.0" x2="389.9" y2="253.8" stroke="#DC2626" stroke-width="2.6" stroke-dasharray="7,4"/>
+<text x="115.8" y="247.0" text-anchor="middle" fill="#DC2626" font-size="9.5" font-weight="700">[UNVERIFIED/REJECTED] PROP-WALL-0058</text>
+<circle cx="385.7" cy="161.6" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="385.7" y="151.6" text-anchor="middle" fill="#7C3AED" font-size="9.5" font-weight="700">VJ-NODE-002 (CORNER_L, VIRTUAL)</text>
+<circle cx="385.7" cy="616.3" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="385.7" y="606.3" text-anchor="middle" fill="#7C3AED" font-size="9.5" font-weight="700">VJ-NODE-008 (CORNER_L, VIRTUAL)</text>
+<circle cx="385.7" cy="524.0" r="6.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+<text x="385.7" y="544.0" text-anchor="middle" fill="#DC2626" font-size="9.5" font-weight="700">E16 (PHYS/VIRT UNATTACHED)</text>
+<circle cx="385.7" cy="253.8" r="6.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+<text x="385.7" y="273.8" text-anchor="middle" fill="#DC2626" font-size="9.5" font-weight="700">E22 (PHYS/VIRT UNATTACHED)</text>
+</g>
+<line x1="34.0" y1="686.0" x2="107.0" y2="686.0" stroke="#0F172A" stroke-width="2.5"/>
+<text x="113.0" y="690.0" fill="#334155" font-size="10" font-weight="600">500 mm scale bar (Scale 0.1461 px/mm)</text>
+<rect x="772.0" y="80.0" width="492.0" height="160" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="98.0" fill="#0F172A" font-size="11.5" font-weight="700">Coordinate &amp; Wall Cross-Reference</text>
+<text x="784.0" y="114.0" fill="#1E293B" font-size="10.5">Close-Up Box (mm): X=[20544550.00, 20545350.00], Y=[-394100.00,</text>
+<text x="784.0" y="128.0" fill="#1E293B" font-size="10.5">-390650.00]</text>
+<text x="784.0" y="142.0" fill="#1E293B" font-size="10.5">Local Origin (mm): (20544550.00, -394100.00) | Anchor:</text>
+<text x="784.0" y="156.0" fill="#1E293B" font-size="10.5">(20544948.25, -392367.50)</text>
+<text x="784.0" y="170.0" fill="#1E293B" font-size="10.5">Walls: WALL-WALL-GEOM-423565B4, WALL-WALL-GEOM-4181C0FB,</text>
+<text x="784.0" y="184.0" fill="#1E293B" font-size="10.5">WALL-WALL-GEOM-BBE37633, WALL-WALL-GEOM-E3266430</text>
+<text x="784.0" y="198.0" fill="#1E293B" font-size="10.5">Openings: OBJ-DOOR-GEOM-9D7CB3FA [20543289.5, -394730.0,</text>
+<text x="784.0" y="212.0" fill="#1E293B" font-size="10.5">20544204.5, -393980.0]; OBJ-WINDOW-GEOM-B87BE43E [20542779.5,</text>
+<text x="784.0" y="226.0" fill="#1E293B" font-size="10.5">-392306.5, 20542892.0, -391102.5]</text>
+<rect x="772.0" y="250.0" width="492.0" height="76" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="268.0" fill="#0F172A" font-size="11.5" font-weight="700">DXF Primitive Handles</text>
+<text x="784.0" y="284.0" fill="#1E293B" font-size="10.5">Key Handles: FF, 225, 223, FC, 14F, 222, 224</text>
+<text x="784.0" y="298.0" fill="#1E293B" font-size="10.5">All Visible DXF Handles: 14F, 222, 223, 224, 225, 92, D0, D3, DF,</text>
+<text x="784.0" y="312.0" fill="#1E293B" font-size="10.5">E1, FC, FF</text>
+<rect x="772.0" y="336.0" width="492.0" height="118" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="354.0" fill="#0F172A" font-size="11.5" font-weight="700">Physical vs. Virtual Topology</text>
+<text x="784.0" y="370.0" fill="#1E293B" font-size="10.5">Physical: 0/70 physically attached; 423565B4 START (20544948.25,</text>
+<text x="784.0" y="384.0" fill="#1E293B" font-size="10.5">-393292.0) and 4181C0FB END (20544948.25, -391443.0) remain</text>
+<text x="784.0" y="398.0" fill="#1E293B" font-size="10.5">physically &amp; virtually unattached.</text>
+<text x="784.0" y="412.0" fill="#1E293B" font-size="10.5">Virtual: 423565B4 END at VJ-NODE-008 (CORNER_L); 4181C0FB START at</text>
+<text x="784.0" y="426.0" fill="#1E293B" font-size="10.5">VJ-NODE-002 (CORNER_L); zero synthesized span across unpaired</text>
+<text x="784.0" y="440.0" fill="#1E293B" font-size="10.5">1849.0mm line FF.</text>
+<rect x="772.0" y="464.0" width="492.0" height="118" rx="6" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="482.0" fill="#991B1B" font-size="11.5" font-weight="700">Rejected Proposals &amp; Unverified Hypotheses (Not Promoted)</text>
+<text x="784.0" y="498.0" fill="#1E293B" font-size="10.5">- PROP-WALL-0040: REJECTED_PRIMITIVE_CONFLICT (56.5mm 53_MULLION:</text>
+<text x="784.0" y="512.0" fill="#1E293B" font-size="10.5">FF vs 92/FC/222)</text>
+<text x="784.0" y="526.0" fill="#1E293B" font-size="10.5">- PROP-WALL-0058: REJECTED_PRIMITIVE_CONFLICT (56.0mm 53_MULLION:</text>
+<text x="784.0" y="540.0" fill="#1E293B" font-size="10.5">FF vs 14F/224)</text>
+<text x="784.0" y="554.0" fill="#1E293B" font-size="10.5">- PROP-WALL-0134: REJECTED_GEOMETRIC_MISMATCH (147.0mm: FF vs 152)</text>
+<text x="784.0" y="568.0" fill="#1E293B" font-size="10.5">- PROP-WALL-0135: REJECTED_GEOMETRIC_MISMATCH (206.5mm: FF vs 1E2)</text>
+<rect x="772.0" y="592.0" width="492.0" height="76" rx="6" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="784.0" y="610.0" fill="#1E40AF" font-size="11.5" font-weight="700">Human Engineering Decision Required</text>
+<text x="784.0" y="626.0" fill="#1E293B" font-size="10.5">Confirm preserving unresolved status for E16/E22 rather than</text>
+<text x="784.0" y="640.0" fill="#1E293B" font-size="10.5">synthesizing a single-line span along unpaired 1849.0mm DXF line</text>
+<text x="784.0" y="654.0" fill="#1E293B" font-size="10.5">FF, or direct CAD source check for missing companion wall face.</text>
+<rect x="16" y="712.0" width="1248" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="28.0" y="725.0" width="14" height="10" rx="2" fill="#1E293B"/>
+<text x="46.0" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Frozen Base Wall (29)</text>
+<rect x="179.8" y="725.0" width="14" height="10" rx="2" fill="#2563EB"/>
+<text x="197.8" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Shadow R2 Wall (5)</text>
+<rect x="314.2" y="725.0" width="14" height="10" rx="2" fill="#0F766E"/>
+<text x="332.2" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Shadow R3 E34 Wall (1)</text>
+<rect x="471.8" y="725.0" width="14" height="10" rx="2" fill="#D97706"/>
+<text x="489.8" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Unassigned DXF Line</text>
+<rect x="612.0" y="725.0" width="14" height="10" rx="2" fill="#059669"/>
+<text x="630.0" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Opening / Aperture</text>
+<rect x="746.4" y="725.0" width="14" height="10" rx="2" fill="#9333EA"/>
+<text x="764.4" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Disputed Door B286295C</text>
+<rect x="904.0" y="725.0" width="14" height="10" rx="2" fill="#DC2626"/>
+<text x="922.0" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Rejected / Unverified</text>
+<rect x="1055.8" y="725.0" width="14" height="10" rx="2" fill="#7C3AED"/>
+<text x="1073.8" y="734.0" fill="#334155" font-size="10.2" font-weight="600">Virtual Junction (Not Physical)</text>
+</svg>

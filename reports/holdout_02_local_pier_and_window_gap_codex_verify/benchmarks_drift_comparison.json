@@ -1,0 +1,4653 @@
+{
+  "regression": {
+    "label": "regression",
+    "stem": "favour_ground_floor",
+    "dxf_path": "input\\favour_ground_floor.dxf",
+    "input_sha256_verified": {
+      "input\\favour_ground_floor.dxf": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "reports\\favour_ground_floor_wall_network_completion.json": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+      "reports\\favour_ground_floor_opening_clusters.json": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080"
+    },
+    "baseline_summary": {
+      "walls_count": 56,
+      "total_length_mm": 115883.0,
+      "total_primitive_refs": 334,
+      "unique_wall_primitives": 214,
+      "duplicate_primitive_ownership": true,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 112,
+        "physical_connected_components_count": 56,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 112,
+        "physical_total_endpoints_count": 112
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 16,
+        "review_virtual_junctions_count": 2,
+        "nodes_count": 16,
+        "edges_count": 16,
+        "connected_components_count": 40,
+        "isolated_wall_components_count": 29,
+        "corners_count": 7,
+        "t_junctions_count": 9,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 23,
+        "unresolved_endpoints_count": 89,
+        "total_endpoints_count": 112,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "prior_shadow_r1_r2_summary": {
+      "walls_count": 56,
+      "total_length_mm": 115883.0,
+      "total_primitive_refs": 334,
+      "unique_wall_primitives": 214,
+      "duplicate_primitive_ownership": true,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 112,
+        "physical_connected_components_count": 56,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 112,
+        "physical_total_endpoints_count": 112
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 16,
+        "review_virtual_junctions_count": 2,
+        "nodes_count": 16,
+        "edges_count": 16,
+        "connected_components_count": 40,
+        "isolated_wall_components_count": 29,
+        "corners_count": 7,
+        "t_junctions_count": 9,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 23,
+        "unresolved_endpoints_count": 89,
+        "total_endpoints_count": 112,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "candidate_shadow_summary": {
+      "walls_count": 56,
+      "total_length_mm": 115883.0,
+      "total_primitive_refs": 334,
+      "unique_wall_primitives": 214,
+      "duplicate_primitive_ownership": true,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 112,
+        "physical_connected_components_count": 56,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 112,
+        "physical_total_endpoints_count": 112
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 16,
+        "review_virtual_junctions_count": 2,
+        "nodes_count": 16,
+        "edges_count": 16,
+        "connected_components_count": 40,
+        "isolated_wall_components_count": 29,
+        "corners_count": 7,
+        "t_junctions_count": 9,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 23,
+        "unresolved_endpoints_count": 89,
+        "total_endpoints_count": 112,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "local_interior_wall_summary": {
+      "evaluated_candidates_count": 26,
+      "accepted_count": 0,
+      "rejected_or_uncertain_count": 26,
+      "newly_assigned_handles": [],
+      "newly_added_length_mm": 0
+    },
+    "local_interior_accepted_details": [],
+    "local_interior_candidate_records": [
+      {
+        "primitive_handles": [
+          "103",
+          "107"
+        ],
+        "face_1_handle": "103",
+        "face_2_handle": "107",
+        "thickness_mm": 225.0,
+        "length_mm": 2189.0,
+        "aspect_ratio": 9.73,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7401134.0
+          ],
+          [
+            5307432.0,
+            -7398945.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-01D16CEC",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7401246.5
+          ],
+          "face_1_return_handle": "113",
+          "face_2_return_handle": "144",
+          "return_handles": [
+            "113",
+            "144"
+          ],
+          "valid_returns": true
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "AC",
+          "AE"
+        ],
+        "face_1_handle": "AC",
+        "face_2_handle": "AE",
+        "thickness_mm": 225.0,
+        "length_mm": 2000.0,
+        "aspect_ratio": 8.89,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5317994.5,
+            -7391732.5
+          ],
+          [
+            5315994.5,
+            -7391732.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-8C345470",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7391732.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "B9",
+          "return_handles": [
+            "B9"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-41A23BF1",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5315882.0,
+            -7391732.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "2A8",
+          "return_handles": [
+            "2A8"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)"
+      },
+      {
+        "primitive_handles": [
+          "A7",
+          "FF5"
+        ],
+        "face_1_handle": "A7",
+        "face_2_handle": "FF5",
+        "thickness_mm": 225.0,
+        "length_mm": 1500.0,
+        "aspect_ratio": 6.67,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7388020.0
+          ],
+          [
+            5318107.0,
+            -7389520.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_4",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7387907.5
+          ],
+          "face_1_return_handle": "A6",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "A6"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-B62DACF3",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7389632.5
+          ],
+          "face_1_return_handle": "118",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "118"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "A7",
+          "AA"
+        ],
+        "face_1_handle": "A7",
+        "face_2_handle": "AA",
+        "thickness_mm": 225.0,
+        "length_mm": 1500.0,
+        "aspect_ratio": 6.67,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7388020.0
+          ],
+          [
+            5318107.0,
+            -7389520.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_4",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7387907.5
+          ],
+          "face_1_return_handle": "A6",
+          "face_2_return_handle": "120",
+          "return_handles": [
+            "A6",
+            "120"
+          ],
+          "valid_returns": true
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-B62DACF3",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7389632.5
+          ],
+          "face_1_return_handle": "118",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "118"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "91",
+          "F0"
+        ],
+        "face_1_handle": "91",
+        "face_2_handle": "F0",
+        "thickness_mm": 225.0,
+        "length_mm": 1500.0,
+        "aspect_ratio": 6.67,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7393034.0
+          ],
+          [
+            5307432.0,
+            -7391534.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-C869F583",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7393146.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "DC",
+          "return_handles": [
+            "DC"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-30DE925B",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7391421.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "F1",
+          "return_handles": [
+            "F1"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "91",
+          "95"
+        ],
+        "face_1_handle": "91",
+        "face_2_handle": "95",
+        "thickness_mm": 225.0,
+        "length_mm": 1500.0,
+        "aspect_ratio": 6.67,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7393034.0
+          ],
+          [
+            5307432.0,
+            -7391534.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-C869F583",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7393146.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "DC",
+          "return_handles": [
+            "DC"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-30DE925B",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7391421.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "F1",
+          "return_handles": [
+            "F1"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "81A",
+          "81B"
+        ],
+        "face_1_handle": "81A",
+        "face_2_handle": "81B",
+        "thickness_mm": 225.0,
+        "length_mm": 1427.0,
+        "aspect_ratio": 6.34,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5305892.5,
+            -7403507.5
+          ],
+          [
+            5307319.5,
+            -7403507.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-EFBAB984",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5305780.0,
+            -7403507.5
+          ],
+          "face_1_return_handle": "817",
+          "face_2_return_handle": "819",
+          "return_handles": [
+            "817",
+            "819"
+          ],
+          "valid_returns": true
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-8E5DF748",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7403507.5
+          ],
+          "face_1_return_handle": "102",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "102"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=True, end_ok=False)"
+      },
+      {
+        "primitive_handles": [
+          "76",
+          "FF5"
+        ],
+        "face_1_handle": "76",
+        "face_2_handle": "FF5",
+        "thickness_mm": 225.0,
+        "length_mm": 1404.0,
+        "aspect_ratio": 6.24,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7398945.0
+          ],
+          [
+            5318107.0,
+            -7400349.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-E12AEE5B",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7398832.5
+          ],
+          "face_1_return_handle": "B4",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "B4"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "76",
+          "7C"
+        ],
+        "face_1_handle": "76",
+        "face_2_handle": "7C",
+        "thickness_mm": 225.0,
+        "length_mm": 1404.0,
+        "aspect_ratio": 6.24,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7398945.0
+          ],
+          [
+            5318107.0,
+            -7400349.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-E12AEE5B",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7398832.5
+          ],
+          "face_1_return_handle": "B4",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "B4"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "77",
+          "FF5"
+        ],
+        "face_1_handle": "77",
+        "face_2_handle": "FF5",
+        "thickness_mm": 225.0,
+        "length_mm": 1384.0,
+        "aspect_ratio": 6.15,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7401336.0
+          ],
+          [
+            5318107.0,
+            -7402720.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7402832.5
+          ],
+          "face_1_return_handle": "C7",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "C7"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "77",
+          "7D"
+        ],
+        "face_1_handle": "77",
+        "face_2_handle": "7D",
+        "thickness_mm": 225.0,
+        "length_mm": 1384.0,
+        "aspect_ratio": 6.15,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7401336.0
+          ],
+          [
+            5318107.0,
+            -7402720.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7402832.5
+          ],
+          "face_1_return_handle": "C7",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "C7"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "AC",
+          "AF"
+        ],
+        "face_1_handle": "AC",
+        "face_2_handle": "AF",
+        "thickness_mm": 225.0,
+        "length_mm": 1312.5,
+        "aspect_ratio": 5.83,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5315769.5,
+            -7391732.5
+          ],
+          [
+            5314457.0,
+            -7391732.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-41A23BF1",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5315882.0,
+            -7391732.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "B8",
+          "return_handles": [
+            "B8"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)"
+      },
+      {
+        "primitive_handles": [
+          "91",
+          "EF"
+        ],
+        "face_1_handle": "91",
+        "face_2_handle": "EF",
+        "thickness_mm": 225.0,
+        "length_mm": 1275.0,
+        "aspect_ratio": 5.67,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7394534.0
+          ],
+          [
+            5307432.0,
+            -7393259.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-C869F583",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7393146.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "DD",
+          "return_handles": [
+            "DD"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "91",
+          "94"
+        ],
+        "face_1_handle": "91",
+        "face_2_handle": "94",
+        "thickness_mm": 225.0,
+        "length_mm": 1275.0,
+        "aspect_ratio": 5.67,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7394534.0
+          ],
+          [
+            5307432.0,
+            -7393259.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-C869F583",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7393146.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "DD",
+          "return_handles": [
+            "DD"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "71",
+          "FF5"
+        ],
+        "face_1_handle": "71",
+        "face_2_handle": "FF5",
+        "thickness_mm": 225.0,
+        "length_mm": 1157.5,
+        "aspect_ratio": 5.14,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7393845.0
+          ],
+          [
+            5318107.0,
+            -7395002.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-D3F747BD",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7393732.5
+          ],
+          "face_1_return_handle": "BD",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "BD"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "71",
+          "78"
+        ],
+        "face_1_handle": "71",
+        "face_2_handle": "78",
+        "thickness_mm": 225.0,
+        "length_mm": 1157.5,
+        "aspect_ratio": 5.14,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7393845.0
+          ],
+          [
+            5318107.0,
+            -7395002.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-D3F747BD",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7393732.5
+          ],
+          "face_1_return_handle": "BD",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "BD"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "73",
+          "FF5"
+        ],
+        "face_1_handle": "73",
+        "face_2_handle": "FF5",
+        "thickness_mm": 225.0,
+        "length_mm": 1117.0,
+        "aspect_ratio": 4.96,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7396103.0
+          ],
+          [
+            5318107.0,
+            -7397220.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-0F21EFB8",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7397332.5
+          ],
+          "face_1_return_handle": "C2",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "C2"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "73",
+          "7B"
+        ],
+        "face_1_handle": "73",
+        "face_2_handle": "7B",
+        "thickness_mm": 225.0,
+        "length_mm": 1117.0,
+        "aspect_ratio": 4.96,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7396103.0
+          ],
+          [
+            5318107.0,
+            -7397220.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-0F21EFB8",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5318107.0,
+            -7397332.5
+          ],
+          "face_1_return_handle": "C2",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "C2"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "9A",
+          "9D"
+        ],
+        "face_1_handle": "9A",
+        "face_2_handle": "9D",
+        "thickness_mm": 225.0,
+        "length_mm": 1102.0,
+        "aspect_ratio": 4.9,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5303792.5,
+            -7397646.5
+          ],
+          [
+            5304894.5,
+            -7397646.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+          "junction_role": "SEGMENT_INTERIOR",
+          "junction_type": "T_JUNCTION",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5303680.0,
+            -7397646.5
+          ],
+          "face_1_return_handle": "81",
+          "face_2_return_handle": "10D",
+          "return_handles": [
+            "81",
+            "10D"
+          ],
+          "valid_returns": true
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "114",
+          "9A"
+        ],
+        "face_1_handle": "9A",
+        "face_2_handle": "114",
+        "thickness_mm": 225.0,
+        "length_mm": 1102.0,
+        "aspect_ratio": 4.9,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5303792.5,
+            -7397646.5
+          ],
+          [
+            5304894.5,
+            -7397646.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+          "junction_role": "SEGMENT_INTERIOR",
+          "junction_type": "T_JUNCTION",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5303680.0,
+            -7397646.5
+          ],
+          "face_1_return_handle": "81",
+          "face_2_return_handle": "10D",
+          "return_handles": [
+            "81",
+            "10D"
+          ],
+          "valid_returns": true
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "92",
+          "96"
+        ],
+        "face_1_handle": "92",
+        "face_2_handle": "96",
+        "thickness_mm": 225.0,
+        "length_mm": 931.5,
+        "aspect_ratio": 4.14,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7390709.0
+          ],
+          [
+            5307432.0,
+            -7389777.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-1D745344",
+          "junction_role": "END_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7390821.5
+          ],
+          "face_1_return_handle": "CF",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "CF"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)"
+      },
+      {
+        "primitive_handles": [
+          "105",
+          "109"
+        ],
+        "face_1_handle": "105",
+        "face_2_handle": "109",
+        "thickness_mm": 225.0,
+        "length_mm": 790.0,
+        "aspect_ratio": 3.51,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7397534.0
+          ],
+          [
+            5307432.0,
+            -7396744.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-62258909",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7396631.5
+          ],
+          "face_1_return_handle": "F4",
+          "face_2_return_handle": "F3",
+          "return_handles": [
+            "F4",
+            "F3"
+          ],
+          "valid_returns": true
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "105",
+          "108"
+        ],
+        "face_1_handle": "105",
+        "face_2_handle": "108",
+        "thickness_mm": 225.0,
+        "length_mm": 790.0,
+        "aspect_ratio": 3.51,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7397534.0
+          ],
+          [
+            5307432.0,
+            -7396744.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-62258909",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7396631.5
+          ],
+          "face_1_return_handle": "F4",
+          "face_2_return_handle": "F3",
+          "return_handles": [
+            "F4",
+            "F3"
+          ],
+          "valid_returns": true
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "93",
+          "97"
+        ],
+        "face_1_handle": "93",
+        "face_2_handle": "97",
+        "thickness_mm": 225.0,
+        "length_mm": 726.5,
+        "aspect_ratio": 3.23,
+        "matched_band_id": "226_PRIMARY",
+        "cluster_support_count": 146,
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7388746.5
+          ],
+          [
+            5307432.0,
+            -7388020.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            5307432.0,
+            -7387907.5
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "125",
+          "return_handles": [
+            "125"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "38A",
+          "A7"
+        ],
+        "face_1_handle": "A7",
+        "face_2_handle": "38A",
+        "thickness_mm": 112.5,
+        "length_mm": 395.0,
+        "aspect_ratio": 3.51,
+        "matched_band_id": "116_PARTITION",
+        "cluster_support_count": 96,
+        "centerline_coords": [
+          [
+            5317938.25,
+            -7389098.0
+          ],
+          [
+            5317938.25,
+            -7389493.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-B62DACF3",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 139.5,
+          "intersection_pt": [
+            5317938.25,
+            -7389632.5
+          ],
+          "face_1_return_handle": "118",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "118"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)"
+      },
+      {
+        "primitive_handles": [
+          "2CA",
+          "AE"
+        ],
+        "face_1_handle": "AE",
+        "face_2_handle": "2CA",
+        "thickness_mm": 112.5,
+        "length_mm": 395.0,
+        "aspect_ratio": 3.51,
+        "matched_band_id": "116_PARTITION",
+        "cluster_support_count": 96,
+        "centerline_coords": [
+          [
+            5316416.5,
+            -7391901.25
+          ],
+          [
+            5316021.5,
+            -7391901.25
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-41A23BF1",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 139.5,
+          "intersection_pt": [
+            5315882.0,
+            -7391901.25
+          ],
+          "face_1_return_handle": "2A8",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "2A8"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)"
+      }
+    ],
+    "local_interior_rejection_counts": {
+      "Duplicate or competing unassigned collinear face overlaps candidate span": 20,
+      "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)": 5,
+      "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=True, end_ok=False)": 1
+    },
+    "endpoints_resolved_by_local_pier": [],
+    "endpoints_newly_unresolved_by_local_pier": [],
+    "remaining_unresolved_virtual_endpoints": [
+      {
+        "wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-1D745344",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-1D745344",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-E6997F7E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-E12AEE5B",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-E12AEE5B",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-D3F747BD",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-68DE941F",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-98887BED",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-CD521B05",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-CD521B05",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-FC2F6C0B",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-FC2F6C0B",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B256A02C",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B256A02C",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-A3DFC121",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-15111B69",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-15111B69",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-62258909",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-62258909",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EE9D692B",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-BBE37633",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-79DCBC0F",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-79DCBC0F",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DE7F2A37",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5125B0A4",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5125B0A4",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B18C86EC",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-29081C71",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-29081C71",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-03FD3BF0",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-03FD3BF0",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-A9DA4A36",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8C345470",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8C345470",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-51BAB92A",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-51BAB92A",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-E4D56ED3",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-E4D56ED3",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8E5DF748",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EFBAB984",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EFBAB984",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-30DE925B",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-7ECCB673",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-7ECCB673",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-893ECE82",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F03A30E9_SPAN_3",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-41A23BF1",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-687AD5FD",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-687AD5FD",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C28C2FD5",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C28C2FD5",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-01D16CEC",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EA8CA35C",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EA8CA35C",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0F21EFB8",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0F21EFB8",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-04249DCA",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C869F583",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C869F583",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-4FEBA449",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-4FEBA449",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_4",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DF391AF4_SPAN_4",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-D6B95FF2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B62DACF3",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B62DACF3",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-83F8D292",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-83F8D292",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DD4CC979",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DD4CC979",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-FEAE112E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-FEAE112E",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8FEFD371",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8FEFD371",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-1165AFCD",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-1165AFCD",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-A2F88B10",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-A2F88B10",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      }
+    ],
+    "two_flank_window_gap_shadow": {
+      "mode": "SHADOW_ONLY",
+      "creates_wall_or_graph_edge": false,
+      "single_host_associations_modified": false,
+      "tolerances": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 150.7,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 351.6,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "226_PRIMARY",
+        "default_wall_thickness_mm": 226.1
+      },
+      "accepted_annotations": [],
+      "rejected_annotations": [],
+      "summary": {
+        "evaluated_count": 0,
+        "accepted_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "preserved_opening_gaps_retained": [
+      {
+        "gap_id": "GAP-EXP-REVZONE-B0FCF8CC",
+        "associated_opening_id": null,
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-002",
+        "associated_opening_id": "OBJ-DOOR-GEOM-D340AE78",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-003",
+        "associated_opening_id": "OBJ-DOOR-GEOM-EDE8B7D5",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-004",
+        "associated_opening_id": "OBJ-DOOR-GEOM-10DE9AA8",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-005",
+        "associated_opening_id": "OBJ-DOOR-GEOM-7C51C2C9",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-006",
+        "associated_opening_id": "OBJ-DOOR-GEOM-7FEC7C67",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-007",
+        "associated_opening_id": "OBJ-DOOR-GEOM-1BC638AA",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-008",
+        "associated_opening_id": "OBJ-DOOR-GEOM-585D1A1B",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-009",
+        "associated_opening_id": "OBJ-DOOR-GEOM-EBA42D44",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-010",
+        "associated_opening_id": "OBJ-DOOR-GEOM-4904D95F",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-011",
+        "associated_opening_id": "OBJ-DOOR-GEOM-4D65D662",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-012",
+        "associated_opening_id": "OBJ-DOOR-GEOM-834053AD",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-013",
+        "associated_opening_id": "OBJ-DOOR-GEOM-020C0623",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-014",
+        "associated_opening_id": "OBJ-DOOR-GEOM-6DFA4959",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-015",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-9CB2621F",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-016",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-B07DF9FB",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-017",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-EE8A7F55",
+        "gap_status": "CONFIRMED_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-018",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-C6DB8E31",
+        "gap_status": "CONFIRMED_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-019",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E4C4A657",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-020",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E003F758",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-021",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-A5C06011",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-022",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-8BE30A68",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-023",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-DE46BACD",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-024",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-5D49BED3",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-025",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-ED77D175",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-026",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-FB290C18",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-027",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-66F68985",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-028",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-4B9AA746",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-029",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-464FAC29",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-030",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-A439A46E",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-031",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-663C5067",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-032",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-2252B20F",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-033",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-94DCEA0F",
+        "gap_status": "CONFIRMED_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-034",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-54F649EB",
+        "gap_status": "CONFIRMED_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-035",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-54536D96",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-036",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E2247A1F",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-037",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-3FD51F66",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-038",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-6E87B310",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-039",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-202FE9BD",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-040",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-2B4A8C1D",
+        "gap_status": "CONFIRMED_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-041",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-F39CEEAB",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-042",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-F4ED7837",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-043",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-1542BE4D",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-044",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-ABF6AA87",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-045",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-77A2AED7",
+        "gap_status": "REVIEW_GAP"
+      }
+    ],
+    "retained_provisional_gap_ids": [],
+    "aperture_interference_audit": {
+      "audit_metadata": {
+        "phase": "SHADOW_LOCAL_PIER_AND_WINDOW_GAP_EVAL",
+        "evaluation_type": "FULL_NETWORK_APERTURE_INTERFERENCE_AUDIT",
+        "timestamp": "2026-11-26T17:43:35.941880+00:00",
+        "source_filename": "favour_ground_floor.dxf",
+        "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+        "producing_command": "complete-wall-network",
+        "producing_artifact": "reports\\holdout_02_local_pier_and_window_gap_codex_verify\\benchmarks_drift_comparison.json",
+        "producing_artifact_sha256": null,
+        "schema_version": "1.0",
+        "completed_walls_evaluated": 56,
+        "openings_evaluated": 46,
+        "total_pairs_evaluated": 2576
+      },
+      "interaction_counts": {
+        "proper centerline crossing": 0,
+        "collinear aperture-interior overlap": 0,
+        "permitted endpoint contact at a jamb": 34,
+        "safe/no contact": 2542
+      },
+      "summary": {
+        "proper_centerline_crossings_count": 0,
+        "collinear_aperture_interior_overlaps_count": 0,
+        "permitted_endpoint_contacts_count": 34,
+        "safe_no_contact_count": 2542,
+        "newly_accepted_walls_crossings_count": 0,
+        "newly_accepted_walls_overlaps_count": 0,
+        "seed_walls_overlaps_count": 0,
+        "audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+        "audit_description": "Zero aperture interference across full completed network (zero newly accepted wall violations and zero seed wall overlaps).",
+        "newly_accepted_walls_interference_summary": {
+          "crossings_count": 0,
+          "overlaps_count": 0,
+          "status": "PASSED"
+        },
+        "seed_walls_interference_summary": {
+          "overlaps_count": 0,
+          "status": "ZERO_SEED_INTERFERENCE"
+        }
+      },
+      "collinear_interior_overlaps": [],
+      "centerline_crossings": []
+    },
+    "pre_completion_association_baseline": null,
+    "non_circular_opening_association_status_counts": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "REJECTED_GEOMETRIC_MISMATCH": 11,
+      "UNHOSTED_NETWORK_COVERAGE": 3,
+      "PROVISIONAL_HOST": 13,
+      "AMBIGUOUS_HOST": 18
+    },
+    "accepted_host_walls_r2": [],
+    "accepted_interior_walls_r3": [],
+    "preserved_gaps": [
+      {
+        "id": "GAP-EXP-017",
+        "associated_opening_ids": [
+          "OBJ-WINDOW-GEOM-EE8A7F55"
+        ],
+        "associated_opening_id": "OBJ-WINDOW-GEOM-EE8A7F55",
+        "opening_type": "WINDOW",
+        "adjacent_wall_ids": [
+          "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+          "WALL-WALL-GEOM-F03A30E9_SPAN_2"
+        ],
+        "wall_assembly_ids": [
+          "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+          "WALL-WALL-GEOM-F03A30E9_SPAN_2"
+        ],
+        "gap_confidence": 0.95,
+        "gap_status": "CONFIRMED_GAP",
+        "is_quarantined": false,
+        "uncertainty_reasons": [],
+        "aperture_width_mm": 299.5,
+        "resolved_aperture_width_mm": 299.5,
+        "start_point": [
+          5303680.0,
+          -7397088.5
+        ],
+        "end_point": [
+          5303680.0,
+          -7396789.0
+        ],
+        "gap_endpoints": [
+          [
+            5303680.0,
+            -7397088.5
+          ],
+          [
+            5303680.0,
+            -7396789.0
+          ]
+        ],
+        "gap_width_mm": 299.5,
+        "projected_gap_width_mm": 299.5,
+        "width_discrepancy_mm": 0.0,
+        "resolved_gap_segment": [
+          [
+            5303680.0,
+            -7397088.5
+          ],
+          [
+            5303680.0,
+            -7396789.0
+          ]
+        ],
+        "resolved_gap_wkt": "LINESTRING (5303680.0 -7397088.5, 5303680.0 -7396789.0)",
+        "projected_aperture_segment": [
+          [
+            5303680.0,
+            -7397088.5
+          ],
+          [
+            5303680.0,
+            -7396789.0
+          ]
+        ],
+        "projected_aperture_wkt": "LINESTRING (5303680.0 -7397088.5, 5303680.0 -7396789.0)",
+        "source_aperture_segment": [
+          [
+            5303680.0,
+            -7397088.5
+          ],
+          [
+            5303680.0,
+            -7396789.0
+          ]
+        ],
+        "source_aperture_wkt": "LINESTRING (5303680 -7397088.5, 5303680 -7396789)",
+        "gap_center": [
+          5303680.0,
+          -7396938.8
+        ],
+        "host_wall_direction": [
+          0.0,
+          1.0
+        ],
+        "opening_axis_difference_deg": 0.0,
+        "projection_distance_mm": 0.0,
+        "candidate_apertures": [],
+        "disputed_zone_bounds": null,
+        "host_wall_assembly_id": "WALL-WALL-GEOM-F03A30E9",
+        "contributing_wall_primitive_handles": [
+          "10B",
+          "10C",
+          "10D",
+          "10E",
+          "3F4",
+          "3F5",
+          "405",
+          "406",
+          "416",
+          "417",
+          "427",
+          "428",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "8A",
+          "B5B",
+          "B5C",
+          "B6C",
+          "B6D",
+          "FF2"
+        ],
+        "before_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+          "segment_coords": [
+            [
+              5303680.0,
+              -7401134.0
+            ],
+            [
+              5303680.0,
+              -7397088.5
+            ]
+          ],
+          "segment": [
+            [
+              5303680.0,
+              -7401134.0
+            ],
+            [
+              5303680.0,
+              -7397088.5
+            ]
+          ],
+          "length_mm": 4045.5
+        },
+        "after_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+          "segment_coords": [
+            [
+              5303680.0,
+              -7396789.0
+            ],
+            [
+              5303680.0,
+              -7395551.0
+            ]
+          ],
+          "segment": [
+            [
+              5303680.0,
+              -7396789.0
+            ],
+            [
+              5303680.0,
+              -7395551.0
+            ]
+          ],
+          "length_mm": 1238.0
+        },
+        "aperture_projection_interval": null,
+        "aperture_projection_interval_mm": [
+          0.0,
+          299.5
+        ],
+        "wall_direction": [
+          0.0,
+          1.0
+        ],
+        "endpoint_distances_to_flanking_wall_portions": {
+          "before_gap_distance_mm": 0.0,
+          "after_gap_distance_mm": 0.0,
+          "before_flank_dist_mm": 0.0,
+          "after_flank_dist_mm": 0.0
+        },
+        "evidence_wall_continues_both_sides": true,
+        "evidence_that_wall_geometry_continues_on_both_sides": true,
+        "bracketing_evidence_description": "Aperture-safe host wall segmentation: wall continuous around opening is partitioned into distinct flanking child spans",
+        "signed_projection_interval_before": null,
+        "signed_projection_interval_after": null,
+        "angular_difference_deg_before": null,
+        "angular_difference_deg_after": null,
+        "normal_offset_mm_before": null,
+        "normal_offset_mm_after": null,
+        "endpoint_distance_mm_before": null,
+        "endpoint_distance_mm_after": null,
+        "aperture_interior_overlap_length_mm": 0.0,
+        "distinct_flanks": true,
+        "bracketing_predicate_passed": true,
+        "tolerances_applied": {
+          "angular_tolerance_deg": 15.0,
+          "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+          "host_corridor_tolerance_mm": 150.7,
+          "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+          "max_flank_endpoint_distance_mm": 351.6,
+          "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+          "aperture_interior_overlap_tolerance_mm": 5.0,
+          "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+          "min_usable_flank_length_mm": 25.0,
+          "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+          "unit_scale_used": 1.0,
+          "detected_unit": "millimetres",
+          "wall_thickness_band_used": "226_PRIMARY",
+          "default_wall_thickness_mm": 226.1
+        },
+        "selected_association_host_id": "WALL-WALL-GEOM-F03A30E9",
+        "host_continuity_wall_ids": [
+          "WALL-WALL-GEOM-F03A30E9"
+        ],
+        "verified_flank_wall_ids": [
+          "WALL-WALL-GEOM-F03A30E9_SPAN_1",
+          "WALL-WALL-GEOM-F03A30E9_SPAN_2"
+        ],
+        "verified_flank_primitive_handles": [
+          "10B",
+          "10C",
+          "10D",
+          "10E",
+          "3F4",
+          "3F5",
+          "405",
+          "406",
+          "416",
+          "417",
+          "427",
+          "428",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "8A",
+          "B5B",
+          "B5C",
+          "B6C",
+          "B6D",
+          "FF2"
+        ]
+      },
+      {
+        "id": "GAP-EXP-018",
+        "associated_opening_ids": [
+          "OBJ-WINDOW-GEOM-C6DB8E31"
+        ],
+        "associated_opening_id": "OBJ-WINDOW-GEOM-C6DB8E31",
+        "opening_type": "WINDOW",
+        "adjacent_wall_ids": [
+          "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+          "WALL-WALL-GEOM-F03A30E9_SPAN_3"
+        ],
+        "wall_assembly_ids": [
+          "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+          "WALL-WALL-GEOM-F03A30E9_SPAN_3"
+        ],
+        "gap_confidence": 0.95,
+        "gap_status": "CONFIRMED_GAP",
+        "is_quarantined": false,
+        "uncertainty_reasons": [],
+        "aperture_width_mm": 300.0,
+        "resolved_aperture_width_mm": 300.0,
+        "start_point": [
+          5303680.0,
+          -7395551.0
+        ],
+        "end_point": [
+          5303680.0,
+          -7395251.0
+        ],
+        "gap_endpoints": [
+          [
+            5303680.0,
+            -7395551.0
+          ],
+          [
+            5303680.0,
+            -7395251.0
+          ]
+        ],
+        "gap_width_mm": 300.0,
+        "projected_gap_width_mm": 300.0,
+        "width_discrepancy_mm": 0.0,
+        "resolved_gap_segment": [
+          [
+            5303680.0,
+            -7395551.0
+          ],
+          [
+            5303680.0,
+            -7395251.0
+          ]
+        ],
+        "resolved_gap_wkt": "LINESTRING (5303680.0 -7395551.0, 5303680.0 -7395251.0)",
+        "projected_aperture_segment": [
+          [
+            5303680.0,
+            -7395551.0
+          ],
+          [
+            5303680.0,
+            -7395251.0
+          ]
+        ],
+        "projected_aperture_wkt": "LINESTRING (5303680.0 -7395551.0, 5303680.0 -7395251.0)",
+        "source_aperture_segment": [
+          [
+            5303680.0,
+            -7395551.0
+          ],
+          [
+            5303680.0,
+            -7395251.0
+          ]
+        ],
+        "source_aperture_wkt": "LINESTRING (5303680 -7395551, 5303680 -7395251)",
+        "gap_center": [
+          5303680.0,
+          -7395401.0
+        ],
+        "host_wall_direction": [
+          0.0,
+          1.0
+        ],
+        "opening_axis_difference_deg": 0.0,
+        "projection_distance_mm": 0.0,
+        "candidate_apertures": [],
+        "disputed_zone_bounds": null,
+        "host_wall_assembly_id": "WALL-WALL-GEOM-F03A30E9",
+        "contributing_wall_primitive_handles": [
+          "10B",
+          "10C",
+          "10D",
+          "10E",
+          "3F4",
+          "3F5",
+          "405",
+          "406",
+          "416",
+          "417",
+          "427",
+          "428",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "8A",
+          "B5B",
+          "B5C",
+          "B6C",
+          "B6D",
+          "FF2"
+        ],
+        "before_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+          "segment_coords": [
+            [
+              5303680.0,
+              -7396789.0
+            ],
+            [
+              5303680.0,
+              -7395551.0
+            ]
+          ],
+          "segment": [
+            [
+              5303680.0,
+              -7396789.0
+            ],
+            [
+              5303680.0,
+              -7395551.0
+            ]
+          ],
+          "length_mm": 1238.0
+        },
+        "after_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-F03A30E9_SPAN_3",
+          "segment_coords": [
+            [
+              5303680.0,
+              -7395251.0
+            ],
+            [
+              5303680.0,
+              -7390934.0
+            ]
+          ],
+          "segment": [
+            [
+              5303680.0,
+              -7395251.0
+            ],
+            [
+              5303680.0,
+              -7390934.0
+            ]
+          ],
+          "length_mm": 4317.0
+        },
+        "aperture_projection_interval": null,
+        "aperture_projection_interval_mm": [
+          0.0,
+          300.0
+        ],
+        "wall_direction": [
+          0.0,
+          1.0
+        ],
+        "endpoint_distances_to_flanking_wall_portions": {
+          "before_gap_distance_mm": 0.0,
+          "after_gap_distance_mm": 0.0,
+          "before_flank_dist_mm": 0.0,
+          "after_flank_dist_mm": 0.0
+        },
+        "evidence_wall_continues_both_sides": true,
+        "evidence_that_wall_geometry_continues_on_both_sides": true,
+        "bracketing_evidence_description": "Aperture-safe host wall segmentation: wall continuous around opening is partitioned into distinct flanking child spans",
+        "signed_projection_interval_before": null,
+        "signed_projection_interval_after": null,
+        "angular_difference_deg_before": null,
+        "angular_difference_deg_after": null,
+        "normal_offset_mm_before": null,
+        "normal_offset_mm_after": null,
+        "endpoint_distance_mm_before": null,
+        "endpoint_distance_mm_after": null,
+        "aperture_interior_overlap_length_mm": 0.0,
+        "distinct_flanks": true,
+        "bracketing_predicate_passed": true,
+        "tolerances_applied": {
+          "angular_tolerance_deg": 15.0,
+          "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+          "host_corridor_tolerance_mm": 150.7,
+          "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+          "max_flank_endpoint_distance_mm": 351.6,
+          "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+          "aperture_interior_overlap_tolerance_mm": 5.0,
+          "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+          "min_usable_flank_length_mm": 25.0,
+          "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+          "unit_scale_used": 1.0,
+          "detected_unit": "millimetres",
+          "wall_thickness_band_used": "226_PRIMARY",
+          "default_wall_thickness_mm": 226.1
+        },
+        "selected_association_host_id": "WALL-WALL-GEOM-F03A30E9",
+        "host_continuity_wall_ids": [
+          "WALL-WALL-GEOM-F03A30E9"
+        ],
+        "verified_flank_wall_ids": [
+          "WALL-WALL-GEOM-F03A30E9_SPAN_2",
+          "WALL-WALL-GEOM-F03A30E9_SPAN_3"
+        ],
+        "verified_flank_primitive_handles": [
+          "10B",
+          "10C",
+          "10D",
+          "10E",
+          "3F4",
+          "3F5",
+          "405",
+          "406",
+          "416",
+          "417",
+          "427",
+          "428",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "8A",
+          "B5B",
+          "B5C",
+          "B6C",
+          "B6D",
+          "FF2"
+        ]
+      },
+      {
+        "id": "GAP-EXP-033",
+        "associated_opening_ids": [
+          "OBJ-WINDOW-GEOM-94DCEA0F"
+        ],
+        "associated_opening_id": "OBJ-WINDOW-GEOM-94DCEA0F",
+        "opening_type": "WINDOW",
+        "adjacent_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_2"
+        ],
+        "wall_assembly_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_2"
+        ],
+        "gap_confidence": 0.95,
+        "gap_status": "CONFIRMED_GAP",
+        "is_quarantined": false,
+        "uncertainty_reasons": [],
+        "aperture_width_mm": 300.0,
+        "resolved_aperture_width_mm": 300.0,
+        "start_point": [
+          5308360.5,
+          -7387907.5
+        ],
+        "end_point": [
+          5308660.5,
+          -7387907.5
+        ],
+        "gap_endpoints": [
+          [
+            5308360.5,
+            -7387907.5
+          ],
+          [
+            5308660.5,
+            -7387907.5
+          ]
+        ],
+        "gap_width_mm": 300.0,
+        "projected_gap_width_mm": 300.0,
+        "width_discrepancy_mm": 0.0,
+        "resolved_gap_segment": [
+          [
+            5308360.5,
+            -7387907.5
+          ],
+          [
+            5308660.5,
+            -7387907.5
+          ]
+        ],
+        "resolved_gap_wkt": "LINESTRING (5308360.5 -7387907.5, 5308660.5 -7387907.5)",
+        "projected_aperture_segment": [
+          [
+            5308360.5,
+            -7387907.5
+          ],
+          [
+            5308660.5,
+            -7387907.5
+          ]
+        ],
+        "projected_aperture_wkt": "LINESTRING (5308360.5 -7387907.5, 5308660.5 -7387907.5)",
+        "source_aperture_segment": [
+          [
+            5308360.5,
+            -7387907.5
+          ],
+          [
+            5308660.5,
+            -7387907.5
+          ]
+        ],
+        "source_aperture_wkt": "LINESTRING (5308360.5 -7387907.5, 5308660.5 -7387907.5)",
+        "gap_center": [
+          5308510.5,
+          -7387907.5
+        ],
+        "host_wall_direction": [
+          1.0,
+          0.0
+        ],
+        "opening_axis_difference_deg": 0.0,
+        "projection_distance_mm": 0.0,
+        "candidate_apertures": [],
+        "disputed_zone_bounds": null,
+        "host_wall_assembly_id": "WALL-WALL-GEOM-DF391AF4",
+        "contributing_wall_primitive_handles": [
+          "11E",
+          "11F",
+          "120",
+          "125",
+          "126",
+          "127",
+          "34C",
+          "34D",
+          "35D",
+          "35E",
+          "394",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B2B",
+          "B2C",
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ],
+        "before_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+          "segment_coords": [
+            [
+              5307544.5,
+              -7387907.5
+            ],
+            [
+              5308360.5,
+              -7387907.5
+            ]
+          ],
+          "segment": [
+            [
+              5307544.5,
+              -7387907.5
+            ],
+            [
+              5308360.5,
+              -7387907.5
+            ]
+          ],
+          "length_mm": 816.0
+        },
+        "after_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+          "segment_coords": [
+            [
+              5308660.5,
+              -7387907.5
+            ],
+            [
+              5309176.5,
+              -7387907.5
+            ]
+          ],
+          "segment": [
+            [
+              5308660.5,
+              -7387907.5
+            ],
+            [
+              5309176.5,
+              -7387907.5
+            ]
+          ],
+          "length_mm": 516.0
+        },
+        "aperture_projection_interval": null,
+        "aperture_projection_interval_mm": [
+          0.0,
+          300.0
+        ],
+        "wall_direction": [
+          1.0,
+          0.0
+        ],
+        "endpoint_distances_to_flanking_wall_portions": {
+          "before_gap_distance_mm": 0.0,
+          "after_gap_distance_mm": 0.0,
+          "before_flank_dist_mm": 0.0,
+          "after_flank_dist_mm": 0.0
+        },
+        "evidence_wall_continues_both_sides": true,
+        "evidence_that_wall_geometry_continues_on_both_sides": true,
+        "bracketing_evidence_description": "Aperture-safe host wall segmentation: wall continuous around opening is partitioned into distinct flanking child spans",
+        "signed_projection_interval_before": null,
+        "signed_projection_interval_after": null,
+        "angular_difference_deg_before": null,
+        "angular_difference_deg_after": null,
+        "normal_offset_mm_before": null,
+        "normal_offset_mm_after": null,
+        "endpoint_distance_mm_before": null,
+        "endpoint_distance_mm_after": null,
+        "aperture_interior_overlap_length_mm": 0.0,
+        "distinct_flanks": true,
+        "bracketing_predicate_passed": true,
+        "tolerances_applied": {
+          "angular_tolerance_deg": 15.0,
+          "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+          "host_corridor_tolerance_mm": 150.7,
+          "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+          "max_flank_endpoint_distance_mm": 351.6,
+          "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+          "aperture_interior_overlap_tolerance_mm": 5.0,
+          "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+          "min_usable_flank_length_mm": 25.0,
+          "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+          "unit_scale_used": 1.0,
+          "detected_unit": "millimetres",
+          "wall_thickness_band_used": "226_PRIMARY",
+          "default_wall_thickness_mm": 226.1
+        },
+        "selected_association_host_id": "WALL-WALL-GEOM-DF391AF4",
+        "host_continuity_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4"
+        ],
+        "verified_flank_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_1",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_2"
+        ],
+        "verified_flank_primitive_handles": [
+          "11E",
+          "11F",
+          "120",
+          "125",
+          "126",
+          "127",
+          "34C",
+          "34D",
+          "35D",
+          "35E",
+          "394",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B2B",
+          "B2C",
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ]
+      },
+      {
+        "id": "GAP-EXP-034",
+        "associated_opening_ids": [
+          "OBJ-WINDOW-GEOM-54F649EB"
+        ],
+        "associated_opening_id": "OBJ-WINDOW-GEOM-54F649EB",
+        "opening_type": "WINDOW",
+        "adjacent_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_3"
+        ],
+        "wall_assembly_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_3"
+        ],
+        "gap_confidence": 0.95,
+        "gap_status": "CONFIRMED_GAP",
+        "is_quarantined": false,
+        "uncertainty_reasons": [],
+        "aperture_width_mm": 300.0,
+        "resolved_aperture_width_mm": 300.0,
+        "start_point": [
+          5309176.5,
+          -7387907.5
+        ],
+        "end_point": [
+          5309476.5,
+          -7387907.5
+        ],
+        "gap_endpoints": [
+          [
+            5309176.5,
+            -7387907.5
+          ],
+          [
+            5309476.5,
+            -7387907.5
+          ]
+        ],
+        "gap_width_mm": 300.0,
+        "projected_gap_width_mm": 300.0,
+        "width_discrepancy_mm": 0.0,
+        "resolved_gap_segment": [
+          [
+            5309176.5,
+            -7387907.5
+          ],
+          [
+            5309476.5,
+            -7387907.5
+          ]
+        ],
+        "resolved_gap_wkt": "LINESTRING (5309176.5 -7387907.5, 5309476.5 -7387907.5)",
+        "projected_aperture_segment": [
+          [
+            5309176.5,
+            -7387907.5
+          ],
+          [
+            5309476.5,
+            -7387907.5
+          ]
+        ],
+        "projected_aperture_wkt": "LINESTRING (5309176.5 -7387907.5, 5309476.5 -7387907.5)",
+        "source_aperture_segment": [
+          [
+            5309176.5,
+            -7387907.5
+          ],
+          [
+            5309476.5,
+            -7387907.5
+          ]
+        ],
+        "source_aperture_wkt": "LINESTRING (5309176.5 -7387907.5, 5309476.5 -7387907.5)",
+        "gap_center": [
+          5309326.5,
+          -7387907.5
+        ],
+        "host_wall_direction": [
+          1.0,
+          0.0
+        ],
+        "opening_axis_difference_deg": 0.0,
+        "projection_distance_mm": 0.0,
+        "candidate_apertures": [],
+        "disputed_zone_bounds": null,
+        "host_wall_assembly_id": "WALL-WALL-GEOM-DF391AF4",
+        "contributing_wall_primitive_handles": [
+          "11E",
+          "11F",
+          "120",
+          "125",
+          "126",
+          "127",
+          "34C",
+          "34D",
+          "35D",
+          "35E",
+          "394",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B2B",
+          "B2C",
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ],
+        "before_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+          "segment_coords": [
+            [
+              5308660.5,
+              -7387907.5
+            ],
+            [
+              5309176.5,
+              -7387907.5
+            ]
+          ],
+          "segment": [
+            [
+              5308660.5,
+              -7387907.5
+            ],
+            [
+              5309176.5,
+              -7387907.5
+            ]
+          ],
+          "length_mm": 516.0
+        },
+        "after_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+          "segment_coords": [
+            [
+              5309476.5,
+              -7387907.5
+            ],
+            [
+              5317185.0,
+              -7387907.5
+            ]
+          ],
+          "segment": [
+            [
+              5309476.5,
+              -7387907.5
+            ],
+            [
+              5317185.0,
+              -7387907.5
+            ]
+          ],
+          "length_mm": 7708.5
+        },
+        "aperture_projection_interval": null,
+        "aperture_projection_interval_mm": [
+          0.0,
+          300.0
+        ],
+        "wall_direction": [
+          1.0,
+          0.0
+        ],
+        "endpoint_distances_to_flanking_wall_portions": {
+          "before_gap_distance_mm": 0.0,
+          "after_gap_distance_mm": 0.0,
+          "before_flank_dist_mm": 0.0,
+          "after_flank_dist_mm": 0.0
+        },
+        "evidence_wall_continues_both_sides": true,
+        "evidence_that_wall_geometry_continues_on_both_sides": true,
+        "bracketing_evidence_description": "Aperture-safe host wall segmentation: wall continuous around opening is partitioned into distinct flanking child spans",
+        "signed_projection_interval_before": null,
+        "signed_projection_interval_after": null,
+        "angular_difference_deg_before": null,
+        "angular_difference_deg_after": null,
+        "normal_offset_mm_before": null,
+        "normal_offset_mm_after": null,
+        "endpoint_distance_mm_before": null,
+        "endpoint_distance_mm_after": null,
+        "aperture_interior_overlap_length_mm": 0.0,
+        "distinct_flanks": true,
+        "bracketing_predicate_passed": true,
+        "tolerances_applied": {
+          "angular_tolerance_deg": 15.0,
+          "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+          "host_corridor_tolerance_mm": 150.7,
+          "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+          "max_flank_endpoint_distance_mm": 351.6,
+          "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+          "aperture_interior_overlap_tolerance_mm": 5.0,
+          "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+          "min_usable_flank_length_mm": 25.0,
+          "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+          "unit_scale_used": 1.0,
+          "detected_unit": "millimetres",
+          "wall_thickness_band_used": "226_PRIMARY",
+          "default_wall_thickness_mm": 226.1
+        },
+        "selected_association_host_id": "WALL-WALL-GEOM-DF391AF4",
+        "host_continuity_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4"
+        ],
+        "verified_flank_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_2",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_3"
+        ],
+        "verified_flank_primitive_handles": [
+          "11E",
+          "11F",
+          "120",
+          "125",
+          "126",
+          "127",
+          "34C",
+          "34D",
+          "35D",
+          "35E",
+          "394",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B2B",
+          "B2C",
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ]
+      },
+      {
+        "id": "GAP-EXP-040",
+        "associated_opening_ids": [
+          "OBJ-WINDOW-GEOM-2B4A8C1D"
+        ],
+        "associated_opening_id": "OBJ-WINDOW-GEOM-2B4A8C1D",
+        "opening_type": "WINDOW",
+        "adjacent_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_4"
+        ],
+        "wall_assembly_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_4"
+        ],
+        "gap_confidence": 0.95,
+        "gap_status": "CONFIRMED_GAP",
+        "is_quarantined": false,
+        "uncertainty_reasons": [],
+        "aperture_width_mm": 303.0,
+        "resolved_aperture_width_mm": 303.0,
+        "start_point": [
+          5317185.0,
+          -7387907.5
+        ],
+        "end_point": [
+          5317488.0,
+          -7387907.5
+        ],
+        "gap_endpoints": [
+          [
+            5317185.0,
+            -7387907.5
+          ],
+          [
+            5317488.0,
+            -7387907.5
+          ]
+        ],
+        "gap_width_mm": 303.0,
+        "projected_gap_width_mm": 303.0,
+        "width_discrepancy_mm": 0.0,
+        "resolved_gap_segment": [
+          [
+            5317185.0,
+            -7387907.5
+          ],
+          [
+            5317488.0,
+            -7387907.5
+          ]
+        ],
+        "resolved_gap_wkt": "LINESTRING (5317185.0 -7387907.5, 5317488.0 -7387907.5)",
+        "projected_aperture_segment": [
+          [
+            5317185.0,
+            -7387907.5
+          ],
+          [
+            5317488.0,
+            -7387907.5
+          ]
+        ],
+        "projected_aperture_wkt": "LINESTRING (5317185.0 -7387907.5, 5317488.0 -7387907.5)",
+        "source_aperture_segment": [
+          [
+            5317185.0,
+            -7387907.5
+          ],
+          [
+            5317488.0,
+            -7387907.5
+          ]
+        ],
+        "source_aperture_wkt": "LINESTRING (5317185 -7387907.5, 5317488 -7387907.5)",
+        "gap_center": [
+          5317336.5,
+          -7387907.5
+        ],
+        "host_wall_direction": [
+          1.0,
+          0.0
+        ],
+        "opening_axis_difference_deg": 0.0,
+        "projection_distance_mm": 0.0,
+        "candidate_apertures": [],
+        "disputed_zone_bounds": null,
+        "host_wall_assembly_id": "WALL-WALL-GEOM-DF391AF4",
+        "contributing_wall_primitive_handles": [
+          "11E",
+          "11F",
+          "120",
+          "125",
+          "126",
+          "127",
+          "34C",
+          "34D",
+          "35D",
+          "35E",
+          "394",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B2B",
+          "B2C",
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ],
+        "before_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+          "segment_coords": [
+            [
+              5309476.5,
+              -7387907.5
+            ],
+            [
+              5317185.0,
+              -7387907.5
+            ]
+          ],
+          "segment": [
+            [
+              5309476.5,
+              -7387907.5
+            ],
+            [
+              5317185.0,
+              -7387907.5
+            ]
+          ],
+          "length_mm": 7708.5
+        },
+        "after_gap_wall_portion": {
+          "wall_assembly_id": "WALL-WALL-GEOM-DF391AF4_SPAN_4",
+          "segment_coords": [
+            [
+              5317488.0,
+              -7387907.5
+            ],
+            [
+              5317994.5,
+              -7387907.5
+            ]
+          ],
+          "segment": [
+            [
+              5317488.0,
+              -7387907.5
+            ],
+            [
+              5317994.5,
+              -7387907.5
+            ]
+          ],
+          "length_mm": 506.5
+        },
+        "aperture_projection_interval": null,
+        "aperture_projection_interval_mm": [
+          0.0,
+          303.0
+        ],
+        "wall_direction": [
+          1.0,
+          0.0
+        ],
+        "endpoint_distances_to_flanking_wall_portions": {
+          "before_gap_distance_mm": 0.0,
+          "after_gap_distance_mm": 0.0,
+          "before_flank_dist_mm": 0.0,
+          "after_flank_dist_mm": 0.0
+        },
+        "evidence_wall_continues_both_sides": true,
+        "evidence_that_wall_geometry_continues_on_both_sides": true,
+        "bracketing_evidence_description": "Aperture-safe host wall segmentation: wall continuous around opening is partitioned into distinct flanking child spans",
+        "signed_projection_interval_before": null,
+        "signed_projection_interval_after": null,
+        "angular_difference_deg_before": null,
+        "angular_difference_deg_after": null,
+        "normal_offset_mm_before": null,
+        "normal_offset_mm_after": null,
+        "endpoint_distance_mm_before": null,
+        "endpoint_distance_mm_after": null,
+        "aperture_interior_overlap_length_mm": 0.0,
+        "distinct_flanks": true,
+        "bracketing_predicate_passed": true,
+        "tolerances_applied": {
+          "angular_tolerance_deg": 15.0,
+          "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+          "host_corridor_tolerance_mm": 150.7,
+          "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 226.1mm, bounded [75.0, 250.0]mm)",
+          "max_flank_endpoint_distance_mm": 351.6,
+          "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 226.1mm + 12.5mm, bounded [200.0, 500.0]mm)",
+          "aperture_interior_overlap_tolerance_mm": 5.0,
+          "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*226.1mm), bounded <= 15.0mm)",
+          "min_usable_flank_length_mm": 25.0,
+          "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*226.1mm), bounded <= 100.0mm)",
+          "unit_scale_used": 1.0,
+          "detected_unit": "millimetres",
+          "wall_thickness_band_used": "226_PRIMARY",
+          "default_wall_thickness_mm": 226.1
+        },
+        "selected_association_host_id": "WALL-WALL-GEOM-DF391AF4",
+        "host_continuity_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4"
+        ],
+        "verified_flank_wall_ids": [
+          "WALL-WALL-GEOM-DF391AF4_SPAN_3",
+          "WALL-WALL-GEOM-DF391AF4_SPAN_4"
+        ],
+        "verified_flank_primitive_handles": [
+          "11E",
+          "11F",
+          "120",
+          "125",
+          "126",
+          "127",
+          "34C",
+          "34D",
+          "35D",
+          "35E",
+          "394",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "B2B",
+          "B2C",
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ]
+      }
+    ]
+  },
+  "holdout_01": {
+    "label": "holdout_01",
+    "stem": "holdout_plan_02",
+    "dxf_path": "input\\holdout_plan_02.dxf",
+    "input_sha256_verified": {
+      "input\\holdout_plan_02.dxf": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "reports\\holdout_plan_02_wall_network_completion.json": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+      "reports\\holdout_plan_02_opening_clusters.json": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60"
+    },
+    "baseline_summary": {
+      "walls_count": 65,
+      "total_length_mm": 95798.5,
+      "total_primitive_refs": 153,
+      "unique_wall_primitives": 153,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 130,
+        "physical_connected_components_count": 65,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 130,
+        "physical_total_endpoints_count": 130
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 21,
+        "review_virtual_junctions_count": 5,
+        "nodes_count": 21,
+        "edges_count": 21,
+        "connected_components_count": 44,
+        "isolated_wall_components_count": 29,
+        "corners_count": 16,
+        "t_junctions_count": 5,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 37,
+        "unresolved_endpoints_count": 93,
+        "total_endpoints_count": 130,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "prior_shadow_r1_r2_summary": {
+      "walls_count": 65,
+      "total_length_mm": 95798.5,
+      "total_primitive_refs": 153,
+      "unique_wall_primitives": 153,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 130,
+        "physical_connected_components_count": 65,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 130,
+        "physical_total_endpoints_count": 130
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 21,
+        "review_virtual_junctions_count": 5,
+        "nodes_count": 21,
+        "edges_count": 21,
+        "connected_components_count": 44,
+        "isolated_wall_components_count": 29,
+        "corners_count": 16,
+        "t_junctions_count": 5,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 37,
+        "unresolved_endpoints_count": 93,
+        "total_endpoints_count": 130,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "candidate_shadow_summary": {
+      "walls_count": 65,
+      "total_length_mm": 95798.5,
+      "total_primitive_refs": 153,
+      "unique_wall_primitives": 153,
+      "duplicate_primitive_ownership": false,
+      "physical_endpoint_accounting": {
+        "physical_nodes_count": 130,
+        "physical_connected_components_count": 65,
+        "physical_resolved_endpoints_count": 0,
+        "physical_unresolved_endpoints_count": 130,
+        "physical_total_endpoints_count": 130
+      },
+      "virtual_attachment_topology": {
+        "virtual_junctions_count": 21,
+        "review_virtual_junctions_count": 5,
+        "nodes_count": 21,
+        "edges_count": 21,
+        "connected_components_count": 44,
+        "isolated_wall_components_count": 29,
+        "corners_count": 16,
+        "t_junctions_count": 5,
+        "cross_junctions_count": 0,
+        "resolved_endpoints_count": 37,
+        "unresolved_endpoints_count": 93,
+        "total_endpoints_count": 130,
+        "overshoot_corner_reclassifications_count": 0
+      }
+    },
+    "local_interior_wall_summary": {
+      "evaluated_candidates_count": 5,
+      "accepted_count": 0,
+      "rejected_or_uncertain_count": 5,
+      "newly_assigned_handles": [],
+      "newly_added_length_mm": 0
+    },
+    "local_interior_accepted_details": [],
+    "local_interior_candidate_records": [
+      {
+        "primitive_handles": [
+          "11A",
+          "11C"
+        ],
+        "face_1_handle": "11A",
+        "face_2_handle": "11C",
+        "thickness_mm": 225.0,
+        "length_mm": 3125.0,
+        "aspect_ratio": 13.89,
+        "matched_band_id": "225_PRIMARY",
+        "cluster_support_count": 138,
+        "centerline_coords": [
+          [
+            20527515.0,
+            -387637.5
+          ],
+          [
+            20527515.0,
+            -384512.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-6398FD45",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            20527515.0,
+            -387750.0
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "109",
+          "return_handles": [
+            "109"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "10B",
+          "11A"
+        ],
+        "face_1_handle": "10B",
+        "face_2_handle": "11A",
+        "thickness_mm": 225.0,
+        "length_mm": 3125.0,
+        "aspect_ratio": 13.89,
+        "matched_band_id": "225_PRIMARY",
+        "cluster_support_count": 138,
+        "centerline_coords": [
+          [
+            20527515.0,
+            -387637.5
+          ],
+          [
+            20527515.0,
+            -384512.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-6398FD45",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            20527515.0,
+            -387750.0
+          ],
+          "face_1_return_handle": "109",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "109"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "10A",
+          "11C"
+        ],
+        "face_1_handle": "10A",
+        "face_2_handle": "11C",
+        "thickness_mm": 225.0,
+        "length_mm": 3125.0,
+        "aspect_ratio": 13.89,
+        "matched_band_id": "225_PRIMARY",
+        "cluster_support_count": 138,
+        "centerline_coords": [
+          [
+            20527515.0,
+            -387637.5
+          ],
+          [
+            20527515.0,
+            -384512.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-6398FD45",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            20527515.0,
+            -387750.0
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "109",
+          "return_handles": [
+            "109"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "10A",
+          "10B"
+        ],
+        "face_1_handle": "10A",
+        "face_2_handle": "10B",
+        "thickness_mm": 225.0,
+        "length_mm": 3125.0,
+        "aspect_ratio": 13.89,
+        "matched_band_id": "225_PRIMARY",
+        "cluster_support_count": 138,
+        "centerline_coords": [
+          [
+            20527515.0,
+            -387637.5
+          ],
+          [
+            20527515.0,
+            -384512.5
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-6398FD45",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            20527515.0,
+            -387750.0
+          ],
+          "face_1_return_handle": null,
+          "face_2_return_handle": "109",
+          "return_handles": [
+            "109"
+          ],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "status": "REJECTED_COMPETING_DUPLICATE_FACE",
+        "reason": "Duplicate or competing unassigned collinear face overlaps candidate span"
+      },
+      {
+        "primitive_handles": [
+          "11F",
+          "129"
+        ],
+        "face_1_handle": "11F",
+        "face_2_handle": "129",
+        "thickness_mm": 225.0,
+        "length_mm": 737.5,
+        "aspect_ratio": 3.28,
+        "matched_band_id": "225_PRIMARY",
+        "cluster_support_count": 138,
+        "centerline_coords": [
+          [
+            20526502.5,
+            -384400.0
+          ],
+          [
+            20525765.0,
+            -384400.0
+          ]
+        ],
+        "start_attachment_evidence": {
+          "matched_wall_id": null,
+          "junction_role": null,
+          "junction_type": null,
+          "extension_distance_mm": null,
+          "intersection_pt": null,
+          "face_1_return_handle": null,
+          "face_2_return_handle": null,
+          "return_handles": [],
+          "valid_returns": false
+        },
+        "end_attachment_evidence": {
+          "matched_wall_id": "WALL-WALL-GEOM-165EFD5B",
+          "junction_role": "START_ENDPOINT",
+          "junction_type": "CORNER_L",
+          "extension_distance_mm": 112.5,
+          "intersection_pt": [
+            20525652.5,
+            -384400.0
+          ],
+          "face_1_return_handle": "104",
+          "face_2_return_handle": null,
+          "return_handles": [
+            "104"
+          ],
+          "valid_returns": false
+        },
+        "status": "REJECTED_MISSING_SIDE_SPECIFIC_RETURNS",
+        "reason": "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)"
+      }
+    ],
+    "local_interior_rejection_counts": {
+      "Duplicate or competing unassigned collinear face overlaps candidate span": 4,
+      "Requires existing attachment and independent side-specific source returns on both faces at both ends (start_ok=False, end_ok=False)": 1
+    },
+    "endpoints_resolved_by_local_pier": [],
+    "endpoints_newly_unresolved_by_local_pier": [],
+    "remaining_unresolved_virtual_endpoints": [
+      {
+        "wall_id": "WALL-WALL-GEOM-B1C0A2E8",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-7A2ADD2C",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-7A2ADD2C",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B34E0A4E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-70733BA4",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-827543E8",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-827543E8",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-426A4014",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-426A4014",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-CF9F00F7",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-CF9F00F7",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-BBE37633",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C0432B66",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C7C0E5A8",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-42C81967",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-074F3CFD",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-074F3CFD",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-85DC4767",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-85DC4767",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2BEE5FB8",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2BEE5FB8",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F94DA166",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F94DA166",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-D683902F",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-D683902F",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-AA098096",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-AA098096",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F3AD826A",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F3AD826A",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5824FF67",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5824FF67",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-7B7BE9B5",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-7B7BE9B5",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B2C25587",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B2C25587",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-4DB8E6EC",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-4DB8E6EC",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-17D52CF2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-3797F7FD",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-002AC60D",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-002AC60D",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C5A1A218",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-31B339BA",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-31B339BA",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0FE9B1C5",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0698E3D2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-260A8B0E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-260A8B0E",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-357E35A2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-357E35A2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0BC08B09",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0BC08B09",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-05880D8D",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-05880D8D",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-5F7E30E9",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-08EE67A1",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F561A209",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DBD8287B",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-6398FD45",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-6398FD45",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8F0B4756",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-8F0B4756",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-AB8C3DDD",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-1516D15E",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-42265DD6",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2DD648BA",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-D8761520",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-EEB30ED2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-6B6440D3",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-09FC79A7",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-09FC79A7",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-377BAEBC",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-377BAEBC",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B897C92C",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-B897C92C",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-F55488CC",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-6320D184",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0BBD3FB0",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-68161AE0",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-73DAF65E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-73DAF65E",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-51E693B5",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C1CD5047",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-C1CD5047",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-A3ED55C9",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-A3ED55C9",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2BBE03A1",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-2BBE03A1",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-DBA4F97E",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-3DCEE0A2",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-3DCEE0A2",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0BB9BB18",
+        "endpoint": "START",
+        "endpoint_role": "START"
+      },
+      {
+        "wall_id": "WALL-WALL-GEOM-0BB9BB18",
+        "endpoint": "END",
+        "endpoint_role": "END"
+      }
+    ],
+    "two_flank_window_gap_shadow": {
+      "mode": "SHADOW_ONLY",
+      "creates_wall_or_graph_edge": false,
+      "single_host_associations_modified": false,
+      "tolerances": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 150.0,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 225.0mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 350.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 225.0mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*225.0mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*225.0mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "225_PRIMARY",
+        "default_wall_thickness_mm": 225.0
+      },
+      "accepted_annotations": [],
+      "rejected_annotations": [],
+      "summary": {
+        "evaluated_count": 0,
+        "accepted_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "preserved_opening_gaps_retained": [
+      {
+        "gap_id": "GAP-EXP-REVZONE-B1C91D36",
+        "associated_opening_id": null,
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-REVZONE-5AA4B189",
+        "associated_opening_id": null,
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-003",
+        "associated_opening_id": "OBJ-DOOR-GEOM-68E6D92E",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-004",
+        "associated_opening_id": "OBJ-DOOR-GEOM-8FC583F2",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-005",
+        "associated_opening_id": "OBJ-DOOR-GEOM-F9FB128E",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-006",
+        "associated_opening_id": "OBJ-DOOR-GEOM-8C3A4986",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-007",
+        "associated_opening_id": "OBJ-DOOR-GEOM-01B8B3C1",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-008",
+        "associated_opening_id": "OBJ-DOOR-GEOM-A1170F42",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-009",
+        "associated_opening_id": "OBJ-DOOR-GEOM-4B076DB4",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-010",
+        "associated_opening_id": "OBJ-DOOR-GEOM-A501534D",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-011",
+        "associated_opening_id": "OBJ-DOOR-GEOM-076784C2",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-012",
+        "associated_opening_id": "OBJ-DOOR-GEOM-7E0FF0B6",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-013",
+        "associated_opening_id": "OBJ-DOOR-GEOM-C742A61B",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-014",
+        "associated_opening_id": "OBJ-DOOR-GEOM-9A125212",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-015",
+        "associated_opening_id": "OBJ-DOOR-GEOM-42F973A0",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-016",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-F2371A8F",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-017",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-DEDFFA5F",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-018",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-37B9A689",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-019",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E9BB7AC3",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-020",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-30C81545",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-021",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-A7294099",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-022",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-71EA4883",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-023",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-B551C293",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-024",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-01CBCC90",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-025",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-26F26F7C",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-026",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-0C0B350A",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-027",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-8C469EE7",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-028",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-55DE6E94",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-029",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-0B85F3FB",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-030",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-6B98BD54",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-031",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E160CBE7",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-032",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-55AEFD9A",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-033",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-0CB69AF7",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-034",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-DF21EEA7",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-035",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-6F1C88EB",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-036",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-BFA02254",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-037",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-AF16C778",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-038",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E87C77AE",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-039",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-AD7B880E",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-040",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-C68F5E2B",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-041",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-1D07D297",
+        "gap_status": "REVIEW_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-042",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-8B2BF596",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-043",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-C0DA836B",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-044",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-276C810B",
+        "gap_status": "REJECTED_INVALID_GEOMETRY"
+      },
+      {
+        "gap_id": "GAP-EXP-045",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-A115ED81",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-046",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-6C51F132",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-047",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-E646856A",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-048",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-3531B032",
+        "gap_status": "AMBIGUOUS_GAP"
+      },
+      {
+        "gap_id": "GAP-EXP-049",
+        "associated_opening_id": "OBJ-WINDOW-GEOM-DBE3FAEC",
+        "gap_status": "AMBIGUOUS_GAP"
+      }
+    ],
+    "retained_provisional_gap_ids": [],
+    "aperture_interference_audit": {
+      "audit_metadata": {
+        "phase": "SHADOW_LOCAL_PIER_AND_WINDOW_GAP_EVAL",
+        "evaluation_type": "FULL_NETWORK_APERTURE_INTERFERENCE_AUDIT",
+        "timestamp": "2026-11-26T17:43:52.159015+00:00",
+        "source_filename": "holdout_plan_02.dxf",
+        "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+        "producing_command": "complete-wall-network",
+        "producing_artifact": "reports\\holdout_02_local_pier_and_window_gap_codex_verify\\benchmarks_drift_comparison.json",
+        "producing_artifact_sha256": null,
+        "schema_version": "1.0",
+        "completed_walls_evaluated": 65,
+        "openings_evaluated": 51,
+        "total_pairs_evaluated": 3315
+      },
+      "interaction_counts": {
+        "proper centerline crossing": 0,
+        "collinear aperture-interior overlap": 1,
+        "permitted endpoint contact at a jamb": 50,
+        "safe/no contact": 3264
+      },
+      "summary": {
+        "proper_centerline_crossings_count": 0,
+        "collinear_aperture_interior_overlaps_count": 1,
+        "permitted_endpoint_contacts_count": 50,
+        "safe_no_contact_count": 3264,
+        "newly_accepted_walls_crossings_count": 0,
+        "newly_accepted_walls_overlaps_count": 0,
+        "seed_walls_overlaps_count": 1,
+        "audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+        "audit_description": "All newly accepted walls exhibit zero centerline crossings and zero collinear overlaps with any opening aperture. Exactly 1 collinear overlap(s) exist in immutable seed wall(s), retained as an explicit review finding (not zero full-network interference).",
+        "newly_accepted_walls_interference_summary": {
+          "crossings_count": 0,
+          "overlaps_count": 0,
+          "status": "PASSED"
+        },
+        "seed_walls_interference_summary": {
+          "overlaps_count": 1,
+          "status": "REVIEW_FINDING_RETAINED"
+        }
+      },
+      "collinear_interior_overlaps": [
+        {
+          "wall_assembly_id": "WALL-WALL-GEOM-D683902F",
+          "is_newly_accepted": false,
+          "opening_id": "OBJ-WINDOW-GEOM-55DE6E94",
+          "overlap_length_mm": 12.0,
+          "angular_difference_deg": 0.0,
+          "disposition": "RETAINED_SEED_OVERLAP_REVIEW_FINDING"
+        }
+      ],
+      "centerline_crossings": []
+    },
+    "pre_completion_association_baseline": null,
+    "non_circular_opening_association_status_counts": {
+      "REJECTED_OPENING_REVIEW": 2,
+      "REJECTED_GEOMETRIC_MISMATCH": 12,
+      "PROVISIONAL_HOST": 11,
+      "AMBIGUOUS_HOST": 26
+    },
+    "accepted_host_walls_r2": [],
+    "accepted_interior_walls_r3": [],
+    "preserved_gaps": []
+  }
+}

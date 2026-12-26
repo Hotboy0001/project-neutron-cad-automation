@@ -1,0 +1,41 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "evaluation_type": "TOPOLOGY_QUALITY_READINESS_AUDIT",
+    "timestamp": "2026-10-25T17:22:43.183836+00:00",
+    "source_filename": "favour_ground_floor.dxf",
+    "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "producing_command": "audit-completion",
+    "producing_artifact": "reports\\favour_ground_floor_wall_network_completion.json",
+    "producing_artifact_sha256": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+    "schema_version": "1.0"
+  },
+  "topology_quality_assessment": {
+    "wall_count": 56,
+    "physical_connected_components_count": 56,
+    "virtual_connected_components_count": 40,
+    "unresolved_endpoint_count": 89,
+    "unresolved_endpoint_ratio": 0.7946,
+    "accepted_virtual_junctions_count": 16,
+    "rejected_virtual_junctions_count": 6378,
+    "ambiguous_virtual_junctions_count": 1,
+    "isolated_single_wall_components_count": 29,
+    "aperture_conflict_count": 1473,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_rationale": "Virtual topology reconstructed with 16 confirmed virtual junctions and 1 ambiguous competing junction hypotheses (2 nodes) requiring review. Review-required nodes are strictly excluded from confirmed connectivity."
+  },
+  "readiness_summary": {
+    "wall_count": 56,
+    "physical_components_count": 56,
+    "virtual_components_count": 40,
+    "component_reduction_pct": 28.6,
+    "unresolved_endpoint_count": 89,
+    "unresolved_endpoint_ratio": 0.7946,
+    "accepted_virtual_junctions_count": 16,
+    "rejected_virtual_junctions_count": 6378,
+    "ambiguous_virtual_junctions_count": 1,
+    "status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_for_downstream_synthesis": true,
+    "readiness_rationale": "Virtual topology reconstructed with 16 confirmed virtual junctions and 1 ambiguous competing junction hypotheses (2 nodes) requiring review. Review-required nodes are strictly excluded from confirmed connectivity."
+  }
+}

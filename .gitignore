@@ -1,0 +1,17 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Local Antigravity runtime logs are useful locally but are not project source.
+reports/*_engine.log
+reports/*_output.log
+reports/*_exit.txt
+reports/agy_*.log

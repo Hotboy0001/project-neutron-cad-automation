@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" width="1400" height="1000" style="background-color: #1a1a24; font-family: monospace;">
+<defs>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="3" result="blur" />
+    <feMerge>
+      <feMergeNode in="blur" />
+      <feMergeNode in="SourceGraphic" />
+    </feMerge>
+  </filter>
+</defs>
+<text x="50" y="35" fill="#f8fafc" font-size="20" font-weight="bold">CONFIRMED VIRTUAL JUNCTION TOPOLOGY</text>
+<text x="50" y="60" fill="#94a3b8" font-size="12">Green: Confirmed Virtual Nodes | Excludes Review-Required Nodes & Rejected Hypotheses</text>
+<path d="M 183.1 685.1 L 491.1 685.1" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 183.1 568.0 L 329.4 568.0" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1225.5 758.3 L 1225.5 804.1" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1086.0 568.7 L 1216.9 568.7" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 860.6 909.1 L 973.2 909.1" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 174.5 439.9 L 174.5 473.5" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1225.5 448.2 L 1225.5 479.7" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 174.5 93.8 L 174.5 159.0" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1225.5 93.8 L 1225.5 159.0" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1043.5 90.9 L 1216.9 90.9" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 183.1 90.9 L 337.7 90.9" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1225.5 864.9 L 1225.5 906.2" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 499.8 810.7 L 499.8 839.8" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1158.0 909.1 L 1216.9 909.1" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 174.5 570.9 L 174.5 611.5" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 1225.5 540.4 L 1225.5 565.8" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 174.5 658.5 L 174.5 682.3" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 385.3 842.7 L 491.1 842.7" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 499.8 688.0 L 499.8 717.1" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 499.8 442.3 L 499.8 300.6" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 183.1 309.8 L 491.1 309.8" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 730.8 357.6 L 730.8 647.4" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 691.3 252.2 L 491.1 252.2" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 700.0 93.8 L 700.0 319.7" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 739.5 360.5 L 1216.9 360.5" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 739.5 650.3 L 1216.9 650.3" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 891.5 278.8 L 1216.9 278.8" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 660.5 322.5 L 891.5 322.5" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<path d="M 931.0 571.5 L 931.0 647.4" stroke="#475569" stroke-width="4" stroke-linecap="round" />
+<circle cx="174.5" cy="685.1" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="499.8" cy="685.1" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="174.5" cy="568.0" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="1225.5" cy="568.7" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="174.5" cy="90.9" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="1225.5" cy="90.9" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="1225.5" cy="909.1" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="499.8" cy="842.7" r="6" fill="#22c55e" filter="url(#glow)" />
+<circle cx="730.8" cy="650.3" r="6" fill="#22c55e" filter="url(#glow)" />
+<polygon points="499.8,302.8 505.8,314.8 493.8,314.8" fill="#22c55e" filter="url(#glow)" />
+<polygon points="700.0,245.2 706.0,257.2 694.0,257.2" fill="#22c55e" filter="url(#glow)" />
+<polygon points="700.0,315.5 706.0,327.5 694.0,327.5" fill="#22c55e" filter="url(#glow)" />
+<polygon points="730.8,353.5 736.8,365.5 724.8,365.5" fill="#22c55e" filter="url(#glow)" />
+<polygon points="931.0,643.3 937.0,655.3 925.0,655.3" fill="#22c55e" filter="url(#glow)" />
+</svg>

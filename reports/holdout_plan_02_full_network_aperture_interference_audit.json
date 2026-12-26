@@ -1,0 +1,53 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "evaluation_type": "FULL_NETWORK_APERTURE_INTERFERENCE_AUDIT",
+    "timestamp": "2026-10-25T17:23:10.374710+00:00",
+    "source_filename": "holdout_plan_02.dxf",
+    "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "producing_command": "complete-wall-network",
+    "producing_artifact": "reports\\holdout_plan_02_wall_network_completion.json",
+    "producing_artifact_sha256": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "schema_version": "1.0",
+    "completed_walls_evaluated": 65,
+    "openings_evaluated": 51,
+    "total_pairs_evaluated": 3315
+  },
+  "interaction_counts": {
+    "proper centerline crossing": 0,
+    "collinear aperture-interior overlap": 1,
+    "permitted endpoint contact at a jamb": 50,
+    "safe/no contact": 3264
+  },
+  "summary": {
+    "proper_centerline_crossings_count": 0,
+    "collinear_aperture_interior_overlaps_count": 1,
+    "permitted_endpoint_contacts_count": 50,
+    "safe_no_contact_count": 3264,
+    "newly_accepted_walls_crossings_count": 0,
+    "newly_accepted_walls_overlaps_count": 0,
+    "seed_walls_overlaps_count": 1,
+    "audit_verdict": "PASSED_ZERO_NEW_WALL_INTERFERENCE",
+    "audit_description": "All newly accepted walls exhibit zero centerline crossings and zero collinear overlaps with any opening aperture. Exactly 1 collinear overlap(s) exist in immutable seed wall(s), retained as an explicit review finding (not zero full-network interference).",
+    "newly_accepted_walls_interference_summary": {
+      "crossings_count": 0,
+      "overlaps_count": 0,
+      "status": "PASSED"
+    },
+    "seed_walls_interference_summary": {
+      "overlaps_count": 1,
+      "status": "REVIEW_FINDING_RETAINED"
+    }
+  },
+  "collinear_interior_overlaps": [
+    {
+      "wall_assembly_id": "WALL-WALL-GEOM-D683902F",
+      "is_newly_accepted": false,
+      "opening_id": "OBJ-WINDOW-GEOM-55DE6E94",
+      "overlap_length_mm": 12.0,
+      "angular_difference_deg": 0.0,
+      "disposition": "RETAINED_SEED_OVERLAP_REVIEW_FINDING"
+    }
+  ],
+  "centerline_crossings": []
+}

@@ -1,0 +1,92 @@
+{
+  "filename": "holdout_plan_02.dxf",
+  "audit_timestamp": "2026-10-22T20:06:14.127816+00:00",
+  "dxf_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "audit_summary": {
+    "status": "PASSED",
+    "total_openings_evaluated": 51,
+    "doors_evaluated": 17,
+    "windows_evaluated": 34,
+    "confirmed_hosts": 0,
+    "provisional_hosts": 9,
+    "ambiguous_hosts": 26,
+    "unhosted_network_coverage": 1,
+    "rejected_opening_review": 2,
+    "rejected_geometric_mismatch": 13,
+    "unassigned_primitives_count": 16,
+    "accounting_status": "BALANCED"
+  },
+  "unassigned_primitives_provenance_audit": {
+    "unassigned_handles_count": 16,
+    "unassigned_handles": [
+      "1B5",
+      "1C2",
+      "1CD",
+      "1DA",
+      "1E6",
+      "1FE",
+      "214",
+      "22A",
+      "23F",
+      "256",
+      "266",
+      "277",
+      "288",
+      "299",
+      "2AC",
+      "2BE"
+    ],
+    "disjoint_from_assigned_openings": true,
+    "overlapping_opening_handles": [],
+    "disjoint_from_wall_network": true,
+    "overlapping_wall_handles": [],
+    "provenance_verified": true
+  },
+  "opening_dimensions_and_width_audit": {
+    "dynamic_width_distribution": {
+      "DOOR": {
+        "389.4mm": 2,
+        "824.2mm": 14,
+        "1953.0mm": 1
+      },
+      "WINDOW": {
+        "300.0mm": 33,
+        "312.0mm": 1
+      }
+    },
+    "door_widths": {
+      "389.4mm": 2,
+      "824.2mm": 14,
+      "1953.0mm": 1
+    },
+    "window_widths": {
+      "300.0mm": 33,
+      "312.0mm": 1
+    },
+    "distinct_window_widths_detected": true,
+    "window_300mm_count": 33,
+    "window_312mm_count": 1,
+    "window_312mm_opening_id": "OBJ-WINDOW-GEOM-55DE6E94",
+    "window_312mm_actual_width": 312.0,
+    "width_distribution_truthfulness_verified": true
+  },
+  "host_candidate_evidence_and_non_contradiction_audit": {
+    "selected_hosts_marked_rejected_count": 0,
+    "invalid_candidate_dispositions": [],
+    "score_margin_discrepancies_count": 0,
+    "margin_discrepancies": [],
+    "non_contradiction_verified": true
+  },
+  "confidence_separation_audit": {
+    "continuous_geometric_score_present": true,
+    "categorical_decision_confidence_present": true,
+    "opening_cluster_confidence_preserved": true,
+    "final_association_status_explicit": true,
+    "four_tier_confidence_separation_verified": true
+  },
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "schema_version": "1.0",
+  "producing_command": "associate-openings",
+  "production_timestamp": "2026-10-22T16:06:14.127816"
+}

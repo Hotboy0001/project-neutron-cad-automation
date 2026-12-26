@@ -1,0 +1,63 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3AR",
+    "timestamp_iso": "2026-10-25T18:00:00.000000+00:00",
+    "evaluation_type": "FROZEN_EVALUATION_INTEGRITY_AUDIT",
+    "target_drawing": "holdout_plan_03.dxf",
+    "target_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "authorized_source": "C:\\Users\\joema\\Documents\\favour plan 03.dxf"
+  },
+  "contamination_scan_results": {
+    "production_code_scanned_files_count": 38,
+    "test_code_scanned_files_count": 35,
+    "scanned_patterns": [
+      "holdout_plan_03",
+      "favour plan 03",
+      "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "624",
+      "443"
+    ],
+    "production_code_violations_found": 0,
+    "test_code_violations_found": 0,
+    "contamination_status": "CLEAN_ZERO_CONTAMINATION",
+    "audit_details": "Zero occurrences of Holdout-02 identifiers, file paths, hashes, or metric expectations exist in production or executable test code. Test 14 was replaced with a generic fixture-based policy test using temporary files."
+  },
+  "production_engine_freeze": {
+    "total_production_source_files": 38,
+    "modified_production_files_during_e3a": 0,
+    "modified_production_files_during_e3ar": 0,
+    "freeze_status": "FROZEN_ZERO_PRODUCTION_DRIFT",
+    "production_engine_snapshot_file": "reports/holdout_plan_03_engine_snapshot_pre_evaluation.json"
+  },
+  "test_suite_results": {
+    "focused_test_file": "tests/test_endpoint_incidence_and_wall_segmentation.py",
+    "focused_tests_passed": 17,
+    "focused_tests_failed": 0,
+    "complete_suite_total_tests": 334,
+    "complete_suite_passed": 334,
+    "complete_suite_failed": 0,
+    "pass_rate_percentage": 100.0
+  },
+  "drawing_hashes": {
+    "authorized_source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "canonical_input_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "holdout_01_baseline_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "regression_baseline_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "byte_identity_verified": true
+  },
+  "preflight_decision_invariance": {
+    "capability_classification": "SUPPORTED_WITH_LIMITATIONS",
+    "safe_stop_triggered": false,
+    "can_proceed_to_synthesis": true,
+    "consistency_checks_passed": 35,
+    "entity_accounting_balanced": true,
+    "total_document_entities": 624,
+    "model_space_entities": 443,
+    "linear_primitives": 396
+  },
+  "final_e3a_validity": {
+    "evaluation_validity": "VALID_FROZEN_EVALUATION",
+    "eligible_for_frozen_discovery": true,
+    "embargo_compliance": "STRICT_SEAL_PRESERVED"
+  }
+}

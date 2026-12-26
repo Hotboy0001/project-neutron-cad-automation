@@ -1,0 +1,2359 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "schema_version": "1.0.0",
+    "audit_type": "ENDPOINT_INCIDENCE_ACCOUNTING"
+  },
+  "summary": {
+    "total_wall_count": 29,
+    "total_physical_endpoints_count": 58,
+    "resolved_endpoints_count": 23,
+    "unresolved_endpoints_count": 35,
+    "unresolved_endpoint_ratio": 0.6034,
+    "physical_nodes_count": 58,
+    "accepted_virtual_nodes_count": 14,
+    "confirmed_corners_count": 9,
+    "confirmed_t_junctions_count": 5,
+    "confirmed_cross_junctions_count": 0,
+    "connected_components_count": 15,
+    "audit_verdict": "PASSED_ENDPOINT_INCIDENCE_VERIFICATION"
+  },
+  "calibration_tolerances_applied": {
+    "endpoint_snap_tolerance_mm": {
+      "value": 15.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "clamp(15.0, 25.0, round(0.08 * eff_t, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 15.0,
+      "max_safety_bound": 25.0,
+      "safety_bound_justification": "Restricts physical snapping to genuine drafting noise; prevents merging adjacent distinct wall assemblies.",
+      "tolerance_scope": "TOPOLOGY_INFERENCE"
+    },
+    "virtual_junction_max_extension_mm": {
+      "value": 120.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "max(120.0, round(0.75 * eff_t + 25.0, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 120.0,
+      "max_safety_bound": 350.0,
+      "safety_bound_justification": "Permits wall centerlines stopping at interior wall faces to span across the host wall body to its opposing centerline.",
+      "tolerance_scope": "TOPOLOGY_INFERENCE"
+    },
+    "candidate_junction_evidence_tol_mm": {
+      "value": 200.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "max(200.0, round(1.10 * eff_t + 2.5, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 200.0,
+      "max_safety_bound": 450.0,
+      "safety_bound_justification": "Bounding search radius for candidate wall pairs before geometric orientation and intersection testing.",
+      "tolerance_scope": "TOPOLOGY_INFERENCE"
+    },
+    "virtual_junction_drafting_margin_mm": {
+      "value": 20.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "clamp(20.0, 50.0, round(0.15 * eff_t + 2.0, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 20.0,
+      "max_safety_bound": 50.0,
+      "safety_bound_justification": "Allows drafting tolerance margin beyond ideal geometric half-thickness for rough CAD linework.",
+      "tolerance_scope": "TOPOLOGY_INFERENCE"
+    },
+    "virtual_junction_cluster_radius_mm": {
+      "value": 25.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "clamp(25.0, 40.0, round(0.15 * eff_t + 2.0, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 25.0,
+      "max_safety_bound": 40.0,
+      "safety_bound_justification": "Spatial clustering threshold for grouping coincident or near-coincident virtual junction intersection points.",
+      "tolerance_scope": "TOPOLOGY_INFERENCE"
+    },
+    "virtual_junction_forward_direction_allowance_mm": {
+      "value": 10.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "clamp(10.0, 25.0, round(0.07 * eff_t, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 10.0,
+      "max_safety_bound": 25.0,
+      "safety_bound_justification": "Allows slight negative projection (pointing backwards) to accommodate endpoint overshoots in drafting.",
+      "tolerance_scope": "TOPOLOGY_INFERENCE"
+    },
+    "virtual_junction_aperture_clearance_mm": {
+      "value": 3.0,
+      "normalized_unit": "mm",
+      "derivation_formula": "clamp(3.0, 10.0, round(0.025 * eff_t, 1))",
+      "calibration_source": "PRIMARY_WALL_THICKNESS_DISCOVERY",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "min_safety_bound": 3.0,
+      "max_safety_bound": 10.0,
+      "safety_bound_justification": "Minimum buffer distance around protected apertures to prevent virtual junction rays from clipping opening volumes.",
+      "tolerance_scope": "AUDITING"
+    }
+  },
+  "unresolved_endpoint_identities": [
+    {
+      "wall_id": "WALL-WALL-GEOM-E6C6E471",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-2E745B7D",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-2E745B7D",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-FBF175A4",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-91D75C47",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-91D75C47",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-91D0A883",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-91D0A883",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-F923B338",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-F923B338",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-123E3377",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-23602D5F",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-EF5B561F",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-423565B4",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-FA351FBF",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-732AF5C2",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-E559F80D",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-72889112",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-BBE37633",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-4181C0FB",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-C20F0932",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-C20F0932",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-865BFF69",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-7C4A8F80",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-DE475995",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-6CABDE16",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-BE28653A",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-68DE941F",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-68DE941F",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-782B091C",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-782B091C",
+      "endpoint": "END",
+      "endpoint_role": "END"
+    },
+    {
+      "wall_id": "WALL-WALL-GEOM-6049A2A4",
+      "endpoint": "START",
+      "endpoint_role": "START"
+    }
+  ],
+  "node_attachment_ledger": [
+    {
+      "node_id": "PHYS-NODE-001",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542892.0,
+        -390811.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E3266430",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -390811.25
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-002",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544892.0,
+        -390811.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E3266430",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -390811.25
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-003",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542892.0,
+        -388498.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E6C6E471",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -388498.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-004",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20543842.0,
+        -388498.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E6C6E471",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20543842.0,
+            -388498.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-005",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -392257.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -392257.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-006",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -393162.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-2E745B7D",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -393162.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-007",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20548754.5,
+        -388510.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-FBF175A4",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20548754.5,
+            -388510.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-008",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549604.5,
+        -388510.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-FBF175A4",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -388510.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-009",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20547291.0,
+        -395235.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-91D75C47",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20547291.0,
+            -395235.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-010",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20548022.0,
+        -395235.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-91D75C47",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20548022.0,
+            -395235.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-011",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -385967.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-91D0A883",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -385967.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-012",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -386630.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-91D0A883",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -386630.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-013",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -386130.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-F923B338",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -386130.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-014",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -386753.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-F923B338",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -386753.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-015",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -379129.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-123E3377",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -379129.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-016",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -380418.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-123E3377",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -380418.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-017",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -379129.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -379129.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-018",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -380418.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -380418.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-019",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20548479.0,
+        -379073.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-23602D5F",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20548479.0,
+            -379073.25
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-020",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549604.5,
+        -379073.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-23602D5F",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -379073.25
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-021",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542892.0,
+        -379073.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -379073.25
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-022",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20543895.5,
+        -379073.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20543895.5,
+            -379073.25
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-023",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -394362.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -394362.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-024",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -395179.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -395179.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-025",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -393292.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-423565B4",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -393292.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-026",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -393867.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-423565B4",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -393867.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-027",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549222.0,
+        -395235.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-FA351FBF",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549222.0,
+            -395235.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-028",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549604.5,
+        -395235.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-FA351FBF",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -395235.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-029",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -388555.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-732AF5C2",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -388555.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-030",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -389358.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-732AF5C2",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -389358.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-031",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -387953.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E559F80D",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -387953.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-032",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -388454.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E559F80D",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -388454.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-033",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -390285.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-72889112",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -390285.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-034",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -390755.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-72889112",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -390755.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-035",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544204.5,
+        -393923.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-BBE37633",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20544204.5,
+            -393923.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-036",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544892.0,
+        -393923.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-BBE37633",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -393923.75
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-037",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -390867.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-4181C0FB",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -390867.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-038",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -391443.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-4181C0FB",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -391443.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-039",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -386015.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-C20F0932",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -386015.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-040",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -383216.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-C20F0932",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -383216.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-041",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542892.0,
+        -383397.8
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-865BFF69",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -383397.8
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-042",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544892.0,
+        -383397.8
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-865BFF69",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -383397.8
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-043",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546448.2,
+        -384342.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-7C4A8F80",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546448.2,
+            -384342.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-044",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546448.2,
+        -390067.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-7C4A8F80",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20546448.2,
+            -390067.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-045",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546192.0,
+        -382260.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546192.0,
+            -382260.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-046",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544892.0,
+        -382260.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -382260.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-047",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546248.2,
+        -379129.5
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-DE475995",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546248.2,
+            -379129.5
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-048",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546248.2,
+        -383592.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-DE475995",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20546248.2,
+            -383592.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-049",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546504.5,
+        -384398.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6CABDE16",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546504.5,
+            -384398.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-050",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549604.5,
+        -384398.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6CABDE16",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -384398.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-051",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546504.5,
+        -390123.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-BE28653A",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546504.5,
+            -390123.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-052",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549604.5,
+        -390123.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-BE28653A",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -390123.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-053",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20547492.0,
+        -382785.8
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-68DE941F",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20547492.0,
+            -382785.8
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-054",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549604.5,
+        -382785.8
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-68DE941F",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -382785.8
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-055",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20545992.0,
+        -383648.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-782B091C",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20545992.0,
+            -383648.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-056",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20547492.0,
+        -383648.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-782B091C",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20547492.0,
+            -383648.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-057",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20547748.2,
+        -388567.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6049A2A4",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20547748.2,
+            -388567.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "PHYS-NODE-058",
+      "junction_type": "UNRESOLVED_ENDPOINT",
+      "physical_status": "PHYSICAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20547748.2,
+        -390067.0
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6049A2A4",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20547748.2,
+            -390067.0
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "degree": 1,
+            "physical_snap_tolerance_mm": 15.0
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-001",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -390811.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-72889112",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -390755.0
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0032",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E3266430",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -390811.25
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0032",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-002",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -390811.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-4181C0FB",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -390867.5
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0091",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E3266430",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -390811.25
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0091",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-003",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -388498.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-732AF5C2",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -388555.0
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0137",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E6C6E471",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -388498.75
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0137",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-004",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -388510.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E559F80D",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -388454.5
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0398",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-FBF175A4",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -388510.75
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0398",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-005",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20542835.75,
+        -379073.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-123E3377",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542835.75,
+            -379129.5
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0705",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-EF5B561F",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20542892.0,
+            -379073.25
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0705",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-006",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -379073.25
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-23602D5F",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -379073.25
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0786",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-C4BFABDA",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -379129.5
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-0786",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-007",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20549660.75,
+        -395235.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-39E5BDC6",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549660.75,
+            -395179.5
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-1050",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-FA351FBF",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20549604.5,
+            -395235.75
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-1050",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-008",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -393923.75
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-423565B4",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544948.25,
+            -393867.5
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-1122",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-BBE37633",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -393923.75
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-1122",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-009",
+      "junction_type": "CORNER_L",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546448.2,
+        -390123.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-7C4A8F80",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20546448.2,
+            -390067.0
+          ],
+          "endpoint_extension_distance_mm": 56.2,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-1533",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-BE28653A",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546504.5,
+            -390123.2
+          ],
+          "endpoint_extension_distance_mm": 56.3,
+          "evidence": {
+            "hypothesis_id": "HYP-EE-1533",
+            "pairing_type": "ENDPOINT_ENDPOINT"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-010",
+      "junction_type": "T_JUNCTION",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20544948.25,
+        -383397.8
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-865BFF69",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20544892.0,
+            -383397.8
+          ],
+          "endpoint_extension_distance_mm": 56.25,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2792",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "STEM"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-C20F0932",
+          "attachment_role": "SEGMENT_INTERIOR",
+          "endpoint_coordinate": [
+            20544948.25,
+            -383397.8
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2792",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "THROUGH"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-011",
+      "junction_type": "T_JUNCTION",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546248.2,
+        -382260.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-8D3F41E6",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546192.0,
+            -382260.2
+          ],
+          "endpoint_extension_distance_mm": 56.2,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2879",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "STEM"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-DE475995",
+          "attachment_role": "SEGMENT_INTERIOR",
+          "endpoint_coordinate": [
+            20546248.2,
+            -382260.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2879",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "THROUGH"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-012",
+      "junction_type": "T_JUNCTION",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546248.2,
+        -383648.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-782B091C",
+          "attachment_role": "SEGMENT_INTERIOR",
+          "endpoint_coordinate": [
+            20546248.2,
+            -383648.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2967",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "THROUGH"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-DE475995",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20546248.2,
+            -383592.0
+          ],
+          "endpoint_extension_distance_mm": 56.2,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2967",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "STEM"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-013",
+      "junction_type": "T_JUNCTION",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20546448.2,
+        -384398.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6CABDE16",
+          "attachment_role": "START_ENDPOINT",
+          "endpoint_coordinate": [
+            20546504.5,
+            -384398.2
+          ],
+          "endpoint_extension_distance_mm": 56.3,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2990",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "STEM"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-7C4A8F80",
+          "attachment_role": "SEGMENT_INTERIOR",
+          "endpoint_coordinate": [
+            20546448.2,
+            -384398.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-2990",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "THROUGH"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    },
+    {
+      "node_id": "VJ-NODE-014",
+      "junction_type": "T_JUNCTION",
+      "physical_status": "VIRTUAL",
+      "confidence_status": "CONFIRMED",
+      "coordinate": [
+        20547748.2,
+        -390123.2
+      ],
+      "attachment_records": [
+        {
+          "wall_id": "WALL-WALL-GEOM-6049A2A4",
+          "attachment_role": "END_ENDPOINT",
+          "endpoint_coordinate": [
+            20547748.2,
+            -390067.0
+          ],
+          "endpoint_extension_distance_mm": 56.2,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-3246",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "STEM"
+          },
+          "confidence": "CONFIRMED"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-BE28653A",
+          "attachment_role": "SEGMENT_INTERIOR",
+          "endpoint_coordinate": [
+            20547748.2,
+            -390123.2
+          ],
+          "endpoint_extension_distance_mm": 0.0,
+          "evidence": {
+            "hypothesis_id": "HYP-ES-3246",
+            "pairing_type": "ENDPOINT_SEGMENT",
+            "role": "THROUGH"
+          },
+          "confidence": "CONFIRMED"
+        }
+      ]
+    }
+  ]
+}

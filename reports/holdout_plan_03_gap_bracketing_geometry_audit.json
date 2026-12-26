@@ -1,0 +1,1047 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3D2 / E3D2R2",
+    "evaluation_type": "GENERIC_GAP_BRACKETING_GEOMETRY_AUDIT",
+    "timestamp": "2026-11-25T18:25:10.027949+00:00",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_command": "complete-wall-network",
+    "producing_artifact": "reports/holdout_plan_03_wall_network_completion.json",
+    "producing_artifact_sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "schema_version": "1.0",
+    "total_gap_records_audited": 26
+  },
+  "summary": {
+    "gap_status_counts": {
+      "REVIEW_GAP": 13,
+      "REJECTED_INVALID_GEOMETRY": 10,
+      "AMBIGUOUS_GAP": 1,
+      "PROVISIONAL_GAP": 2
+    },
+    "accepted_gaps_count": 2,
+    "ambiguous_gaps_count": 1,
+    "review_gaps_count": 13,
+    "rejected_geometry_gaps_count": 10,
+    "recomputed_bracketing_passed_count": 3,
+    "discrepancies_detected_count": 0,
+    "audit_verdict": "PASSED_ZERO_DISCREPANCIES"
+  },
+  "calibrated_tolerances": {
+    "angular_tolerance_deg": 15.0,
+    "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+    "host_corridor_tolerance_mm": 75.6,
+    "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+    "max_flank_endpoint_distance_mm": 200.0,
+    "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+    "aperture_interior_overlap_tolerance_mm": 5.0,
+    "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+    "min_usable_flank_length_mm": 25.0,
+    "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+    "unit_scale_used": 1.0,
+    "detected_unit": "millimetres",
+    "wall_thickness_band_used": "113_PRIMARY",
+    "default_wall_thickness_mm": 113.4
+  },
+  "per_gap_audit_records": [
+    {
+      "gap_id": "GAP-EXP-REVZONE-E6A278AC",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": true,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-5DD0CD64",
+        "OBJ-DOOR-GEOM-6264E427"
+      ],
+      "recomputed_flanks": null,
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "QUARANTINED_MULTI_CANDIDATE_ZONE",
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-REVZONE-0257BACA",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": true,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-B286295C",
+        "OBJ-DOOR-GEOM-D0EB6D75"
+      ],
+      "recomputed_flanks": null,
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "QUARANTINED_MULTI_CANDIDATE_ZONE",
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-003",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-69B6B179"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-004",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-9D7CB3FA"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-005",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-CF82FF57"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-006",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-A5A1281C"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-007",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-216C7A8A"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 30.1
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-008",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-3301C152"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 19.6
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-009",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-EFDD232D"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 824.2
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-010",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-DOOR-GEOM-27DC1DCA"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-011",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-EC862C6C"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-012",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-B87BE43E"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-013",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-4FA42B65"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-732AF5C2",
+        "after_flank": null,
+        "before_gap_distance_mm": 4.0,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 4.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-014",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-A0C09B7C"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-91D0A883",
+        "after_flank": null,
+        "before_gap_distance_mm": 4.0,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 4.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-015",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-8C98AF93"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-016",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-10D7B59F"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-123E3377",
+        "after_flank": null,
+        "before_gap_distance_mm": 4.0,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 4.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-017",
+      "gap_status": "AMBIGUOUS_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-581C2A07"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-91D75C47",
+        "after_flank": "WALL-WALL-GEOM-FA351FBF",
+        "before_gap_distance_mm": 0.0,
+        "after_gap_distance_mm": 0.0,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": true,
+      "recomputed_distinct_flanks": true,
+      "recomputed_bracketing_predicate_passed": true,
+      "serialized_evidence_continues_both_sides": true,
+      "serialized_distinct_flanks": true,
+      "serialized_bracketing_predicate_passed": true,
+      "audit_verdict": "VERIFIED_GENUINE_BRACKETING",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-018",
+      "gap_status": "PROVISIONAL_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-B29710D2"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-2E745B7D",
+        "after_flank": "WALL-WALL-GEOM-39E5BDC6",
+        "before_gap_distance_mm": 4.0,
+        "after_gap_distance_mm": 0.0,
+        "max_interior_overlap_seen_mm": 4.0
+      },
+      "recomputed_evidence_continues_both_sides": true,
+      "recomputed_distinct_flanks": true,
+      "recomputed_bracketing_predicate_passed": true,
+      "serialized_evidence_continues_both_sides": true,
+      "serialized_distinct_flanks": true,
+      "serialized_bracketing_predicate_passed": true,
+      "audit_verdict": "VERIFIED_GENUINE_BRACKETING",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-019",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-F5C2DE6F"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": "WALL-WALL-GEOM-2E745B7D",
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": 0.0,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-020",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-61774476"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-021",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-05E20792"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": "WALL-WALL-GEOM-F923B338",
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": 0.0,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-022",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-851A3F7D"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-C4BFABDA",
+        "after_flank": null,
+        "before_gap_distance_mm": 4.0,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 4.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-023",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-AFE6CD09"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-EF5B561F",
+        "after_flank": null,
+        "before_gap_distance_mm": 0.0,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-024",
+      "gap_status": "REVIEW_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-7952E1A3"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": "WALL-WALL-GEOM-23602D5F",
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": 0.0,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-025",
+      "gap_status": "PROVISIONAL_GAP",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-E9B1A295"
+      ],
+      "recomputed_flanks": {
+        "before_flank": "WALL-WALL-GEOM-F923B338",
+        "after_flank": "WALL-WALL-GEOM-E559F80D",
+        "before_gap_distance_mm": 4.0,
+        "after_gap_distance_mm": 0.0,
+        "max_interior_overlap_seen_mm": 4.0
+      },
+      "recomputed_evidence_continues_both_sides": true,
+      "recomputed_distinct_flanks": true,
+      "recomputed_bracketing_predicate_passed": true,
+      "serialized_evidence_continues_both_sides": true,
+      "serialized_distinct_flanks": true,
+      "serialized_bracketing_predicate_passed": true,
+      "audit_verdict": "VERIFIED_GENUINE_BRACKETING",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    },
+    {
+      "gap_id": "GAP-EXP-026",
+      "gap_status": "REJECTED_INVALID_GEOMETRY",
+      "is_quarantined": false,
+      "associated_opening_ids": [
+        "OBJ-WINDOW-GEOM-709122E9"
+      ],
+      "recomputed_flanks": {
+        "before_flank": null,
+        "after_flank": null,
+        "before_gap_distance_mm": null,
+        "after_gap_distance_mm": null,
+        "max_interior_overlap_seen_mm": 0.0
+      },
+      "recomputed_evidence_continues_both_sides": false,
+      "recomputed_distinct_flanks": false,
+      "recomputed_bracketing_predicate_passed": false,
+      "serialized_evidence_continues_both_sides": false,
+      "serialized_distinct_flanks": false,
+      "serialized_bracketing_predicate_passed": false,
+      "audit_verdict": "VERIFIED_NON_BRACKETED",
+      "discrepancy_reasons": [],
+      "tolerances_applied": {
+        "angular_tolerance_deg": 15.0,
+        "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+        "host_corridor_tolerance_mm": 75.6,
+        "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+        "max_flank_endpoint_distance_mm": 200.0,
+        "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+        "aperture_interior_overlap_tolerance_mm": 5.0,
+        "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+        "min_usable_flank_length_mm": 25.0,
+        "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+        "unit_scale_used": 1.0,
+        "detected_unit": "millimetres",
+        "wall_thickness_band_used": "113_PRIMARY",
+        "default_wall_thickness_mm": 113.4
+      }
+    }
+  ]
+}

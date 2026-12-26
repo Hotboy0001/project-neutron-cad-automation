@@ -1,0 +1,2957 @@
+{
+  "filename": "favour_ground_floor.dxf",
+  "total_openings_evaluated": 46,
+  "doors_evaluated": 15,
+  "windows_evaluated": 31,
+  "confirmed_hosts": 0,
+  "provisional_hosts": 5,
+  "ambiguous_hosts": 13,
+  "unhosted_network_coverage": 23,
+  "rejected_opening_review": 1,
+  "rejected_geometric_mismatch": 4,
+  "status_counts": {
+    "REJECTED_OPENING_REVIEW": 1,
+    "REJECTED_GEOMETRIC_MISMATCH": 4,
+    "UNHOSTED_NETWORK_COVERAGE": 23,
+    "PROVISIONAL_HOST": 5,
+    "AMBIGUOUS_HOST": 13
+  },
+  "door_status_counts": {
+    "REJECTED_OPENING_REVIEW": 1,
+    "REJECTED_GEOMETRIC_MISMATCH": 1,
+    "UNHOSTED_NETWORK_COVERAGE": 7,
+    "PROVISIONAL_HOST": 4,
+    "AMBIGUOUS_HOST": 2
+  },
+  "window_status_counts": {
+    "UNHOSTED_NETWORK_COVERAGE": 16,
+    "REJECTED_GEOMETRIC_MISMATCH": 3,
+    "AMBIGUOUS_HOST": 11,
+    "PROVISIONAL_HOST": 1
+  },
+  "provisional_gaps_summary": {
+    "total_gaps": 1,
+    "matched_doors": 0,
+    "matched_windows": 0,
+    "ambiguous_openings": 1,
+    "unmatched_gaps": 0
+  },
+  "openings_with_multiple_competitive_walls": 13,
+  "openings_with_close_score_margin": 8,
+  "host_wall_confidence_distribution": {
+    "HIGH": 3,
+    "HIGH_AMBIGUOUS": 1,
+    "MEDIUM": 1
+  },
+  "accounting": {
+    "source_opening_primitive_total": 458,
+    "door_candidate_primitive_total": 237,
+    "window_candidate_primitive_total": 221,
+    "assembly_assigned_primitive_total": 444,
+    "unassigned_opening_primitive_total": 14,
+    "membership_conflict_total": 0,
+    "accounting_difference": 0,
+    "accounting_status": "BALANCED",
+    "wall_primitive_total": 56,
+    "primitives_consumed_or_altered": 0,
+    "wall_topology_altered": false
+  },
+  "associations": [
+    {
+      "id": "ASSOC-DOOR-61F78904",
+      "opening_id": "OBJ-DOOR-GEOM-65C8CDC3",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "172",
+        "176",
+        "178",
+        "180",
+        "184",
+        "187",
+        "189"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.5,
+      "confidence_band": "REVIEW",
+      "association_status": "REJECTED_OPENING_REVIEW",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5313134.5,
+          -7403318.2
+        ],
+        "width_mm": 389.4,
+        "frame_depth_mm": 225.0
+      },
+      "uncertainty_reasons": [
+        "Opening is in REVIEW confidence band; quarantined from host wall confirmation",
+        "Unresolved cross-assembly collision with OBJ-DOOR-GEOM-AC1378A2"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {
+        "quarantined": true
+      }
+    },
+    {
+      "id": "ASSOC-DOOR-54867180",
+      "opening_id": "OBJ-DOOR-GEOM-AC1378A2",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "183",
+        "177",
+        "17A",
+        "17B",
+        "17C",
+        "17D",
+        "17E",
+        "17F",
+        "181",
+        "182",
+        "185",
+        "188",
+        "18A"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5312569.5,
+          -7403162.8
+        ],
+        "nearest_wall_id": "WALL-WALL-GEOM-E6997F7E",
+        "distance_to_centerline_mm": 283.0,
+        "axis_alignment_deg": 5.8
+      },
+      "uncertainty_reasons": [
+        "Wall WALL-WALL-GEOM-E6997F7E nearby but rejected: Normal distance outside wall corridor (283.0mm > corridor)"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E6997F7E",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 283.0,
+          "longitudinal_offset_mm": 1053.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 5.8,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 170.5,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.519,
+          "rejection_reason": "Normal distance outside wall corridor (283.0mm > corridor)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-FC2F6C0B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 392.0,
+          "longitudinal_offset_mm": 822.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 5.8,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 279.5,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.443,
+          "rejection_reason": "Normal distance outside wall corridor (392.0mm > corridor)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-03FD3BF0",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 392.0,
+          "longitudinal_offset_mm": 378.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 5.8,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 279.5,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.536,
+          "rejection_reason": "Normal distance outside wall corridor (392.0mm > corridor)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-15111B69",
+          "wall_thickness_mm": 224.5,
+          "wall_confidence": 0.9662999999999998,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 828.2,
+          "longitudinal_offset_mm": 504.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 5.8,
+          "thickness_diff_mm": 0.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 716.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.407,
+          "rejection_reason": "Normal distance outside wall corridor (828.2mm > corridor)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-8228F9BD",
+      "opening_id": "OBJ-DOOR-GEOM-D340AE78",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "196",
+        "18B",
+        "18D",
+        "18E",
+        "18F",
+        "190",
+        "191",
+        "192",
+        "193",
+        "194",
+        "195",
+        "197",
+        "198",
+        "199",
+        "19A"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5306583.5,
+          -7394301.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-14120F15",
+      "opening_id": "OBJ-DOOR-GEOM-EDE8B7D5",
+      "opening_type": "DOOR",
+      "host_wall_id": "WALL-WALL-GEOM-EE9D692B",
+      "opening_primitive_handles": [
+        "1A6",
+        "19B",
+        "19D",
+        "19E",
+        "19F",
+        "1A0",
+        "1A1",
+        "1A2",
+        "1A3",
+        "1A4",
+        "1A5",
+        "1A7",
+        "1A8",
+        "1A9",
+        "1EC"
+      ],
+      "wall_primitive_handles": [
+        "B2",
+        "B5"
+      ],
+      "association_confidence": 0.8,
+      "confidence_band": "MEDIUM",
+      "association_status": "PROVISIONAL_HOST",
+      "opening_gap_classification": "HOSTED_WITHOUT_GAP",
+      "geometric_evidence": {
+        "distance_to_centerline_mm": 47.5,
+        "axis_alignment_deg": 9.1,
+        "thickness_diff_mm": 0.0,
+        "longitudinal_position": "AFTER_END",
+        "longitudinal_offset_mm": 443.0
+      },
+      "uncertainty_reasons": [
+        "Opening aperture projects outside reconstructed wall span (443.0mm after_end)",
+        "Wall network segment terminates before opening center"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-EE9D692B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9288909090909091,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 47.5,
+          "longitudinal_offset_mm": 443.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 9.1,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.732,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": [
+        [
+          5314444.5,
+          -7399177.5
+        ],
+        [
+          5314894.5,
+          -7398832.5
+        ]
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-2577520E",
+      "opening_id": "OBJ-DOOR-GEOM-10DE9AA8",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "1B6",
+        "1AA",
+        "1AB",
+        "1AD",
+        "1AE",
+        "1AF",
+        "1B0",
+        "1B1",
+        "1B2",
+        "1B3",
+        "1B4",
+        "1B5",
+        "1B7",
+        "1B8",
+        "1B9",
+        "1BA"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5306558.5,
+          -7397991.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-123DF0C4",
+      "opening_id": "OBJ-DOOR-GEOM-7C51C2C9",
+      "opening_type": "DOOR",
+      "host_wall_id": "WALL-WALL-GEOM-68DE941F",
+      "opening_primitive_handles": [
+        "1C6",
+        "1C7",
+        "1BB",
+        "1BD",
+        "1BE",
+        "1BF",
+        "1C0",
+        "1C1",
+        "1C2",
+        "1C3",
+        "1C4",
+        "1C5",
+        "1C8",
+        "1C9",
+        "1CA",
+        "1CB"
+      ],
+      "wall_primitive_handles": [
+        "8B",
+        "8E"
+      ],
+      "association_confidence": 0.8,
+      "confidence_band": "MEDIUM",
+      "association_status": "PROVISIONAL_HOST",
+      "opening_gap_classification": "HOSTED_WITHOUT_GAP",
+      "geometric_evidence": {
+        "distance_to_centerline_mm": 47.5,
+        "axis_alignment_deg": 11.1,
+        "thickness_diff_mm": 0.0,
+        "longitudinal_position": "AFTER_END",
+        "longitudinal_offset_mm": 382.0
+      },
+      "uncertainty_reasons": [
+        "Opening aperture projects outside reconstructed wall span (382.0mm after_end)",
+        "Wall network segment terminates before opening center"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-68DE941F",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 47.5,
+          "longitudinal_offset_mm": 382.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 11.1,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.746,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": [
+        [
+          5305269.5,
+          -7394991.5
+        ],
+        [
+          5304894.5,
+          -7394646.5
+        ]
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-4DB5F2E4",
+      "opening_id": "OBJ-DOOR-GEOM-7FEC7C67",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "1D7",
+        "1D8",
+        "1CC",
+        "1CD",
+        "1CF",
+        "1D0",
+        "1D1",
+        "1D2",
+        "1D3",
+        "1D4",
+        "1D5",
+        "1D6",
+        "1D9",
+        "1DA",
+        "1DB",
+        "1DC"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5305269.5,
+          -7397301.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-F4C8AA0C",
+      "opening_id": "OBJ-DOOR-GEOM-1BC638AA",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "1E7",
+        "1DE",
+        "1DF",
+        "1E0",
+        "1E1",
+        "1E2",
+        "1E3",
+        "1E4",
+        "1E5",
+        "1E6",
+        "1E8",
+        "1E9",
+        "1EA",
+        "1EB"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5314007.0,
+          -7391387.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-E008B09A",
+      "opening_id": "OBJ-DOOR-GEOM-585D1A1B",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "1F7",
+        "1F8",
+        "1ED",
+        "1EF",
+        "1F0",
+        "1F1",
+        "1F2",
+        "1F3",
+        "1F4",
+        "1F5",
+        "1F6",
+        "1F9",
+        "1FA",
+        "1FB",
+        "21E",
+        "21F"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5316369.5,
+          -7393392.8
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-D3F747BD",
+        "competing_score_1": 0.749,
+        "competing_wall_2": "WALL-WALL-GEOM-840F06A1",
+        "competing_score_2": 0.662
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-D3F747BD (score 0.75) and WALL-WALL-GEOM-840F06A1 (score 0.66)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-D3F747BD",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 42.2,
+          "longitudinal_offset_mm": 382.2,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 11.1,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.749,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-840F06A1",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9416749999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 42.2,
+          "longitudinal_offset_mm": 592.8,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 11.1,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.662,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-4086022D",
+      "opening_id": "OBJ-DOOR-GEOM-EBA42D44",
+      "opening_type": "DOOR",
+      "host_wall_id": "WALL-WALL-GEOM-BBE37633",
+      "opening_primitive_handles": [
+        "207",
+        "1FC",
+        "1FE",
+        "1FF",
+        "200",
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "208",
+        "209",
+        "20A",
+        "20B",
+        "20C"
+      ],
+      "wall_primitive_handles": [
+        "DF",
+        "E1"
+      ],
+      "association_confidence": 0.8,
+      "confidence_band": "MEDIUM",
+      "association_status": "PROVISIONAL_HOST",
+      "opening_gap_classification": "HOSTED_WITHOUT_GAP",
+      "geometric_evidence": {
+        "distance_to_centerline_mm": 44.0,
+        "axis_alignment_deg": 9.5,
+        "thickness_diff_mm": 0.0,
+        "longitudinal_position": "BEFORE_START",
+        "longitudinal_offset_mm": 407.8
+      },
+      "uncertainty_reasons": [
+        "Opening aperture projects outside reconstructed wall span (407.8mm before_start)",
+        "Wall network segment terminates before opening center"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-BBE37633",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9183714285714285,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 44.0,
+          "longitudinal_offset_mm": 407.8,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 9.5,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.746,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": [
+        [
+          5308814.5,
+          -7392584.0
+        ],
+        [
+          5309157.0,
+          -7392184.0
+        ]
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-59546AB4",
+      "opening_id": "OBJ-DOOR-GEOM-4904D95F",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "219",
+        "20D",
+        "20E",
+        "210",
+        "211",
+        "212",
+        "213",
+        "214",
+        "215",
+        "216",
+        "217",
+        "218",
+        "21A",
+        "21B",
+        "21C",
+        "21D"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5311001.8,
+          -7388750.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-EBE42CF8",
+      "opening_id": "OBJ-DOOR-GEOM-4D65D662",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "22A",
+        "22B",
+        "220",
+        "222",
+        "223",
+        "224",
+        "225",
+        "226",
+        "227",
+        "228",
+        "229",
+        "22C",
+        "22D",
+        "22E",
+        "22F",
+        "230"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5316369.5,
+          -7398490.2
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-E12AEE5B",
+        "competing_score_1": 0.683,
+        "competing_wall_2": "WALL-WALL-GEOM-EE9D692B",
+        "competing_score_2": 0.609
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-E12AEE5B (score 0.68) and WALL-WALL-GEOM-EE9D692B (score 0.61)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E12AEE5B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 34.0,
+          "longitudinal_offset_mm": 397.8,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 22.9,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.683,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-EE9D692B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9288909090909091,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 34.0,
+          "longitudinal_offset_mm": 577.2,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 22.9,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.609,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-5303B19B",
+      "opening_id": "OBJ-DOOR-GEOM-834053AD",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "23B",
+        "23C",
+        "231",
+        "233",
+        "234",
+        "235",
+        "236",
+        "237",
+        "238",
+        "239",
+        "23A",
+        "23D",
+        "23E",
+        "23F",
+        "240",
+        "241"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5317094.5,
+          -7389290.2
+        ],
+        "nearest_wall_id": null,
+        "distance_to_centerline_mm": 1035.2,
+        "axis_alignment_deg": 22.9
+      },
+      "uncertainty_reasons": [
+        "Outside current reconstructed wall network coverage"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E4D56ED3",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 1035.2,
+          "longitudinal_offset_mm": 840.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 22.9,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 922.8,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.273,
+          "rejection_reason": "Normal distance outside wall corridor (1035.2mm > corridor)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-A4061F2C",
+      "opening_id": "OBJ-DOOR-GEOM-020C0623",
+      "opening_type": "DOOR",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "24E",
+        "245",
+        "246",
+        "247",
+        "248",
+        "249",
+        "24A",
+        "24B",
+        "24C",
+        "24D",
+        "24F",
+        "250",
+        "251",
+        "252"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5314844.5,
+          -7396987.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-DOOR-99BEB2D9",
+      "opening_id": "OBJ-DOOR-GEOM-6DFA4959",
+      "opening_type": "DOOR",
+      "host_wall_id": "WALL-WALL-GEOM-8E5DF748",
+      "opening_primitive_handles": [
+        "82A",
+        "82B",
+        "81F",
+        "820",
+        "821",
+        "822",
+        "823",
+        "824",
+        "825",
+        "826",
+        "827",
+        "828",
+        "829",
+        "82C",
+        "82D",
+        "82E",
+        "82F"
+      ],
+      "wall_primitive_handles": [
+        "102",
+        "106"
+      ],
+      "association_confidence": 0.8,
+      "confidence_band": "MEDIUM",
+      "association_status": "PROVISIONAL_HOST",
+      "opening_gap_classification": "HOSTED_WITHOUT_GAP",
+      "geometric_evidence": {
+        "distance_to_centerline_mm": 25.8,
+        "axis_alignment_deg": 11.1,
+        "thickness_diff_mm": 0.0,
+        "longitudinal_position": "AFTER_END",
+        "longitudinal_offset_mm": 382.0
+      },
+      "uncertainty_reasons": [
+        "Opening aperture projects outside reconstructed wall span (382.0mm after_end)",
+        "Wall network segment terminates before opening center"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-8E5DF748",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.7717991666666666,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 25.8,
+          "longitudinal_offset_mm": 382.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 11.1,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.761,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": [
+        [
+          5307123.8,
+          -7401734.0
+        ],
+        [
+          5307432.0,
+          -7402109.0
+        ]
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-C4EB5BCA",
+      "opening_id": "OBJ-WINDOW-GEOM-9CB2621F",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B88",
+        "B83",
+        "B84",
+        "B87",
+        "B85",
+        "B86",
+        "B6E",
+        "B6F",
+        "B70",
+        "B64",
+        "B66",
+        "B68"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5303756.2,
+          -7400287.2
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-4DC045BE",
+      "opening_id": "OBJ-WINDOW-GEOM-B07DF9FB",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B63",
+        "B65",
+        "B67",
+        "B77",
+        "B78",
+        "B79",
+        "B7A",
+        "B82",
+        "B7D",
+        "B7E",
+        "B81",
+        "B80",
+        "B75",
+        "B76",
+        "B7F",
+        "B7B",
+        "B7C"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5303756.2,
+          -7398990.0
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-8C3F5E68",
+      "opening_id": "OBJ-WINDOW-GEOM-EE8A7F55",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "16E",
+        "16F",
+        "B5D",
+        "B5E"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5303680.0,
+          -7396938.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-327404EA",
+      "opening_id": "OBJ-WINDOW-GEOM-C6DB8E31",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "16D",
+        "B5F",
+        "B60"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5303680.0,
+          -7395401.0
+        ],
+        "nearest_wall_id": "WALL-WALL-GEOM-68DE941F",
+        "distance_to_centerline_mm": 754.5,
+        "axis_alignment_deg": 90.0
+      },
+      "uncertainty_reasons": [
+        "Wall WALL-WALL-GEOM-68DE941F nearby but rejected: Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-68DE941F",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 754.5,
+          "longitudinal_offset_mm": 112.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 642.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.353,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-9F3830F4",
+      "opening_id": "OBJ-WINDOW-GEOM-E4C4A657",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "D09",
+        "D04",
+        "D05",
+        "D08",
+        "D06",
+        "D07",
+        "15A",
+        "15C",
+        "15E",
+        "CF5",
+        "CF4"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5303756.2,
+          -7393340.8
+        ],
+        "nearest_wall_id": null,
+        "distance_to_centerline_mm": 1305.8,
+        "axis_alignment_deg": 90.0
+      },
+      "uncertainty_reasons": [
+        "Outside current reconstructed wall network coverage"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-68DE941F",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 1305.8,
+          "longitudinal_offset_mm": 36.2,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 72.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 1193.2,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.276,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-BB0C7EF9",
+      "opening_id": "OBJ-WINDOW-GEOM-E003F758",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "158",
+        "15B",
+        "15D",
+        "CF3",
+        "CF8",
+        "CF9",
+        "CFA",
+        "CFB",
+        "D03",
+        "CFE",
+        "CFF",
+        "D02",
+        "D01",
+        "CF6",
+        "CF7",
+        "D00",
+        "CFC",
+        "CFD"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5303756.2,
+          -7392104.2
+        ],
+        "nearest_wall_id": null,
+        "distance_to_centerline_mm": 1282.8,
+        "axis_alignment_deg": 90.0
+      },
+      "uncertainty_reasons": [
+        "Outside current reconstructed wall network coverage"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-A9DA4A36",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8494672181980477,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 1282.8,
+          "longitudinal_offset_mm": 36.2,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 72.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 1170.2,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.276,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-895BA944",
+      "opening_id": "OBJ-WINDOW-GEOM-A5C06011",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "830",
+        "831",
+        "B71",
+        "B72"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5305780.0,
+          -7402458.0
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-EFBAB984",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-98887BED",
+        "competing_score_2": 0.937
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-EFBAB984 (score 0.94) and WALL-WALL-GEOM-98887BED (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-98887BED",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 151.5,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.937,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-EFBAB984",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.7364636955270515,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 148.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 3.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-ED89A455",
+      "opening_id": "OBJ-WINDOW-GEOM-8BE30A68",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B1A",
+        "B1B",
+        "B1C"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5304983.0,
+          -7390821.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-29081C71",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-A9DA4A36",
+        "competing_score_2": 0.938
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-29081C71 (score 0.94) and WALL-WALL-GEOM-A9DA4A36 (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-1D745344",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 954.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (954.5mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-29081C71",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-A9DA4A36",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8494672181980477,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-00E603F7",
+      "opening_id": "OBJ-WINDOW-GEOM-DE46BACD",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B1D",
+        "B1E",
+        "B1F"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5305787.5,
+          -7390821.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-1D745344",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-29081C71",
+        "competing_score_2": 0.938
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-1D745344 (score 0.94) and WALL-WALL-GEOM-29081C71 (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-1D745344",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-29081C71",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-A9DA4A36",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8494672181980477,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 954.5,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (954.5mm > 600mm)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-DBEDBFE6",
+      "opening_id": "OBJ-WINDOW-GEOM-5D49BED3",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "7F7",
+        "7F8",
+        "7FA",
+        "7FB",
+        "803",
+        "168",
+        "16A",
+        "16C",
+        "7FE",
+        "7FF",
+        "802",
+        "801",
+        "7F5",
+        "7F6",
+        "800",
+        "167",
+        "169",
+        "16B",
+        "7F9",
+        "7FC",
+        "7FD"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5307544.5,
+          -7389271.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-CD4859FB",
+      "opening_id": "OBJ-WINDOW-GEOM-ED77D175",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "AFE",
+        "AFF",
+        "B00"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5308097.5,
+          -7403507.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-DE7F2A37",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-B256A02C",
+        "competing_score_2": 0.936
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-DE7F2A37 (score 0.94) and WALL-WALL-GEOM-B256A02C (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-B256A02C",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 154.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.936,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-DE7F2A37",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.898143949044586,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-5125B0A4",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 1073.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1073.0mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-8E5DF748",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.7717991666666666,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 665.5,
+          "longitudinal_offset_mm": 112.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 553.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.353,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-3760E4E7",
+      "opening_id": "OBJ-WINDOW-GEOM-FB290C18",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5309016.5,
+          -7403507.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-B256A02C",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-5125B0A4",
+        "competing_score_2": 0.936
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-B256A02C (score 0.94) and WALL-WALL-GEOM-5125B0A4 (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-B256A02C",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-A3DFC121",
+          "wall_thickness_mm": 224.5,
+          "wall_confidence": 0.9662999999999998,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 660.8,
+          "longitudinal_offset_mm": 112.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 0.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 548.5,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.352,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-DE7F2A37",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.898143949044586,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 1069.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1069.0mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-5125B0A4",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 154.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.936,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-BBA9C8CF",
+      "opening_id": "OBJ-WINDOW-GEOM-66F68985",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B06",
+        "B09",
+        "B0B"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5310405.0,
+          -7403507.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-5125B0A4",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-CD521B05",
+        "competing_score_2": 0.936
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-5125B0A4 (score 0.94) and WALL-WALL-GEOM-CD521B05 (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-CD521B05",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 154.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.936,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-FC2F6C0B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 1094.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1094.0mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-A3DFC121",
+          "wall_thickness_mm": 224.5,
+          "wall_confidence": 0.9662999999999998,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 727.8,
+          "longitudinal_offset_mm": 112.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 0.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 615.5,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.352,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-5125B0A4",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-2692FB81",
+      "opening_id": "OBJ-WINDOW-GEOM-4B9AA746",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B08",
+        "B0A",
+        "B0C"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5311345.0,
+          -7403507.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-CD521B05",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-FC2F6C0B",
+        "competing_score_2": 0.936
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-CD521B05 (score 0.94) and WALL-WALL-GEOM-FC2F6C0B (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-CD521B05",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-FC2F6C0B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 154.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.936,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-5125B0A4",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 1090.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1090.0mm > 600mm)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-824728E1",
+      "opening_id": "OBJ-WINDOW-GEOM-464FAC29",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B10",
+        "B11",
+        "B12"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5315522.0,
+          -7402832.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-E6997F7E",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-79DCBC0F",
+        "competing_score_2": 0.938
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-E6997F7E (score 0.94) and WALL-WALL-GEOM-79DCBC0F (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 949.5,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (949.5mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E6997F7E",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-79DCBC0F",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-6E788A70",
+      "opening_id": "OBJ-WINDOW-GEOM-A439A46E",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "257",
+        "258",
+        "259"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5312456.0,
+          -7389507.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-D5D6101D",
+      "opening_id": "OBJ-WINDOW-GEOM-663C5067",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "447",
+        "442",
+        "443",
+        "446",
+        "444",
+        "445",
+        "B2D",
+        "B2E",
+        "B2F"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5314342.5,
+          -7387983.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-CB4CBE7F",
+      "opening_id": "OBJ-WINDOW-GEOM-2252B20F",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "166",
+        "B30",
+        "B31",
+        "B32",
+        "436",
+        "437",
+        "438",
+        "439",
+        "441",
+        "43C",
+        "43D",
+        "440",
+        "43F",
+        "434",
+        "435",
+        "43E",
+        "43A",
+        "43B"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5315592.0,
+          -7387983.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-D4817A23",
+      "opening_id": "OBJ-WINDOW-GEOM-94DCEA0F",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B22",
+        "B23",
+        "B24"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5308510.5,
+          -7387907.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-745F3FAA",
+      "opening_id": "OBJ-WINDOW-GEOM-54F649EB",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B25",
+        "B26",
+        "B27"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5309326.5,
+          -7387907.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-6F8B9D4B",
+      "opening_id": "OBJ-WINDOW-GEOM-54536D96",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B13",
+        "B14",
+        "B15"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5316321.5,
+          -7402832.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-4A1F8D9E",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-79DCBC0F",
+        "competing_score_2": 0.938
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-4A1F8D9E (score 0.94) and WALL-WALL-GEOM-79DCBC0F (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E6997F7E",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 949.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (949.5mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-79DCBC0F",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-1DCEFBF1",
+      "opening_id": "OBJ-WINDOW-GEOM-E2247A1F",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "E75",
+        "E76",
+        "E77",
+        "E78",
+        "E7A",
+        "E73",
+        "E74",
+        "E79",
+        "E7D",
+        "E7B",
+        "E7C",
+        "E7E",
+        "160",
+        "162",
+        "164",
+        "E7F",
+        "E80"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5318030.8,
+          -7401420.8
+        ],
+        "nearest_wall_id": null,
+        "distance_to_centerline_mm": 1411.8,
+        "axis_alignment_deg": 90.0
+      },
+      "uncertainty_reasons": [
+        "Outside current reconstructed wall network coverage"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-4A1F8D9E",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 1411.8,
+          "longitudinal_offset_mm": 36.2,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 72.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 1299.2,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.276,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-9198E93A",
+      "opening_id": "OBJ-WINDOW-GEOM-3FD51F66",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "E84",
+        "E81",
+        "E82",
+        "E83",
+        "E85",
+        "E86"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5317918.2,
+          -7399964.8
+        ],
+        "nearest_wall_id": null,
+        "distance_to_centerline_mm": 1132.2,
+        "axis_alignment_deg": 90.0
+      },
+      "uncertainty_reasons": [
+        "Outside current reconstructed wall network coverage"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E12AEE5B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 1132.2,
+          "longitudinal_offset_mm": 76.2,
+          "longitudinal_position": "WITHIN_SPAN",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 72.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 1019.8,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.291,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-E6761E51",
+      "opening_id": "OBJ-WINDOW-GEOM-6E87B310",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "5A9",
+        "5AA",
+        "5AB",
+        "5AC",
+        "5AE",
+        "5A7",
+        "5A8",
+        "5AD",
+        "5B1",
+        "5AF",
+        "5B0",
+        "5B2",
+        "5B3",
+        "5B4",
+        "B4C",
+        "B4A",
+        "B4B"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5318030.8,
+          -7396267.8
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-88233AEF",
+      "opening_id": "OBJ-WINDOW-GEOM-202FE9BD",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B49",
+        "B47",
+        "B48",
+        "5B8",
+        "5B5",
+        "5B6",
+        "5B7",
+        "165",
+        "5B9",
+        "5BA"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5318030.8,
+          -7394966.8
+        ],
+        "nearest_wall_id": "WALL-WALL-GEOM-B18C86EC",
+        "distance_to_centerline_mm": 76.2,
+        "axis_alignment_deg": 0.0
+      },
+      "uncertainty_reasons": [
+        "Wall WALL-WALL-GEOM-B18C86EC nearby but rejected: Longitudinal distance too far from wall endpoints (1346.8mm > 600mm)"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-B18C86EC",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 76.2,
+          "longitudinal_offset_mm": 1346.8,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 72.5,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.588,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1346.8mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-D3F747BD",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 1234.2,
+          "longitudinal_offset_mm": 36.2,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 72.5,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 1121.8,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.276,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-D0E1F228",
+      "opening_id": "OBJ-WINDOW-GEOM-2B4A8C1D",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "171",
+        "B33",
+        "B34"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5317336.5,
+          -7387907.5
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-9F2F7F7D",
+      "opening_id": "OBJ-WINDOW-GEOM-F39CEEAB",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "15F",
+        "161",
+        "163"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "UNHOSTED_NETWORK_COVERAGE",
+      "opening_gap_classification": "OUTSIDE_NETWORK_COVERAGE",
+      "geometric_evidence": {
+        "opening_center": [
+          5318107.0,
+          -7400499.0
+        ]
+      },
+      "uncertainty_reasons": [
+        "No reconstructed wall assemblies within search radius (1,500mm)"
+      ],
+      "rejected_competing_candidates": [],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-9CAAC4D0",
+      "opening_id": "OBJ-WINDOW-GEOM-F4ED7837",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "2A6",
+        "2A7",
+        "B4D",
+        "B4E"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.0,
+      "confidence_band": "LOW",
+      "association_status": "REJECTED_GEOMETRIC_MISMATCH",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5318107.0,
+          -7398100.5
+        ],
+        "nearest_wall_id": "WALL-WALL-GEOM-E12AEE5B",
+        "distance_to_centerline_mm": 732.0,
+        "axis_alignment_deg": 90.0
+      },
+      "uncertainty_reasons": [
+        "Wall WALL-WALL-GEOM-E12AEE5B nearby but rejected: Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-E12AEE5B",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 732.0,
+          "longitudinal_offset_mm": 112.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 619.5,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.353,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-F5759F4F",
+      "opening_id": "OBJ-WINDOW-GEOM-1542BE4D",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "170",
+        "B42",
+        "B43"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5318107.0,
+          -7392724.0
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-B18C86EC",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-8C345470",
+        "competing_score_2": 0.937
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-B18C86EC (score 0.94) and WALL-WALL-GEOM-8C345470 (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-D3F747BD",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.9697999999999999,
+          "wall_confidence_band": "HIGH",
+          "distance_to_centerline_mm": 1008.5,
+          "longitudinal_offset_mm": 112.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 90.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": false,
+          "jamb_to_face_distance_mm": 896.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.353,
+          "rejection_reason": "Aperture axis misaligned with wall (90.0\u00b0 > 35\u00b0)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-B18C86EC",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 148.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 3.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-8C345470",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8388424992709244,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 151.5,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.937,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-51BAB92A",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 1104.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1104.0mm > 600mm)"
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-5F036433",
+      "opening_id": "OBJ-WINDOW-GEOM-ABF6AA87",
+      "opening_type": "WINDOW",
+      "host_wall_id": null,
+      "opening_primitive_handles": [
+        "B3E",
+        "B3F",
+        "B40",
+        "B41"
+      ],
+      "wall_primitive_handles": [],
+      "association_confidence": 0.7,
+      "confidence_band": "MEDIUM",
+      "association_status": "AMBIGUOUS_HOST",
+      "opening_gap_classification": "AMBIGUOUS_OR_REVIEW",
+      "geometric_evidence": {
+        "opening_center": [
+          5318107.0,
+          -7391015.5
+        ],
+        "competing_wall_1": "WALL-WALL-GEOM-51BAB92A",
+        "competing_score_1": 0.938,
+        "competing_wall_2": "WALL-WALL-GEOM-E4D56ED3",
+        "competing_score_2": 0.938
+      },
+      "uncertainty_reasons": [
+        "Two competitive host walls detected: WALL-WALL-GEOM-51BAB92A (score 0.94) and WALL-WALL-GEOM-E4D56ED3 (score 0.94)",
+        "Opening bridges collinear wall segments or junction without clear dominant host"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-8C345470",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8388424992709244,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 829.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (829.5mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-51BAB92A",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E4D56ED3",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": null,
+      "metadata": {}
+    },
+    {
+      "id": "ASSOC-WIN-B889F280",
+      "opening_id": "OBJ-WINDOW-GEOM-77A2AED7",
+      "opening_type": "WINDOW",
+      "host_wall_id": "WALL-WALL-GEOM-E4D56ED3",
+      "opening_primitive_handles": [
+        "B3A",
+        "B3B",
+        "B3C",
+        "B3D"
+      ],
+      "wall_primitive_handles": [
+        "B38",
+        "B39"
+      ],
+      "association_confidence": 0.8,
+      "confidence_band": "MEDIUM",
+      "association_status": "PROVISIONAL_HOST",
+      "opening_gap_classification": "HOSTED_WITHOUT_GAP",
+      "geometric_evidence": {
+        "distance_to_centerline_mm": 0.0,
+        "axis_alignment_deg": 0.0,
+        "thickness_diff_mm": 0.0,
+        "longitudinal_position": "AFTER_END",
+        "longitudinal_offset_mm": 150.0
+      },
+      "uncertainty_reasons": [
+        "Opening aperture projects outside reconstructed wall span (150.0mm after_end)",
+        "Wall network segment terminates before opening center"
+      ],
+      "rejected_competing_candidates": [
+        {
+          "wall_id": "WALL-WALL-GEOM-8C345470",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8388424992709244,
+          "wall_confidence_band": "HIGH_AMBIGUOUS",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 1488.5,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (1488.5mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-51BAB92A",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 809.0,
+          "longitudinal_position": "BEFORE_START",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": false,
+          "candidate_score": 0.75,
+          "rejection_reason": "Longitudinal distance too far from wall endpoints (809.0mm > 600mm)"
+        },
+        {
+          "wall_id": "WALL-WALL-GEOM-E4D56ED3",
+          "wall_thickness_mm": 225.0,
+          "wall_confidence": 0.8817996296296294,
+          "wall_confidence_band": "MEDIUM",
+          "distance_to_centerline_mm": 0.0,
+          "longitudinal_offset_mm": 150.0,
+          "longitudinal_position": "AFTER_END",
+          "aperture_span_overlap_mm": 0.0,
+          "axis_alignment_deg": 0.0,
+          "thickness_diff_mm": 0.0,
+          "inside_wall_corridor": true,
+          "jamb_to_face_distance_mm": 0.0,
+          "is_near_endpoint_or_gap": true,
+          "candidate_score": 0.938,
+          "rejection_reason": null
+        }
+      ],
+      "matched_gap_id": null,
+      "connection_segment": [
+        [
+          5318107.0,
+          -7390356.5
+        ],
+        [
+          5318107.0,
+          -7390506.5
+        ]
+      ],
+      "metadata": {}
+    }
+  ],
+  "gap_reconciliations": [
+    {
+      "id": "REC-GAP-OPN-001-48B02B2F",
+      "gap_id": "GAP-OPN-001",
+      "gap_width_mm": 1200.0,
+      "supporting_wall_assembly_ids": [
+        "WALL-WALL-GEOM-03FD3BF0",
+        "WALL-WALL-GEOM-FC2F6C0B"
+      ],
+      "gap_start_point": [
+        5313319.5,
+        -7403507.5
+      ],
+      "gap_end_point": [
+        5312119.5,
+        -7403507.5
+      ],
+      "reconciliation_status": "AMBIGUOUS_OPENING",
+      "matched_opening_id": null,
+      "competing_opening_ids": [
+        "OBJ-DOOR-GEOM-65C8CDC3",
+        "OBJ-DOOR-GEOM-AC1378A2"
+      ],
+      "match_confidence": 0.5,
+      "width_discrepancy_mm": null,
+      "spatial_distance_mm": null,
+      "notes": [
+        "Multiple openings (2) detected within gap corridor",
+        "Disputed/overlapping geometry quarantined; cannot select single opening without manual resolution"
+      ]
+    }
+  ],
+  "source_filename": "favour_ground_floor.dxf",
+  "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+  "schema_version": "1.0.0",
+  "provenance": {
+    "source_filename": "favour_ground_floor.dxf",
+    "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "producing_command": "associate-openings",
+    "migration_method": "VERIFIED_MANIFEST_BINDING",
+    "migrated_at": "2026-10-23T22:49:22.570801+00:00"
+  }
+}

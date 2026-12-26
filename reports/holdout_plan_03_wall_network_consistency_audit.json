@@ -1,0 +1,216 @@
+{
+  "filename": "holdout_plan_03.dxf",
+  "audit_timestamp": "2026-10-25T18:28:10.802484+00:00",
+  "dxf_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+  "producing_artifact": "reports/holdout_plan_03_wall_network.json",
+  "producing_artifact_sha256": "5D782DD6C73D07EF9ACDE148C0217E38295604ADE520DF57A8E70EABCD5C210E",
+  "audit_summary": {
+    "status": "PASSED",
+    "stage_identity": "WALL_NETWORK_RECONSTRUCTION",
+    "wall_assemblies_count": 20,
+    "total_primitives_used": 42,
+    "total_centerline_length_mm": 19038.5,
+    "connected_components_count": 12,
+    "stage_truthfulness_verified": true,
+    "thickness_bands_verified": true,
+    "stub_demotion_verified": true,
+    "cross_thickness_junction_schema_verified": true,
+    "aperture_non_interference_verified": true,
+    "coverage_truthfulness_verified": true
+  },
+  "stage_truthfulness_and_boundary_audit": {
+    "evaluation_stage": "WALL_NETWORK_RECONSTRUCTION",
+    "evaluated_producing_command": "reconstruct-wall-network",
+    "reconstructed_wall_assemblies_evaluated": 20,
+    "forbidden_completion_producing_commands": [
+      "complete-wall-network",
+      "audit-completion"
+    ],
+    "forbidden_completion_narratives_detected": [],
+    "completion_stage_artifacts_present": false,
+    "audit_verdict": "PASSED_STAGE_TRUTHFULNESS",
+    "verification_result": "PASSED - Stage identity strictly verified as reconstruction; completion-stage producing commands, terminology, and artifacts rejected fail-closed."
+  },
+  "thickness_serialization_audit": {
+    "calibrated_thickness_bands_found": [
+      "112.5mm"
+    ],
+    "expected_bands": [
+      "112.5mm"
+    ],
+    "distribution_details": {
+      "112.5mm": {
+        "count": 20,
+        "total_length_mm": 19038.5
+      }
+    },
+    "verification_result": "PASSED - 112.5mm calibrated partition wall thickness verified; zero uncalibrated bands"
+  },
+  "extension_records_schema_audit": {
+    "total_accepted_extensions": 6,
+    "same_thickness_band_count": 6,
+    "cross_thickness_junction_count": 0,
+    "accepted_extensions": [
+      {
+        "candidate_id": "CAND-WALL-DB_DE-6EF4C3",
+        "original_confidence_band": "MEDIUM",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-39E5BDC6"
+        ],
+        "topology_evidence": "Corner junction (dist=79.5mm, angle=90.0deg)",
+        "thickness_agreement_mm": 0.0,
+        "thickness_relationship": "SAME_THICKNESS_BAND",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 112.5,
+        "within_same_band": true,
+        "competing_candidates_rejected": [],
+        "acceptance_confidence": 0.926,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=79.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-39E5BDC6 (thickness match: 112.5mm vs 112.5mm)"
+      },
+      {
+        "candidate_id": "CAND-WALL-7D_85-8FE99E",
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-E6C6E471"
+        ],
+        "topology_evidence": "Corner junction (dist=79.5mm, angle=90.0deg)",
+        "thickness_agreement_mm": 0.0,
+        "thickness_relationship": "SAME_THICKNESS_BAND",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 112.5,
+        "within_same_band": true,
+        "competing_candidates_rejected": [
+          "CAND-WALL-7C_85-0F6ECA"
+        ],
+        "acceptance_confidence": 0.797,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=79.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-E6C6E471 (thickness match: 112.5mm vs 112.5mm)"
+      },
+      {
+        "candidate_id": "CAND-WALL-9C_A4-6E60D9",
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-FBF175A4"
+        ],
+        "topology_evidence": "Corner junction (dist=79.5mm, angle=90.0deg)",
+        "thickness_agreement_mm": 0.0,
+        "thickness_relationship": "SAME_THICKNESS_BAND",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 112.5,
+        "within_same_band": true,
+        "competing_candidates_rejected": [
+          "CAND-WALL-32D_9C-20799B"
+        ],
+        "acceptance_confidence": 0.788,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=79.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-FBF175A4 (thickness match: 112.5mm vs 112.5mm)"
+      },
+      {
+        "candidate_id": "CAND-WALL-7E_86-DDEAD7",
+        "original_confidence_band": "MEDIUM",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-E3266430"
+        ],
+        "topology_evidence": "Corner junction (dist=79.5mm, angle=90.0deg)",
+        "thickness_agreement_mm": 0.0,
+        "thickness_relationship": "SAME_THICKNESS_BAND",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 112.5,
+        "within_same_band": true,
+        "competing_candidates_rejected": [
+          "CAND-WALL-7F_86-C92C73"
+        ],
+        "acceptance_confidence": 0.648,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=79.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-E3266430 (thickness match: 112.5mm vs 112.5mm)"
+      },
+      {
+        "candidate_id": "CAND-WALL-DF_E1-82E4B9",
+        "original_confidence_band": "MEDIUM",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-423565B4"
+        ],
+        "topology_evidence": "Corner junction (dist=79.5mm, angle=90.0deg)",
+        "thickness_agreement_mm": 0.0,
+        "thickness_relationship": "SAME_THICKNESS_BAND",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 112.5,
+        "within_same_band": true,
+        "competing_candidates_rejected": [
+          "CAND-WALL-1F2_DF-22AF80",
+          "CAND-WALL-1F5_DF-3A777B",
+          "CAND-WALL-DF_E0-2A1D79"
+        ],
+        "acceptance_confidence": 0.563,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=79.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-423565B4 (thickness match: 112.5mm vs 112.5mm)"
+      },
+      {
+        "candidate_id": "CAND-WALL-222_224-28B368",
+        "original_confidence_band": "MEDIUM",
+        "supporting_seed_ids": [
+          "WALL-WALL-GEOM-E3266430"
+        ],
+        "topology_evidence": "Corner junction (dist=79.5mm, angle=90.0deg)",
+        "thickness_agreement_mm": 0.0,
+        "thickness_relationship": "SAME_THICKNESS_BAND",
+        "supporting_thickness_mm": 112.5,
+        "candidate_thickness_mm": 112.5,
+        "within_same_band": true,
+        "competing_candidates_rejected": [
+          "CAND-WALL-1E5_224-4C05FB",
+          "CAND-WALL-1F1_224-5B67E6",
+          "CAND-WALL-224_92-6E5F66",
+          "CAND-WALL-224_93-92C0BB"
+        ],
+        "acceptance_confidence": 0.514,
+        "acceptance_rationale": "Corroborated by Corner junction (dist=79.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-E3266430 (thickness match: 112.5mm vs 112.5mm)"
+      }
+    ],
+    "verification_result": "PASSED - All 6 extensions validated against calibrated thickness and topology corroboration"
+  },
+  "weak_stub_demotion_audit": {
+    "demoted_candidates_count": 0,
+    "verification_result": "PASSED - Zero weak short stubs or frame/casing geometry accepted as walls"
+  },
+  "primitive_exclusivity_and_conflict_audit": {
+    "rejected_conflict_count": 4,
+    "candidates_actually_rejected_by_selection": [
+      "CAND-WALL-224_93-92C0BB",
+      "CAND-WALL-32D_9C-20799B",
+      "CAND-WALL-7C_85-0F6ECA",
+      "CAND-WALL-7F_86-C92C73"
+    ],
+    "competitor_ids_referenced_count": 10,
+    "verification_result": "PASSED - Primitive exclusivity enforced; 4 conflicting candidates rejected"
+  },
+  "aperture_non_interference_audit": {
+    "aperture_audit_artifact": "reports/holdout_plan_03_wall_network_aperture_interference_audit.json",
+    "aperture_audit_artifact_sha256": "F56134AC89E51A817A8132AD32FC5B236CFD359E542B21F6E54C0E61879357BF",
+    "producing_command": "reconstruct-wall-network",
+    "reconstructed_wall_assemblies_evaluated": 20,
+    "openings_evaluated": 28,
+    "total_pairs_evaluated": 560,
+    "proper_centerline_crossings_count": 0,
+    "collinear_aperture_interior_overlaps_count": 0,
+    "permitted_endpoint_contacts_count": 14,
+    "safe_no_contact_count": 546,
+    "audit_verdict": "PASSED_ZERO_WALL_APERTURE_INTERFERENCE",
+    "verification_result": "PASSED - Zero proper crossings and zero collinear overlaps across 20 accepted reconstructed wall assemblies and 28 opening apertures"
+  },
+  "coverage_truthfulness_audit": {
+    "selected_length_mm": 19038.5,
+    "eligible_length_mm": 145732.5,
+    "candidate_hypothesis_selection_ratio": 13.06,
+    "geometric_span_coverage": "NOT_AVAILABLE",
+    "coverage_definition": "candidate_hypothesis_length_selection_ratio measures selected wall centerline length divided by the sum of eligible raw candidate-hypothesis lengths. True geometric span coverage is NOT_AVAILABLE without planar union deduplication of overlapping candidate hypotheses.",
+    "verification_result": "PASSED - Truthful coverage terminology preserved; geometric span coverage correctly serialized as NOT_AVAILABLE"
+  },
+  "topology_nodes_audit": {
+    "node_counts_by_type": {
+      "OPENING_GAP": 4,
+      "CORNER": 8,
+      "UNRESOLVED_JUNCTION": 18,
+      "ENDPOINT": 2
+    },
+    "total_nodes": 32,
+    "connected_components_count": 12,
+    "verification_result": "PASSED - Topology nodes and components reconciled"
+  }
+}

@@ -1,0 +1,3373 @@
+{
+  "filename": "favour_ground_floor.dxf",
+  "metrics": {
+    "wall_assembly_count": 28,
+    "selected_candidate_count_by_confidence_band": {
+      "HIGH": 16,
+      "MEDIUM": 6,
+      "HIGH_AMBIGUOUS": 6
+    },
+    "total_primitives_used": 56,
+    "rejected_conflict_count": 2,
+    "total_wall_centerline_length_mm": 28650.0,
+    "thickness_distribution": {
+      "225.0mm": {
+        "count": 28,
+        "total_length_mm": 28650.0
+      }
+    },
+    "node_counts_by_type": {
+      "OPENING_GAP": 2,
+      "CORNER": 3,
+      "T_JUNCTION": 1,
+      "UNRESOLVED_JUNCTION": 46,
+      "ENDPOINT": 1
+    },
+    "connected_component_count": 24,
+    "provisional_opening_gap_count": 1,
+    "long_gap_decisions_count": 25,
+    "unassigned_candidates_by_band": {
+      "HIGH": 0,
+      "HIGH_AMBIGUOUS": 6,
+      "MEDIUM": 64
+    },
+    "network_coverage_diagnostics": {
+      "seed_count": 16,
+      "corroborated_extension_count": 12,
+      "merge_reduction_count": 0
+    }
+  },
+  "coverage_diagnostics": {
+    "selected_length_mm": 28650.0,
+    "eligible_length_mm": 531322.2,
+    "coverage_percentage": 5.39,
+    "component_sizes": [
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "largest_component_metrics": {
+      "assembly_count": 2,
+      "total_length_mm": 2859.5
+    },
+    "isolated_assembly_count": 20,
+    "unresolved_junction_count": 46,
+    "candidates_rejected_lack_of_seed": 27,
+    "spatial_quadrants": {
+      "NW": {
+        "assembly_count": 5,
+        "total_length_mm": 4679.0
+      },
+      "NE": {
+        "assembly_count": 6,
+        "total_length_mm": 4913.5
+      },
+      "SW": {
+        "assembly_count": 9,
+        "total_length_mm": 10687.0
+      },
+      "SE": {
+        "assembly_count": 8,
+        "total_length_mm": 8370.5
+      }
+    }
+  },
+  "opening_gap_consistency_audit": {
+    "total_gaps": 1,
+    "geometrically_consistent_count": 1,
+    "max_consistency_error_mm": 0.0,
+    "all_passed": true,
+    "inconsistent_gaps": []
+  },
+  "building_region_bounds": [
+    5302067.5,
+    -7405120.0,
+    5319719.5,
+    -7386295.0
+  ],
+  "wall_assemblies": [
+    {
+      "id": "WALL-WALL-GEOM-4A1F8D9E",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "C7",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "CA",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5316359.0,
+        -7402945.0,
+        5318107.0,
+        -7402720.0
+      ],
+      "geometry_wkt": "LINESTRING (5317994.5 -7402832.5, 5316471.5 -7402832.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-C7_CA-588B41"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5317994.5,
+            -7402832.5
+          ],
+          [
+            5316471.5,
+            -7402832.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-C7_CA-588B41"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5317994.5 -7402832.5, 5316471.5 -7402832.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7402720, 5316471.5 -7402720)",
+        "LINESTRING (5317994.5 -7402945, 5316471.5 -7402945)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1523.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-1D745344",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "CF",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "D4",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5305825.0,
+        -7390934.0,
+        5307432.0,
+        -7390709.0
+      ],
+      "geometry_wkt": "LINESTRING (5305937.5 -7390821.5, 5307319.5 -7390821.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-CF_D4-41BBCF"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5305937.5,
+            -7390821.5
+          ],
+          [
+            5307319.5,
+            -7390821.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-CF_D4-41BBCF"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5305937.5 -7390821.5, 5307319.5 -7390821.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5305937.5 -7390709, 5307319.5 -7390709)",
+        "LINESTRING (5305937.5 -7390934, 5307319.5 -7390934)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1382.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-E6997F7E",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "C9",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "CC",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5313882.0,
+        -7402945.0,
+        5315484.5,
+        -7402720.0
+      ],
+      "geometry_wkt": "LINESTRING (5315372 -7402832.5, 5313994.5 -7402832.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-C9_CC-4EB6E8"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5315372.0,
+            -7402832.5
+          ],
+          [
+            5313994.5,
+            -7402832.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-C9_CC-4EB6E8"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5315372 -7402832.5, 5313994.5 -7402832.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5315372 -7402720, 5313994.5 -7402720)",
+        "LINESTRING (5315372 -7402945, 5313994.5 -7402945)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1377.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-E12AEE5B",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "B1",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "B4",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5316632.0,
+        -7398945.0,
+        5318107.0,
+        -7398720.0
+      ],
+      "geometry_wkt": "LINESTRING (5317994.5 -7398832.5, 5316744.5 -7398832.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-B1_B4-AB56F1"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5317994.5,
+            -7398832.5
+          ],
+          [
+            5316744.5,
+            -7398832.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-B1_B4-AB56F1"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5317994.5 -7398832.5, 5316744.5 -7398832.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7398720, 5316744.5 -7398720)",
+        "LINESTRING (5317994.5 -7398945, 5316744.5 -7398945)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1250.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-D3F747BD",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "BD",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "142",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5316632.0,
+        -7393845.0,
+        5318107.0,
+        -7393620.0
+      ],
+      "geometry_wkt": "LINESTRING (5317994.5 -7393732.5, 5316744.5 -7393732.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-142_BD-530921"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5317994.5,
+            -7393732.5
+          ],
+          [
+            5316744.5,
+            -7393732.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-142_BD-530921"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5317994.5 -7393732.5, 5316744.5 -7393732.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7393845, 5316744.5 -7393845)",
+        "LINESTRING (5317994.5 -7393620, 5316744.5 -7393620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1250.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-68DE941F",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "8B",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "8E",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5303680.0,
+        -7394759.0,
+        5305007.0,
+        -7394534.0
+      ],
+      "geometry_wkt": "LINESTRING (5303792.5 -7394646.5, 5304894.5 -7394646.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-8B_8E-BF8BBF"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5303792.5,
+            -7394646.5
+          ],
+          [
+            5304894.5,
+            -7394646.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-8B_8E-BF8BBF"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5303792.5 -7394646.5, 5304894.5 -7394646.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5303792.5 -7394534, 5304894.5 -7394534)",
+        "LINESTRING (5303792.5 -7394759, 5304894.5 -7394759)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1102.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-98887BED",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "816",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "818",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5305667.5,
+        -7402419.0,
+        5305892.5,
+        -7401246.5
+      ],
+      "geometry_wkt": "LINESTRING (5305780 -7401359, 5305780 -7402306.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-816_818-9E4788"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5305780.0,
+            -7401359.0
+          ],
+          [
+            5305780.0,
+            -7402306.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-816_818-9E4788"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5305780 -7401359, 5305780 -7402306.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5305892.5 -7401359, 5305892.5 -7402306.5)",
+        "LINESTRING (5305667.5 -7401359, 5305667.5 -7402306.5)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 947.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-CD521B05",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "EB",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "814",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5310446.5,
+        -7403620.0,
+        5311307.5,
+        -7403395.0
+      ],
+      "geometry_wkt": "LINESTRING (5311195 -7403507.5, 5310559 -7403507.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-814_EB-F0B8B4"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5311195.0,
+            -7403507.5
+          ],
+          [
+            5310559.0,
+            -7403507.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-814_EB-F0B8B4"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5311195 -7403507.5, 5310559 -7403507.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5311195 -7403620, 5310559 -7403620)",
+        "LINESTRING (5311195 -7403395, 5310559 -7403395)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 636.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-FC2F6C0B",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "E6",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "EA",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5311386.5,
+        -7403620.0,
+        5312232.0,
+        -7403395.0
+      ],
+      "geometry_wkt": "LINESTRING (5312119.5 -7403507.5, 5311499 -7403507.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-E6_EA-C06B81"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5312119.5,
+            -7403507.5
+          ],
+          [
+            5311499.0,
+            -7403507.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-E6_EA-C06B81"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5312119.5 -7403507.5, 5311499 -7403507.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5312119.5 -7403395, 5311499 -7403395)",
+        "LINESTRING (5312119.5 -7403620, 5311499 -7403620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 620.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-B256A02C",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "E7",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "ED",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5308139.0,
+        -7403620.0,
+        5308979.0,
+        -7403395.0
+      ],
+      "geometry_wkt": "LINESTRING (5308866.5 -7403507.5, 5308251.5 -7403507.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-E7_ED-6BAFF7"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5308866.5,
+            -7403507.5
+          ],
+          [
+            5308251.5,
+            -7403507.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-E7_ED-6BAFF7"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5308866.5 -7403507.5, 5308251.5 -7403507.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5308866.5 -7403395, 5308251.5 -7403395)",
+        "LINESTRING (5308866.5 -7403620, 5308251.5 -7403620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 615.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-A3DFC121",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "A14",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "A15",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9662999999999998,
+      "bounding_box": [
+        5309565.0,
+        -7405507.25,
+        5309789.5,
+        -7403507.75
+      ],
+      "geometry_wkt": "LINESTRING (5309677.25 -7403620, 5309677.25 -7405395)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-A14_A15-4139B0"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5309677.25,
+            -7403620.0
+          ],
+          [
+            5309677.25,
+            -7405395.0
+          ]
+        ],
+        "thickness_mm": 224.5
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-A14_A15-4139B0"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5309677.25 -7403620, 5309677.25 -7405395)",
+      "wall_faces_wkt": [
+        "LINESTRING (5309565 -7403620, 5309565 -7405395)",
+        "LINESTRING (5309789.5 -7403620, 5309789.5 -7405395)"
+      ],
+      "thickness_mm": 224.5,
+      "length_mm": 1775.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-15111B69",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "A1D",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "A1E",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9662999999999998,
+      "bounding_box": [
+        5313657.5,
+        -7405507.25,
+        5313882.0,
+        -7403507.75
+      ],
+      "geometry_wkt": "LINESTRING (5313769.75 -7403620, 5313769.75 -7405395)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-A1D_A1E-CB4FD5"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5313769.75,
+            -7403620.0
+          ],
+          [
+            5313769.75,
+            -7405395.0
+          ]
+        ],
+        "thickness_mm": 224.5
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-A1D_A1E-CB4FD5"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5313769.75 -7403620, 5313769.75 -7405395)",
+      "wall_faces_wkt": [
+        "LINESTRING (5313657.5 -7403620, 5313657.5 -7405395)",
+        "LINESTRING (5313882 -7403620, 5313882 -7405395)"
+      ],
+      "thickness_mm": 224.5,
+      "length_mm": 1775.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-62258909",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "F3",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "F4",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9564725899600178,
+      "bounding_box": [
+        5307432.0,
+        -7396744.0,
+        5310808.5,
+        -7396519.0
+      ],
+      "geometry_wkt": "LINESTRING (5307544.5 -7396631.5, 5310696 -7396631.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-F3_F4-AFFB32"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5307544.5,
+            -7396631.5
+          ],
+          [
+            5310696.0,
+            -7396631.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-F3_F4-AFFB32"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5307544.5 -7396631.5, 5310696 -7396631.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5307544.5 -7396744, 5310696 -7396744)",
+        "LINESTRING (5307319.5 -7396519, 5310696 -7396519)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 3151.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-840F06A1",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "B6",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "BE",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9416749999999999,
+      "bounding_box": [
+        5314282.0,
+        -7393845.0,
+        5315882.0,
+        -7393620.0
+      ],
+      "geometry_wkt": "LINESTRING (5315769.5 -7393732.5, 5314394.5 -7393732.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-B6_BE-0C797E"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5315769.5,
+            -7393732.5
+          ],
+          [
+            5314394.5,
+            -7393732.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-B6_BE-0C797E"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5315769.5 -7393732.5, 5314394.5 -7393732.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5315769.5 -7393620, 5314169.5 -7393620)",
+        "LINESTRING (5315994.5 -7393845, 5314394.5 -7393845)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1375.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-EE9D692B",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "B2",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "B5",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9288909090909091,
+      "bounding_box": [
+        5314782.0,
+        -7398945.0,
+        5315882.0,
+        -7398720.0
+      ],
+      "geometry_wkt": "LINESTRING (5315769.5 -7398832.5, 5314894.5 -7398832.5)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-B2_B5-DE7401"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5315769.5,
+            -7398832.5
+          ],
+          [
+            5314894.5,
+            -7398832.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-B2_B5-DE7401"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5315769.5 -7398832.5, 5314894.5 -7398832.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5315769.5 -7398720, 5314894.5 -7398720)",
+        "LINESTRING (5315994.5 -7398945, 5314894.5 -7398945)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 875.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-BBE37633",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "DF",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "E1",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9183714285714285,
+      "bounding_box": [
+        5309044.5,
+        -7392296.5,
+        5309269.5,
+        -7391421.5
+      ],
+      "geometry_wkt": "LINESTRING (5309157 -7392184, 5309157 -7391534)",
+      "metadata": {
+        "is_seed": true,
+        "contributing_candidate_ids": [
+          "CAND-WALL-DF_E1-E1EE78"
+        ],
+        "original_confidence_band": "HIGH",
+        "centerline_coords": [
+          [
+            5309157.0,
+            -7392184.0
+          ],
+          [
+            5309157.0,
+            -7391534.0
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Network seed from unambiguous HIGH candidate CAND-WALL-DF_E1-E1EE78"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5309157 -7392184, 5309157 -7391534)",
+      "wall_faces_wkt": [
+        "LINESTRING (5309044.5 -7392184, 5309044.5 -7391534)",
+        "LINESTRING (5309269.5 -7392184, 5309269.5 -7391309)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 650.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-79DCBC0F",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "C8",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "CB",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.9697999999999999,
+      "bounding_box": [
+        5315559.5,
+        -7402945.0,
+        5316284.0,
+        -7402720.0
+      ],
+      "geometry_wkt": "LINESTRING (5316171.5 -7402832.5, 5315672 -7402832.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-C8_CB-EF7D52"
+        ],
+        "original_confidence_band": "MEDIUM",
+        "centerline_coords": [
+          [
+            5316171.5,
+            -7402832.5
+          ],
+          [
+            5315672.0,
+            -7402832.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-4A1F8D9E (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5316171.5 -7402832.5, 5315672 -7402832.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5316171.5 -7402720, 5315672 -7402720)",
+        "LINESTRING (5316171.5 -7402945, 5315672 -7402945)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 499.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-DE7F2A37",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "E8",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "EE",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.898143949044586,
+      "bounding_box": [
+        5307432.0,
+        -7403620.0,
+        5308060.0,
+        -7403395.0
+      ],
+      "geometry_wkt": "LINESTRING (5307947.5 -7403507.5, 5307544.5 -7403507.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-E8_EE-2E55C2"
+        ],
+        "original_confidence_band": "MEDIUM",
+        "centerline_coords": [
+          [
+            5307947.5,
+            -7403507.5
+          ],
+          [
+            5307544.5,
+            -7403507.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=304.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-B256A02C (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5307947.5 -7403507.5, 5307544.5 -7403507.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5307947.5 -7403395, 5307544.5 -7403395)",
+        "LINESTRING (5307947.5 -7403620, 5307319.5 -7403620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 403.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-5125B0A4",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "EC",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "815",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8817996296296294,
+      "bounding_box": [
+        5309058.0,
+        -7403620.0,
+        5310367.5,
+        -7403395.0
+      ],
+      "geometry_wkt": "LINESTRING (5310255 -7403507.5, 5309170.5 -7403507.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-815_EC-B7FE2F"
+        ],
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "centerline_coords": [
+          [
+            5310255.0,
+            -7403507.5
+          ],
+          [
+            5309170.5,
+            -7403507.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=304.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-CD521B05 (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5310255 -7403507.5, 5309170.5 -7403507.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5310255 -7403620, 5309170.5 -7403620)",
+        "LINESTRING (5310255 -7403395, 5309170.5 -7403395)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1084.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-B18C86EC",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "BA",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "BC",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8817996296296294,
+      "bounding_box": [
+        5317994.5,
+        -7393732.5,
+        5318219.5,
+        -7392760.0
+      ],
+      "geometry_wkt": "LINESTRING (5318107 -7392872.5, 5318107 -7393620)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-BA_BC-558FB9"
+        ],
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7392872.5
+          ],
+          [
+            5318107.0,
+            -7393620.0
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Corner junction (dist=159.1mm, angle=90.0deg) with assembly WALL-WALL-GEOM-D3F747BD (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5318107 -7392872.5, 5318107 -7393620)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7392872.5, 5317994.5 -7393620)",
+        "LINESTRING (5318219.5 -7392872.5, 5318219.5 -7393620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 747.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-29081C71",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "CE",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "D3",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8817996296296294,
+      "bounding_box": [
+        5305020.5,
+        -7390934.0,
+        5305750.0,
+        -7390709.0
+      ],
+      "geometry_wkt": "LINESTRING (5305133 -7390821.5, 5305637.5 -7390821.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-CE_D3-CC178E"
+        ],
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "centerline_coords": [
+          [
+            5305133.0,
+            -7390821.5
+          ],
+          [
+            5305637.5,
+            -7390821.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-1D745344 (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5305133 -7390821.5, 5305637.5 -7390821.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5305133 -7390709, 5305637.5 -7390709)",
+        "LINESTRING (5305133 -7390934, 5305637.5 -7390934)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 504.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-03FD3BF0",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "E5",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "E9",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8817996296296294,
+      "bounding_box": [
+        5313207.0,
+        -7403620.0,
+        5313882.0,
+        -7403395.0
+      ],
+      "geometry_wkt": "LINESTRING (5313769.5 -7403507.5, 5313319.5 -7403507.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-E5_E9-F756C4"
+        ],
+        "original_confidence_band": "MEDIUM",
+        "centerline_coords": [
+          [
+            5313769.5,
+            -7403507.5
+          ],
+          [
+            5313319.5,
+            -7403507.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Corner junction (dist=112.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-15111B69 (thickness match: 225.0mm vs 224.5mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5313769.5 -7403507.5, 5313319.5 -7403507.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5313769.5 -7403395, 5313319.5 -7403395)",
+        "LINESTRING (5313769.5 -7403620, 5313319.5 -7403620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 450.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-A9DA4A36",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "CD",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "D0",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8494672181980477,
+      "bounding_box": [
+        5303680.0,
+        -7390934.0,
+        5304945.5,
+        -7390709.0
+      ],
+      "geometry_wkt": "LINESTRING (5303792.5 -7390821.5, 5304833 -7390821.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-CD_D0-FBF03D"
+        ],
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "centerline_coords": [
+          [
+            5303792.5,
+            -7390821.5
+          ],
+          [
+            5304833.0,
+            -7390821.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-29081C71 (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5303792.5 -7390821.5, 5304833 -7390821.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5303567.5 -7390709, 5304833 -7390709)",
+        "LINESTRING (5303792.5 -7390934, 5304833 -7390934)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1040.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-8C345470",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "B9",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "BB",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8388424992709244,
+      "bounding_box": [
+        5317994.5,
+        -7392685.0,
+        5318219.5,
+        -7391732.5
+      ],
+      "geometry_wkt": "LINESTRING (5318107 -7391845, 5318107 -7392572.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-B9_BB-413817"
+        ],
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7391845.0
+          ],
+          [
+            5318107.0,
+            -7392572.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-B18C86EC (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5318107 -7391845, 5318107 -7392572.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7391845, 5317994.5 -7392572.5)",
+        "LINESTRING (5318219.5 -7391620, 5318219.5 -7392572.5)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 727.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-51BAB92A",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "A9",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "AB",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8817996296296294,
+      "bounding_box": [
+        5317994.5,
+        -7391732.5,
+        5318219.5,
+        -7391053.0
+      ],
+      "geometry_wkt": "LINESTRING (5318107 -7391165.5, 5318107 -7391620)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-A9_AB-8A321F"
+        ],
+        "original_confidence_band": "MEDIUM",
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7391165.5
+          ],
+          [
+            5318107.0,
+            -7391620.0
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=225.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-8C345470 (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5318107 -7391165.5, 5318107 -7391620)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7391165.5, 5317994.5 -7391620)",
+        "LINESTRING (5318219.5 -7391165.5, 5318219.5 -7391620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 454.5,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-E4D56ED3",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "B38",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "B39",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.8817996296296294,
+      "bounding_box": [
+        5317994.5,
+        -7390978.0,
+        5318219.5,
+        -7390394.0
+      ],
+      "geometry_wkt": "LINESTRING (5318107 -7390865.5, 5318107 -7390506.5)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-B38_B39-2A4BC3"
+        ],
+        "original_confidence_band": "MEDIUM",
+        "centerline_coords": [
+          [
+            5318107.0,
+            -7390865.5
+          ],
+          [
+            5318107.0,
+            -7390506.5
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-51BAB92A (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5318107 -7390865.5, 5318107 -7390506.5)",
+      "wall_faces_wkt": [
+        "LINESTRING (5317994.5 -7390865.5, 5317994.5 -7390506.5)",
+        "LINESTRING (5318219.5 -7390506.5, 5318219.5 -7390865.5)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 359.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-8E5DF748",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "102",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "106",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.7717991666666666,
+      "bounding_box": [
+        5307319.5,
+        -7403507.5,
+        5307544.5,
+        -7401996.5
+      ],
+      "geometry_wkt": "LINESTRING (5307432 -7403395, 5307432 -7402109)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-102_106-036368"
+        ],
+        "original_confidence_band": "HIGH_AMBIGUOUS",
+        "centerline_coords": [
+          [
+            5307432.0,
+            -7403395.0
+          ],
+          [
+            5307432.0,
+            -7402109.0
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Corner junction (dist=159.1mm, angle=90.0deg) with assembly WALL-WALL-GEOM-DE7F2A37 (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5307432 -7403395, 5307432 -7402109)",
+      "wall_faces_wkt": [
+        "LINESTRING (5307319.5 -7403395, 5307319.5 -7402109)",
+        "LINESTRING (5307544.5 -7403395, 5307544.5 -7402109)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 1286.0,
+      "is_exterior": null
+    },
+    {
+      "id": "WALL-WALL-GEOM-EFBAB984",
+      "object_type": "WALL",
+      "primitives": [
+        {
+          "handle": "817",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        },
+        {
+          "handle": "819",
+          "entity_type": "LINE",
+          "source_layer": "0",
+          "block_name": null,
+          "insertion_context": null,
+          "primitive_semantic_type": "UNKNOWN",
+          "classification_confidence": 0.0
+        }
+      ],
+      "source_layers": [
+        "0"
+      ],
+      "source_dxf_types": [
+        "LINE"
+      ],
+      "assembly_method": "GEOMETRIC_INFERENCE",
+      "classification_confidence": 0.7364636955270515,
+      "bounding_box": [
+        5305667.5,
+        -7403507.5,
+        5305892.5,
+        -7402494.0
+      ],
+      "geometry_wkt": "LINESTRING (5305780 -7402606.5, 5305780 -7403395)",
+      "metadata": {
+        "is_seed": false,
+        "contributing_candidate_ids": [
+          "CAND-WALL-817_819-8A68F5"
+        ],
+        "original_confidence_band": "MEDIUM",
+        "centerline_coords": [
+          [
+            5305780.0,
+            -7402606.5
+          ],
+          [
+            5305780.0,
+            -7403395.0
+          ]
+        ],
+        "thickness_mm": 225.0
+      },
+      "diagnostics": [
+        "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-98887BED (thickness match: 225.0mm vs 225.0mm)"
+      ],
+      "wall_centerline_wkt": "LINESTRING (5305780 -7402606.5, 5305780 -7403395)",
+      "wall_faces_wkt": [
+        "LINESTRING (5305892.5 -7402606.5, 5305892.5 -7403395)",
+        "LINESTRING (5305667.5 -7402606.5, 5305667.5 -7403620)"
+      ],
+      "thickness_mm": 225.0,
+      "length_mm": 788.5,
+      "is_exterior": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "NODE-OPEN-001",
+      "node_type": "OPENING_GAP",
+      "point": [
+        5312119.5,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-FC2F6C0B"
+      ],
+      "degree": 1,
+      "metadata": {
+        "gap_id": "GAP-OPN-001",
+        "gap_width_mm": 1200.0
+      }
+    },
+    {
+      "id": "NODE-OPEN-002",
+      "node_type": "OPENING_GAP",
+      "point": [
+        5313319.5,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-03FD3BF0"
+      ],
+      "degree": 1,
+      "metadata": {
+        "gap_id": "GAP-OPN-001",
+        "gap_width_mm": 1200.0
+      }
+    },
+    {
+      "id": "NODE-CORN-003",
+      "node_type": "CORNER",
+      "point": [
+        5318107.0,
+        -7393732.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-B18C86EC",
+        "WALL-WALL-GEOM-D3F747BD"
+      ],
+      "degree": 2,
+      "metadata": {
+        "corner_angle_deg": 90.0
+      }
+    },
+    {
+      "id": "NODE-CORN-004",
+      "node_type": "CORNER",
+      "point": [
+        5313769.8,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-03FD3BF0",
+        "WALL-WALL-GEOM-15111B69"
+      ],
+      "degree": 2,
+      "metadata": {
+        "corner_angle_deg": 90.0
+      }
+    },
+    {
+      "id": "NODE-CORN-005",
+      "node_type": "CORNER",
+      "point": [
+        5307432.0,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-8E5DF748",
+        "WALL-WALL-GEOM-DE7F2A37"
+      ],
+      "degree": 2,
+      "metadata": {
+        "corner_angle_deg": 90.0
+      }
+    },
+    {
+      "id": "NODE-T_JU-006",
+      "node_type": "T_JUNCTION",
+      "point": [
+        5309677.2,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-5125B0A4",
+        "WALL-WALL-GEOM-A3DFC121"
+      ],
+      "degree": 2,
+      "metadata": {
+        "t_angle_deg": 90.0
+      }
+    },
+    {
+      "id": "NODE-UNRE-007",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5317994.5,
+        -7402832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-4A1F8D9E"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-77_7D-C0BD49"
+      }
+    },
+    {
+      "id": "NODE-UNRE-008",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5316471.5,
+        -7402832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-4A1F8D9E"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-79DCBC0F without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-009",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305937.5,
+        -7390821.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-1D745344"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-29081C71 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-010",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5307319.5,
+        -7390821.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-1D745344"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-92_96-C89DD5"
+      }
+    },
+    {
+      "id": "NODE-UNRE-011",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5315372.0,
+        -7402832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-E6997F7E"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-79DCBC0F without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-012",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5313994.5,
+        -7402832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-E6997F7E"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-7E_80-9F2DEF"
+      }
+    },
+    {
+      "id": "NODE-UNRE-013",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5317994.5,
+        -7398832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-E12AEE5B"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-76_7C-549F1D"
+      }
+    },
+    {
+      "id": "NODE-UNRE-014",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5316744.5,
+        -7398832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-E12AEE5B"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-220_230-038176"
+      }
+    },
+    {
+      "id": "NODE-UNRE-015",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5316744.5,
+        -7393732.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-D3F747BD"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-1ED_21F-93EE82"
+      }
+    },
+    {
+      "id": "NODE-UNRE-016",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5303792.5,
+        -7394646.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-68DE941F"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-85_89-87501B"
+      }
+    },
+    {
+      "id": "NODE-UNRE-017",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5304894.5,
+        -7394646.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-68DE941F"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-132_1BE-00EE10"
+      }
+    },
+    {
+      "id": "NODE-UNRE-018",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305780.0,
+        -7401359.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-98887BED"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-10F_433-7A34FC"
+      }
+    },
+    {
+      "id": "NODE-UNRE-019",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305780.0,
+        -7402306.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-98887BED"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-EFBAB984 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-020",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5311195.0,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-CD521B05"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-FC2F6C0B without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-021",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5310559.0,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-CD521B05"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-5125B0A4 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-022",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5311499.0,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-FC2F6C0B"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-CD521B05 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-023",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5308866.5,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-B256A02C"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-5125B0A4 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-024",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5308251.5,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-B256A02C"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-DE7F2A37 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-025",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5309677.2,
+        -7405395.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-A3DFC121"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-A0F_A17-ADA7BE"
+      }
+    },
+    {
+      "id": "NODE-UNRE-026",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5313769.8,
+        -7405395.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-15111B69"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-A1C_FF1-79DB0B"
+      }
+    },
+    {
+      "id": "NODE-UNRE-027",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5307544.5,
+        -7396631.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-62258909"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-105_108-3C7A57"
+      }
+    },
+    {
+      "id": "NODE-ENDP-028",
+      "node_type": "ENDPOINT",
+      "point": [
+        5310696.0,
+        -7396631.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-62258909"
+      ],
+      "degree": 1,
+      "metadata": {
+        "reason": "Dead-end wall termination"
+      }
+    },
+    {
+      "id": "NODE-UNRE-029",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5315769.5,
+        -7393732.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-840F06A1"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-B7_B8-7AA77D"
+      }
+    },
+    {
+      "id": "NODE-UNRE-030",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5314394.5,
+        -7393732.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-840F06A1"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-BF_C1-E9914F"
+      }
+    },
+    {
+      "id": "NODE-UNRE-031",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5315769.5,
+        -7398832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-EE9D692B"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-C5_C6-1FA654"
+      }
+    },
+    {
+      "id": "NODE-UNRE-032",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5314894.5,
+        -7398832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-EE9D692B"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-138_1A4-DB6F05"
+      }
+    },
+    {
+      "id": "NODE-UNRE-033",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5309157.0,
+        -7392184.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-BBE37633"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-1FC_20B-1CD774"
+      }
+    },
+    {
+      "id": "NODE-UNRE-034",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5309157.0,
+        -7391534.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-BBE37633"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-F1_F2-72EDDE"
+      }
+    },
+    {
+      "id": "NODE-UNRE-035",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5316171.5,
+        -7402832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-79DCBC0F"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-4A1F8D9E without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-036",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5315672.0,
+        -7402832.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-79DCBC0F"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-E6997F7E without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-037",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5307947.5,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-DE7F2A37"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-B256A02C without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-038",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5310255.0,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-5125B0A4"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-CD521B05 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-039",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5309170.5,
+        -7403507.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-5125B0A4"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 304.0mm of assembly WALL-WALL-GEOM-B256A02C without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-040",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7392872.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-B18C86EC"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-8C345470 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-041",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305133.0,
+        -7390821.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-29081C71"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-A9DA4A36 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-042",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305637.5,
+        -7390821.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-29081C71"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-1D745344 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-043",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5303792.5,
+        -7390821.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-A9DA4A36"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-86_8A-873801"
+      }
+    },
+    {
+      "id": "NODE-UNRE-044",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5304833.0,
+        -7390821.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-A9DA4A36"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-29081C71 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-045",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7391845.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-8C345470"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 225.0mm of assembly WALL-WALL-GEOM-51BAB92A without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-046",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7392572.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-8C345470"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-B18C86EC without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-047",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7391165.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-51BAB92A"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-E4D56ED3 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-048",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7391620.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-51BAB92A"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 225.0mm of assembly WALL-WALL-GEOM-8C345470 without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-049",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7390865.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-E4D56ED3"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-51BAB92A without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-050",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5318107.0,
+        -7390506.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-E4D56ED3"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-A8_AA-D3CB83"
+      }
+    },
+    {
+      "id": "NODE-UNRE-051",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5307432.0,
+        -7402109.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-8E5DF748"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-81C_822-DC77EA"
+      }
+    },
+    {
+      "id": "NODE-UNRE-052",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305780.0,
+        -7402606.5
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-EFBAB984"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 300.0mm of assembly WALL-WALL-GEOM-98887BED without confirmed junction"
+      }
+    },
+    {
+      "id": "NODE-UNRE-053",
+      "node_type": "UNRESOLVED_JUNCTION",
+      "point": [
+        5305780.0,
+        -7403395.0
+      ],
+      "connected_assembly_ids": [
+        "WALL-WALL-GEOM-EFBAB984"
+      ],
+      "degree": 1,
+      "metadata": {
+        "ambiguity_reason": "Endpoint within 350mm of unassigned candidate CAND-WALL-81A_81B-351267"
+      }
+    }
+  ],
+  "provisional_opening_gaps": [
+    {
+      "id": "GAP-OPN-001",
+      "wall_assembly_ids": [
+        "WALL-WALL-GEOM-03FD3BF0",
+        "WALL-WALL-GEOM-FC2F6C0B"
+      ],
+      "start_point": [
+        5313319.5,
+        -7403507.5
+      ],
+      "end_point": [
+        5312119.5,
+        -7403507.5
+      ],
+      "gap_width_mm": 1200.0,
+      "centerline_coords": [
+        [
+          5313319.5,
+          -7403507.5
+        ],
+        [
+          5312119.5,
+          -7403507.5
+        ]
+      ],
+      "gap_direction": [
+        -1.0,
+        0.0
+      ],
+      "supporting_wall_orientation_deg": 0.0,
+      "wall_endpoints": {
+        "WALL-WALL-GEOM-FC2F6C0B": [
+          5312119.5,
+          -7403507.5
+        ],
+        "WALL-WALL-GEOM-03FD3BF0": [
+          5313319.5,
+          -7403507.5
+        ]
+      },
+      "is_geometrically_consistent": true,
+      "consistency_error_mm": 0.0,
+      "nearby_opening_primitive_handles": [
+        "172",
+        "176",
+        "177",
+        "178",
+        "179",
+        "17A",
+        "17B",
+        "17C",
+        "17D",
+        "17E",
+        "17F",
+        "180",
+        "181",
+        "182",
+        "183",
+        "184",
+        "185",
+        "186",
+        "187",
+        "189",
+        "18A"
+      ],
+      "confidence": 0.9
+    }
+  ],
+  "accepted_ambiguous_extensions": [
+    {
+      "candidate_id": "CAND-WALL-C8_CB-EF7D52",
+      "original_confidence_band": "MEDIUM",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-4A1F8D9E"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=300.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [],
+      "acceptance_confidence": 0.97,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-4A1F8D9E (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-E8_EE-2E55C2",
+      "original_confidence_band": "MEDIUM",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-B256A02C"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=304.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [],
+      "acceptance_confidence": 0.898,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=304.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-B256A02C (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-815_EC-B7FE2F",
+      "original_confidence_band": "HIGH_AMBIGUOUS",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-CD521B05"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=304.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-815_A19-0C02AA"
+      ],
+      "acceptance_confidence": 0.882,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=304.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-CD521B05 (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-BA_BC-558FB9",
+      "original_confidence_band": "HIGH_AMBIGUOUS",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-D3F747BD"
+      ],
+      "topology_evidence": "Corner junction (dist=159.1mm, angle=90.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-BA_FF5-6BC1F0"
+      ],
+      "acceptance_confidence": 0.882,
+      "acceptance_rationale": "Corroborated by Corner junction (dist=159.1mm, angle=90.0deg) with assembly WALL-WALL-GEOM-D3F747BD (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-CE_D3-CC178E",
+      "original_confidence_band": "HIGH_AMBIGUOUS",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-1D745344"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=300.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-CE_D1-A38ED1"
+      ],
+      "acceptance_confidence": 0.882,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-1D745344 (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-E5_E9-F756C4",
+      "original_confidence_band": "MEDIUM",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-15111B69"
+      ],
+      "topology_evidence": "Corner junction (dist=112.5mm, angle=90.0deg)",
+      "thickness_agreement_mm": 0.5,
+      "competing_candidates_rejected": [
+        "CAND-WALL-12C_E5-4537FB"
+      ],
+      "acceptance_confidence": 0.882,
+      "acceptance_rationale": "Corroborated by Corner junction (dist=112.5mm, angle=90.0deg) with assembly WALL-WALL-GEOM-15111B69 (thickness match: 225.0mm vs 224.5mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-CD_D0-FBF03D",
+      "original_confidence_band": "HIGH_AMBIGUOUS",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-29081C71"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=300.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-CD_D2-6FD358"
+      ],
+      "acceptance_confidence": 0.849,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-29081C71 (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-B9_BB-413817",
+      "original_confidence_band": "HIGH_AMBIGUOUS",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-B18C86EC"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=300.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-B9_FF5-A88C12"
+      ],
+      "acceptance_confidence": 0.839,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-B18C86EC (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-A9_AB-8A321F",
+      "original_confidence_band": "MEDIUM",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-8C345470"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=225.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-A9_FF5-F21B1D"
+      ],
+      "acceptance_confidence": 0.882,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=225.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-8C345470 (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-B38_B39-2A4BC3",
+      "original_confidence_band": "MEDIUM",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-51BAB92A"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=300.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-B38_FF5-571A15"
+      ],
+      "acceptance_confidence": 0.882,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-51BAB92A (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-102_106-036368",
+      "original_confidence_band": "HIGH_AMBIGUOUS",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-DE7F2A37"
+      ],
+      "topology_evidence": "Corner junction (dist=159.1mm, angle=90.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-102_853-70496A",
+        "CAND-WALL-102_859-C789DC",
+        "CAND-WALL-102_876-2DF47A",
+        "CAND-WALL-102_87D-3C6389"
+      ],
+      "acceptance_confidence": 0.772,
+      "acceptance_rationale": "Corroborated by Corner junction (dist=159.1mm, angle=90.0deg) with assembly WALL-WALL-GEOM-DE7F2A37 (thickness match: 225.0mm vs 225.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-817_819-8A68F5",
+      "original_confidence_band": "MEDIUM",
+      "supporting_seed_ids": [
+        "WALL-WALL-GEOM-98887BED"
+      ],
+      "topology_evidence": "Local collinear continuation (gap=300.0mm, angle_diff=0.0deg)",
+      "thickness_agreement_mm": 0.0,
+      "competing_candidates_rejected": [
+        "CAND-WALL-817_857-7B0770",
+        "CAND-WALL-817_86D-9A804E",
+        "CAND-WALL-817_872-B75723",
+        "CAND-WALL-817_87A-DDB5E3"
+      ],
+      "acceptance_confidence": 0.736,
+      "acceptance_rationale": "Corroborated by Local collinear continuation (gap=300.0mm, angle_diff=0.0deg) with assembly WALL-WALL-GEOM-98887BED (thickness match: 225.0mm vs 225.0mm)"
+    }
+  ],
+  "long_gap_decisions": [
+    {
+      "candidate_id": "CAND-WALL-C8_CB-EF7D52",
+      "target_assembly_id": "WALL-WALL-GEOM-4A1F8D9E",
+      "gap_distance_mm": 300.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 300.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-E8_EE-2E55C2",
+      "target_assembly_id": "WALL-WALL-GEOM-CD521B05",
+      "gap_distance_mm": 2611.5,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 2611.5mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-E8_EE-2E55C2",
+      "target_assembly_id": "WALL-WALL-GEOM-FC2F6C0B",
+      "gap_distance_mm": 3551.5,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 3551.5mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-E8_EE-2E55C2",
+      "target_assembly_id": "WALL-WALL-GEOM-B256A02C",
+      "gap_distance_mm": 304.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 304.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-815_EC-B7FE2F",
+      "target_assembly_id": "WALL-WALL-GEOM-CD521B05",
+      "gap_distance_mm": 304.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 304.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-CE_D3-CC178E",
+      "target_assembly_id": "WALL-WALL-GEOM-1D745344",
+      "gap_distance_mm": 300.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 300.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-A9_AB-8A321F",
+      "target_assembly_id": "WALL-WALL-GEOM-B18C86EC",
+      "gap_distance_mm": 1252.5,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 1252.5mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-E5_E9-F756C4",
+      "target_assembly_id": "WALL-WALL-GEOM-CD521B05",
+      "gap_distance_mm": 2124.5,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 2124.5mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-E5_E9-F756C4",
+      "target_assembly_id": "WALL-WALL-GEOM-FC2F6C0B",
+      "gap_distance_mm": 1200.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 1200.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-E5_E9-F756C4",
+      "target_assembly_id": "WALL-WALL-GEOM-B256A02C",
+      "gap_distance_mm": 4453.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 4453.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-B38_B39-2A4BC3",
+      "target_assembly_id": "WALL-WALL-GEOM-B18C86EC",
+      "gap_distance_mm": 2007.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 2007.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-8D_90-65AE9B",
+      "target_assembly_id": "WALL-WALL-GEOM-68DE941F",
+      "gap_distance_mm": 2139.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 2139.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-8C_8F-9011CA",
+      "target_assembly_id": "WALL-WALL-GEOM-68DE941F",
+      "gap_distance_mm": 975.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 975.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-CD_D0-FBF03D",
+      "target_assembly_id": "WALL-WALL-GEOM-1D745344",
+      "gap_distance_mm": 1104.5,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 1104.5mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-CD_D0-FBF03D",
+      "target_assembly_id": "WALL-WALL-GEOM-29081C71",
+      "gap_distance_mm": 300.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 300.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-B9_BB-413817",
+      "target_assembly_id": "WALL-WALL-GEOM-B18C86EC",
+      "gap_distance_mm": 300.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 300.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-A9_AB-8A321F",
+      "target_assembly_id": "WALL-WALL-GEOM-8C345470",
+      "gap_distance_mm": 225.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 225.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-B38_B39-2A4BC3",
+      "target_assembly_id": "WALL-WALL-GEOM-8C345470",
+      "gap_distance_mm": 979.5,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 979.5mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-B38_B39-2A4BC3",
+      "target_assembly_id": "WALL-WALL-GEOM-51BAB92A",
+      "gap_distance_mm": 300.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 300.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-F9_FB-EAADC5",
+      "target_assembly_id": "WALL-WALL-GEOM-8E5DF748",
+      "gap_distance_mm": 14314.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 14314.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-103_107-7880DC",
+      "target_assembly_id": "WALL-WALL-GEOM-8E5DF748",
+      "gap_distance_mm": 975.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 975.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-817_819-8A68F5",
+      "target_assembly_id": "WALL-WALL-GEOM-98887BED",
+      "gap_distance_mm": 300.0,
+      "decision": "ACCEPTED_LOCAL_CONTINUATION",
+      "rationale": "Local collinear continuation across gap of 300.0mm <= collinear_extension_max_gap_mm (350.0mm)"
+    },
+    {
+      "candidate_id": "CAND-WALL-91_F0-8C6796",
+      "target_assembly_id": "WALL-WALL-GEOM-8E5DF748",
+      "gap_distance_mm": 9075.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 9075.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-103_10A-AFB359",
+      "target_assembly_id": "WALL-WALL-GEOM-8E5DF748",
+      "gap_distance_mm": 2593.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 2593.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    },
+    {
+      "candidate_id": "CAND-WALL-91_95-D8F6FB",
+      "target_assembly_id": "WALL-WALL-GEOM-8E5DF748",
+      "gap_distance_mm": 9075.0,
+      "decision": "REJECTED_LARGE_GAP",
+      "rationale": "Gap of 9075.0mm exceeds collinear_extension_max_gap_mm (350.0mm); multi-metre extensions rejected"
+    }
+  ],
+  "connected_components": [
+    [
+      "WALL-WALL-GEOM-03FD3BF0",
+      "WALL-WALL-GEOM-15111B69"
+    ],
+    [
+      "WALL-WALL-GEOM-1D745344"
+    ],
+    [
+      "WALL-WALL-GEOM-29081C71"
+    ],
+    [
+      "WALL-WALL-GEOM-4A1F8D9E"
+    ],
+    [
+      "WALL-WALL-GEOM-5125B0A4",
+      "WALL-WALL-GEOM-A3DFC121"
+    ],
+    [
+      "WALL-WALL-GEOM-51BAB92A"
+    ],
+    [
+      "WALL-WALL-GEOM-62258909"
+    ],
+    [
+      "WALL-WALL-GEOM-68DE941F"
+    ],
+    [
+      "WALL-WALL-GEOM-79DCBC0F"
+    ],
+    [
+      "WALL-WALL-GEOM-840F06A1"
+    ],
+    [
+      "WALL-WALL-GEOM-8C345470"
+    ],
+    [
+      "WALL-WALL-GEOM-8E5DF748",
+      "WALL-WALL-GEOM-DE7F2A37"
+    ],
+    [
+      "WALL-WALL-GEOM-98887BED"
+    ],
+    [
+      "WALL-WALL-GEOM-A9DA4A36"
+    ],
+    [
+      "WALL-WALL-GEOM-B18C86EC",
+      "WALL-WALL-GEOM-D3F747BD"
+    ],
+    [
+      "WALL-WALL-GEOM-B256A02C"
+    ],
+    [
+      "WALL-WALL-GEOM-BBE37633"
+    ],
+    [
+      "WALL-WALL-GEOM-CD521B05"
+    ],
+    [
+      "WALL-WALL-GEOM-E12AEE5B"
+    ],
+    [
+      "WALL-WALL-GEOM-E4D56ED3"
+    ],
+    [
+      "WALL-WALL-GEOM-E6997F7E"
+    ],
+    [
+      "WALL-WALL-GEOM-EE9D692B"
+    ],
+    [
+      "WALL-WALL-GEOM-EFBAB984"
+    ],
+    [
+      "WALL-WALL-GEOM-FC2F6C0B"
+    ]
+  ],
+  "topology_warnings": [
+    "Unresolved wall junction at 5317994.5, -7402832.5: Endpoint within 350mm of unassigned candidate CAND-WALL-77_7D-C0BD49",
+    "Unresolved wall junction at 5316471.5, -7402832.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-79DCBC0F without confirmed junction",
+    "Unresolved wall junction at 5305937.5, -7390821.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-29081C71 without confirmed junction",
+    "Unresolved wall junction at 5307319.5, -7390821.5: Endpoint within 350mm of unassigned candidate CAND-WALL-92_96-C89DD5",
+    "Unresolved wall junction at 5315372.0, -7402832.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-79DCBC0F without confirmed junction",
+    "Unresolved wall junction at 5313994.5, -7402832.5: Endpoint within 350mm of unassigned candidate CAND-WALL-7E_80-9F2DEF",
+    "Unresolved wall junction at 5317994.5, -7398832.5: Endpoint within 350mm of unassigned candidate CAND-WALL-76_7C-549F1D",
+    "Unresolved wall junction at 5316744.5, -7398832.5: Endpoint within 350mm of unassigned candidate CAND-WALL-220_230-038176",
+    "Unresolved wall junction at 5316744.5, -7393732.5: Endpoint within 350mm of unassigned candidate CAND-WALL-1ED_21F-93EE82",
+    "Unresolved wall junction at 5303792.5, -7394646.5: Endpoint within 350mm of unassigned candidate CAND-WALL-85_89-87501B",
+    "Unresolved wall junction at 5304894.5, -7394646.5: Endpoint within 350mm of unassigned candidate CAND-WALL-132_1BE-00EE10",
+    "Unresolved wall junction at 5305780.0, -7401359.0: Endpoint within 350mm of unassigned candidate CAND-WALL-10F_433-7A34FC",
+    "Unresolved wall junction at 5305780.0, -7402306.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-EFBAB984 without confirmed junction",
+    "Unresolved wall junction at 5311195.0, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-FC2F6C0B without confirmed junction",
+    "Unresolved wall junction at 5310559.0, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-5125B0A4 without confirmed junction",
+    "Unresolved wall junction at 5311499.0, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-CD521B05 without confirmed junction",
+    "Unresolved wall junction at 5308866.5, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-5125B0A4 without confirmed junction",
+    "Unresolved wall junction at 5308251.5, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-DE7F2A37 without confirmed junction",
+    "Unresolved wall junction at 5309677.2, -7405395.0: Endpoint within 350mm of unassigned candidate CAND-WALL-A0F_A17-ADA7BE",
+    "Unresolved wall junction at 5313769.8, -7405395.0: Endpoint within 350mm of unassigned candidate CAND-WALL-A1C_FF1-79DB0B",
+    "Unresolved wall junction at 5307544.5, -7396631.5: Endpoint within 350mm of unassigned candidate CAND-WALL-105_108-3C7A57",
+    "Dead-end wall termination at 5310696.0, -7396631.5 on assembly ['WALL-WALL-GEOM-62258909']",
+    "Unresolved wall junction at 5315769.5, -7393732.5: Endpoint within 350mm of unassigned candidate CAND-WALL-B7_B8-7AA77D",
+    "Unresolved wall junction at 5314394.5, -7393732.5: Endpoint within 350mm of unassigned candidate CAND-WALL-BF_C1-E9914F",
+    "Unresolved wall junction at 5315769.5, -7398832.5: Endpoint within 350mm of unassigned candidate CAND-WALL-C5_C6-1FA654",
+    "Unresolved wall junction at 5314894.5, -7398832.5: Endpoint within 350mm of unassigned candidate CAND-WALL-138_1A4-DB6F05",
+    "Unresolved wall junction at 5309157.0, -7392184.0: Endpoint within 350mm of unassigned candidate CAND-WALL-1FC_20B-1CD774",
+    "Unresolved wall junction at 5309157.0, -7391534.0: Endpoint within 350mm of unassigned candidate CAND-WALL-F1_F2-72EDDE",
+    "Unresolved wall junction at 5316171.5, -7402832.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-4A1F8D9E without confirmed junction",
+    "Unresolved wall junction at 5315672.0, -7402832.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-E6997F7E without confirmed junction",
+    "Unresolved wall junction at 5307947.5, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-B256A02C without confirmed junction",
+    "Unresolved wall junction at 5310255.0, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-CD521B05 without confirmed junction",
+    "Unresolved wall junction at 5309170.5, -7403507.5: Endpoint within 304.0mm of assembly WALL-WALL-GEOM-B256A02C without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7392872.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-8C345470 without confirmed junction",
+    "Unresolved wall junction at 5305133.0, -7390821.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-A9DA4A36 without confirmed junction",
+    "Unresolved wall junction at 5305637.5, -7390821.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-1D745344 without confirmed junction",
+    "Unresolved wall junction at 5303792.5, -7390821.5: Endpoint within 350mm of unassigned candidate CAND-WALL-86_8A-873801",
+    "Unresolved wall junction at 5304833.0, -7390821.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-29081C71 without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7391845.0: Endpoint within 225.0mm of assembly WALL-WALL-GEOM-51BAB92A without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7392572.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-B18C86EC without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7391165.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-E4D56ED3 without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7391620.0: Endpoint within 225.0mm of assembly WALL-WALL-GEOM-8C345470 without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7390865.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-51BAB92A without confirmed junction",
+    "Unresolved wall junction at 5318107.0, -7390506.5: Endpoint within 350mm of unassigned candidate CAND-WALL-A8_AA-D3CB83",
+    "Unresolved wall junction at 5307432.0, -7402109.0: Endpoint within 350mm of unassigned candidate CAND-WALL-81C_822-DC77EA",
+    "Unresolved wall junction at 5305780.0, -7402606.5: Endpoint within 300.0mm of assembly WALL-WALL-GEOM-98887BED without confirmed junction",
+    "Unresolved wall junction at 5305780.0, -7403395.0: Endpoint within 350mm of unassigned candidate CAND-WALL-81A_81B-351267"
+  ],
+  "source_filename": "favour_ground_floor.dxf",
+  "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+  "schema_version": "1.0.0",
+  "provenance": {
+    "source_filename": "favour_ground_floor.dxf",
+    "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "producing_command": "reconstruct-wall-network",
+    "migration_method": "VERIFIED_MANIFEST_BINDING",
+    "migrated_at": "2026-10-23T22:49:22.462797+00:00"
+  }
+}

@@ -1,0 +1,2313 @@
+{
+  "schema_version": "1.0",
+  "drawings": {
+    "0015EE2554EE99C8B1F9CAC8576E3B51B63F37349C4A1D323A1E970460D0DFCB": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0015EE2554EE99C8B1F9CAC8576E3B51B63F37349C4A1D323A1E970460D0DFCB",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-13T19:00:28.565836"
+    },
+    "02928050B932BFD74D4B80517F628246DAE1D0CAE8EE34528500EA6A04965DFA": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "02928050B932BFD74D4B80517F628246DAE1D0CAE8EE34528500EA6A04965DFA",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-12-01T15:10:35.818496"
+    },
+    "03BFA6271E93AC5CF6F8C416EF0543DCD58EA63CB784A67B0677C11C8F73E237": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "03BFA6271E93AC5CF6F8C416EF0543DCD58EA63CB784A67B0677C11C8F73E237",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T20:15:39.930845"
+    },
+    "0B13D7A88CE7716438C64F03FBD735EA4F930A397493161D5691F5779AB8F682": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0B13D7A88CE7716438C64F03FBD735EA4F930A397493161D5691F5779AB8F682",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-12-01T15:21:27.092523"
+    },
+    "0B9CA2D12BBD87F728C5852C76AFB82FDF70C9B7D986FB9DC9D0AF6E1E1122D7": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0B9CA2D12BBD87F728C5852C76AFB82FDF70C9B7D986FB9DC9D0AF6E1E1122D7",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T15:38:51.000721"
+    },
+    "0C2165A0C97920B61E71C2E0D9BB64ABF5BC0C892A45CA7B3B475A9B6F0CEE5B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0C2165A0C97920B61E71C2E0D9BB64ABF5BC0C892A45CA7B3B475A9B6F0CEE5B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T19:42:57.673990"
+    },
+    "0D3BBA0248C4FD87C9795D2B206525BFDCCDB2D069E933F57A1F27B5945268E8": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0D3BBA0248C4FD87C9795D2B206525BFDCCDB2D069E933F57A1F27B5945268E8",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T12:52:22.367948"
+    },
+    "0E9096ED15B5B4C60F5A35947341F1B4494D93B2924008163688C9209E47BF72": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0E9096ED15B5B4C60F5A35947341F1B4494D93B2924008163688C9209E47BF72",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T08:47:44.141593"
+    },
+    "0EFCB64BAA9928E7F540EC854C781A91B03E31959364A8402B4C78018F36F585": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0EFCB64BAA9928E7F540EC854C781A91B03E31959364A8402B4C78018F36F585",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-12-05T16:20:10.389869"
+    },
+    "0F7D9E70CCB1CC5254038F8AE638AB63BCAB25D228AF78366F6C1384AE4C9EE3": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0F7D9E70CCB1CC5254038F8AE638AB63BCAB25D228AF78366F6C1384AE4C9EE3",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T19:02:12.634698"
+    },
+    "0FA8ECFAB34A8FEBDDD7A951EAE84537206D7A8F3C1C36C86C99636859C3DD25": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "0FA8ECFAB34A8FEBDDD7A951EAE84537206D7A8F3C1C36C86C99636859C3DD25",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T16:04:16.885534"
+    },
+    "103B5EB6DF825E8DE3E9323C77C1FEAA9AC910C9FDCCA908020CD1766F798D29": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "103B5EB6DF825E8DE3E9323C77C1FEAA9AC910C9FDCCA908020CD1766F798D29",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:50:22.831012"
+    },
+    "1111111111111111111111111111111111111111111111111111111111111111": {
+      "source_filename": "legacy_test_drawing.dxf",
+      "source_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "preflight_classification": "SUPPORTED",
+      "detected_units": "millimetres",
+      "supported_features": [],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "BASELINE_VERIFIED",
+      "registered_at": "2026-12-05T16:20:07.667798"
+    },
+    "12957192CD8A54182808C0DEED4ACF27317AD24EFB19BDFDA78140E71BEF3607": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "12957192CD8A54182808C0DEED4ACF27317AD24EFB19BDFDA78140E71BEF3607",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T05:25:12.388016"
+    },
+    "130795ED873843B8260160249BBBF4C0DB05423D48CFE714F6C42512C390C1A8": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "130795ED873843B8260160249BBBF4C0DB05423D48CFE714F6C42512C390C1A8",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T15:10:12.005622"
+    },
+    "159D98AB868DB249A81A5DB205238C5EBDE00E34597090A36A66A9F53EE7FB90": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "159D98AB868DB249A81A5DB205238C5EBDE00E34597090A36A66A9F53EE7FB90",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:51:46.385566"
+    },
+    "168C34D4C43B0295FD7E0BECBC0C57F43BD999C61545B1FACB6DFF9782C7CCD7": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "168C34D4C43B0295FD7E0BECBC0C57F43BD999C61545B1FACB6DFF9782C7CCD7",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-16T19:06:07.901043"
+    },
+    "174CEC7BFCE538C41BAB4CBF142573C698F99C6CDC2A38B5FC286D0A9039CD39": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "174CEC7BFCE538C41BAB4CBF142573C698F99C6CDC2A38B5FC286D0A9039CD39",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T16:49:50.627484"
+    },
+    "177D412309A013ADB5B55735F97E3CAF7A81061566FEA10E9BA4B22B80C27A43": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "177D412309A013ADB5B55735F97E3CAF7A81061566FEA10E9BA4B22B80C27A43",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:03:31.405822"
+    },
+    "17B0E77C852E875115CCB410CCE3198B1DC7A51B6B4B75B16F91F7A8C71847FC": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "17B0E77C852E875115CCB410CCE3198B1DC7A51B6B4B75B16F91F7A8C71847FC",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T15:37:37.074154"
+    },
+    "1A777DE489A8E60C72DE5FEECB70F69BD4981567A62BF81783D6AAC0BF2EDFFA": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "1A777DE489A8E60C72DE5FEECB70F69BD4981567A62BF81783D6AAC0BF2EDFFA",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T10:23:05.653628"
+    },
+    "1CE306C0319547172672D3BB41E20FF2D03602C19DFF958F1421592C0D854AB1": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "1CE306C0319547172672D3BB41E20FF2D03602C19DFF958F1421592C0D854AB1",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T19:18:01.495115"
+    },
+    "1D319B0398211542CE4DE556A6F6756F9FCC2B99BF7B2AF77350C7377AB5601A": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "1D319B0398211542CE4DE556A6F6756F9FCC2B99BF7B2AF77350C7377AB5601A",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-13T19:00:17.508213"
+    },
+    "1FBB9603A555192168CB104652B69A786B481AD32C1850795ED98E901F1D2BCD": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "1FBB9603A555192168CB104652B69A786B481AD32C1850795ED98E901F1D2BCD",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T17:36:03.096997"
+    },
+    "216CA7ED5690D8E15779AC182D73237D5350FE966298F9C23BECF29C55AFA62B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "216CA7ED5690D8E15779AC182D73237D5350FE966298F9C23BECF29C55AFA62B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T14:30:47.511319"
+    },
+    "23FAF26B9D7DF5F186C7E247A9C2F04395994A60EB62FD306AC3141E3CA020C1": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "23FAF26B9D7DF5F186C7E247A9C2F04395994A60EB62FD306AC3141E3CA020C1",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T12:55:35.973707"
+    },
+    "257C0F11F8E100ABAC0F6A3CA9628F7E22C115FA0AA44BBF96056B8A4CFA2FBB": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "257C0F11F8E100ABAC0F6A3CA9628F7E22C115FA0AA44BBF96056B8A4CFA2FBB",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T15:43:46.104070"
+    },
+    "2A3D498795B42ECBAD14413BF6A0EC746182C8BC5FF4A1173150228BAE11ABA7": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "2A3D498795B42ECBAD14413BF6A0EC746182C8BC5FF4A1173150228BAE11ABA7",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-26T01:03:59.683618"
+    },
+    "2D9714201691C03BC7D97801B5EB43FCEBE678CF6E9B384647815B609B2D0999": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "2D9714201691C03BC7D97801B5EB43FCEBE678CF6E9B384647815B609B2D0999",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T13:30:36.877659"
+    },
+    "2E627F8296E8218EDD993EF3940D5C6BBE4D729AC87502E71E4420CF25203A83": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "2E627F8296E8218EDD993EF3940D5C6BBE4D729AC87502E71E4420CF25203A83",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T12:43:05.851564"
+    },
+    "309B56F7F5D1D18CE64C1B65933E7AB266002A3D1E8314F2833E9895D475C5A1": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "309B56F7F5D1D18CE64C1B65933E7AB266002A3D1E8314F2833E9895D475C5A1",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T15:07:08.556259"
+    },
+    "30DCB3108FCEB4F59238825A4E524838240925770D3C60DF504896A7A3197E03": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "30DCB3108FCEB4F59238825A4E524838240925770D3C60DF504896A7A3197E03",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T09:44:44.969353"
+    },
+    "31762AC21054A396487423508EAC698CC47250A0670FF466CDD023DEC9B5F05E": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "31762AC21054A396487423508EAC698CC47250A0670FF466CDD023DEC9B5F05E",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-16T01:28:57.317892"
+    },
+    "327D5E37AA56D3563D32A5268868FBE0EAB3FF0EAC96946D500EBBCAC168AE08": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "327D5E37AA56D3563D32A5268868FBE0EAB3FF0EAC96946D500EBBCAC168AE08",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T01:51:19.311367"
+    },
+    "32B6457F2A4DF58B9A7A24FBAE7E29CDAADD0D3B9D5F964AED4E1D1D7CCA609D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "32B6457F2A4DF58B9A7A24FBAE7E29CDAADD0D3B9D5F964AED4E1D1D7CCA609D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T15:32:50.005249"
+    },
+    "32FB7E890705D56F0AF6B029AB9EC51E7866655B6525EDBE2FE4BF8F25878614": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "32FB7E890705D56F0AF6B029AB9EC51E7866655B6525EDBE2FE4BF8F25878614",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T08:43:48.625357"
+    },
+    "36740A180F6C4E79C769FDCAD16452243C3562303E794339548B6883B1C12661": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "36740A180F6C4E79C769FDCAD16452243C3562303E794339548B6883B1C12661",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T05:00:26.879563"
+    },
+    "37FAC7F7B325E49FFEC67530DF5752CCBCEF4F950B01DA30704D2B09AF5E68CB": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "37FAC7F7B325E49FFEC67530DF5752CCBCEF4F950B01DA30704D2B09AF5E68CB",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T19:10:14.434933"
+    },
+    "3878BBC9C15EBA564AD1B2D1A4743BE8C8151279E9EE49B8019EB3B839D6D16E": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "3878BBC9C15EBA564AD1B2D1A4743BE8C8151279E9EE49B8019EB3B839D6D16E",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T05:58:25.379972"
+    },
+    "39E1486AD26716BCFFE4E219CE937061D94E5106546EFAC6AE064BA5323DBA8F": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "39E1486AD26716BCFFE4E219CE937061D94E5106546EFAC6AE064BA5323DBA8F",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-16T01:29:50.299500"
+    },
+    "3DA8ACBCCE66A94A38ECD2E9B2B1F2569FE79C93CAEA6D03FF957BCE68B1ED0D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "3DA8ACBCCE66A94A38ECD2E9B2B1F2569FE79C93CAEA6D03FF957BCE68B1ED0D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T20:15:02.635752"
+    },
+    "4A2D1F070BD638A853184E28CF7DDBA4B14FC2274CAEEDC8A8B00DD0AE52BB00": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "4A2D1F070BD638A853184E28CF7DDBA4B14FC2274CAEEDC8A8B00DD0AE52BB00",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T16:33:12.589017"
+    },
+    "4AB24EBD8168A6A0796ED66381025779FD8040EE84C1704FBE09DEA50E8B48BD": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "4AB24EBD8168A6A0796ED66381025779FD8040EE84C1704FBE09DEA50E8B48BD",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T04:44:26.560590"
+    },
+    "4D989334D664837396A7FDBB1D59269320E4D994340AA2A5DA7565504320AC30": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "4D989334D664837396A7FDBB1D59269320E4D994340AA2A5DA7565504320AC30",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T13:07:18.546146"
+    },
+    "4F02A79FD8F4BF04ECF7AFA1300D20A169851145F402D1F960F1F69C0FCFC755": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "4F02A79FD8F4BF04ECF7AFA1300D20A169851145F402D1F960F1F69C0FCFC755",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:45:29.562816"
+    },
+    "4F155EFF72BB77508B9FB2E7FA4B539E056C8DE78C1F611057AAEF2CAE89A738": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "4F155EFF72BB77508B9FB2E7FA4B539E056C8DE78C1F611057AAEF2CAE89A738",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T17:28:44.343364"
+    },
+    "556F5E189D3B555035F11DA69C099D16948A8CCB2C4B80E147DF6104359EE661": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "556F5E189D3B555035F11DA69C099D16948A8CCB2C4B80E147DF6104359EE661",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T18:34:19.265970"
+    },
+    "58AF070F11D06DF99BB5EBD85A6053958619513592D9AE50DBF4FD3BD0999CF0": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "58AF070F11D06DF99BB5EBD85A6053958619513592D9AE50DBF4FD3BD0999CF0",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-26T01:23:57.437597"
+    },
+    "596848D5277AB61DC028331683CA60D6DFF82422EE2D5E66557B94BB6C6D09DF": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "596848D5277AB61DC028331683CA60D6DFF82422EE2D5E66557B94BB6C6D09DF",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:23:27.289676"
+    },
+    "59C47FCFA04E8E88D659B067ABDD88AF3D5B46292F2D78C601C3821566D26528": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "59C47FCFA04E8E88D659B067ABDD88AF3D5B46292F2D78C601C3821566D26528",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T15:19:57.359812"
+    },
+    "5A98C78AA83C99557DFA0C3569175CD53CECFCDE334D09FD75A821E1BACD2C88": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "5A98C78AA83C99557DFA0C3569175CD53CECFCDE334D09FD75A821E1BACD2C88",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T15:14:58.957469"
+    },
+    "5E4652C50FD6E4B4FCC570FA8BAA6A4343B5F0C2DA21B7961F88EFA367696BD0": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "5E4652C50FD6E4B4FCC570FA8BAA6A4343B5F0C2DA21B7961F88EFA367696BD0",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:31:43.270543"
+    },
+    "5ED6299AA082E7AA54D4798B82E81C6B05403F255C4E9E67947CBEBC47BC447E": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "5ED6299AA082E7AA54D4798B82E81C6B05403F255C4E9E67947CBEBC47BC447E",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T14:17:02.671723"
+    },
+    "5FA0EE408736678D4663D6DF935B2CA493C5EB99803B844D1D24F2EBFDD4B8D6": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "5FA0EE408736678D4663D6DF935B2CA493C5EB99803B844D1D24F2EBFDD4B8D6",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T19:18:57.018267"
+    },
+    "63D8B85B795598B82AEF298BC54201223C080E3E4C344AE4781AE50124710206": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "63D8B85B795598B82AEF298BC54201223C080E3E4C344AE4781AE50124710206",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T03:56:33.775293"
+    },
+    "648F153E6254E0DFD24EAD61AEEDD36D1C28E5B4DE66EDC877DA2654601431E2": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "648F153E6254E0DFD24EAD61AEEDD36D1C28E5B4DE66EDC877DA2654601431E2",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-12-01T15:24:22.692284"
+    },
+    "64D4A36C8F7B7EA08EC4F4EEBBCC10FD7B15F18FE680AEF16989337418B116F1": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "64D4A36C8F7B7EA08EC4F4EEBBCC10FD7B15F18FE680AEF16989337418B116F1",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T20:23:51.402627"
+    },
+    "65EBCE871A735FD3DF509608AF9F42416A9EC1B7FEE1E6F386D3E29E3B424261": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "65EBCE871A735FD3DF509608AF9F42416A9EC1B7FEE1E6F386D3E29E3B424261",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T15:00:06.642487"
+    },
+    "6B838DE30C26A01868BEAFE88E03C7C98281788D093CF246F1DF36746A51A85D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "6B838DE30C26A01868BEAFE88E03C7C98281788D093CF246F1DF36746A51A85D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T20:35:11.792869"
+    },
+    "6DA707BF351DC192C31968071740132D1B242F7065CF4EC6A36135308DC38356": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "6DA707BF351DC192C31968071740132D1B242F7065CF4EC6A36135308DC38356",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T19:18:41.775158"
+    },
+    "6E39D54E4C2691180697A27BD629F0B1DFCB16B4C819D5AF5245E0534D99310B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "6E39D54E4C2691180697A27BD629F0B1DFCB16B4C819D5AF5245E0534D99310B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T00:31:35.162820"
+    },
+    "6EBB8B97CAECEC86ABB6A51A13BB59D3C5CD59344D51153B442F4E0E369C3DF2": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "6EBB8B97CAECEC86ABB6A51A13BB59D3C5CD59344D51153B442F4E0E369C3DF2",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-26T01:21:06.561228"
+    },
+    "7057906D5AD82ED58622F7B37E00119A95A24844A059F2177EC837761AAD24D0": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "7057906D5AD82ED58622F7B37E00119A95A24844A059F2177EC837761AAD24D0",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-16T01:56:04.921922"
+    },
+    "718B21EBBBC4CF5A6BC9DF08AE163AB9B84A6C12D46C4E9662E5AE60F8AEFE6F": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "718B21EBBBC4CF5A6BC9DF08AE163AB9B84A6C12D46C4E9662E5AE60F8AEFE6F",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T18:59:10.602225"
+    },
+    "73550AA2275ABF6F36A2368EDF30D855C722603A561739C7F68FF54C60785327": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "73550AA2275ABF6F36A2368EDF30D855C722603A561739C7F68FF54C60785327",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:55:41.126586"
+    },
+    "74858603D6BAFDAB43756C1340AE091741F6BFC85F9D9F94A9CCC19B7DF7AF77": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "74858603D6BAFDAB43756C1340AE091741F6BFC85F9D9F94A9CCC19B7DF7AF77",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T14:35:19.177344"
+    },
+    "74D13A386E455648BEC2B56781D43030C7B2CBD8ED8417FEBB2A03AB02F4120A": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "74D13A386E455648BEC2B56781D43030C7B2CBD8ED8417FEBB2A03AB02F4120A",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T19:02:20.545951"
+    },
+    "79E2B559A2F5F69275BA62F71C40674F644ED2C4A43906758AD4E05D6954CC1B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "79E2B559A2F5F69275BA62F71C40674F644ED2C4A43906758AD4E05D6954CC1B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T14:24:46.387990"
+    },
+    "7C0D42C569A9D74C342ABB2A882A971181D83901CF3DB57B89324D71EAA72AC6": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "7C0D42C569A9D74C342ABB2A882A971181D83901CF3DB57B89324D71EAA72AC6",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T17:38:40.262190"
+    },
+    "7DF0484E6330C23D4964327856ED0A54CD3C69B17572D9C30B4B4294568DE24C": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "7DF0484E6330C23D4964327856ED0A54CD3C69B17572D9C30B4B4294568DE24C",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T13:12:37.354239"
+    },
+    "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD": {
+      "source_filename": "favour_ground_floor.dxf",
+      "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "preflight_classification": "SUPPORTED_WITH_LIMITATIONS",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry",
+        "Recurring wall thicknesses: 225mm, 124mm, 152mm, 448mm, 600mm"
+      ],
+      "unsupported_features": [
+        "ELLIPSE"
+      ],
+      "manually_reviewed_sample_walls": [
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "7A"
+      ],
+      "manually_reviewed_sample_doors": [
+        "OBJ-DOOR-GEOM-65C8CDC3",
+        "OBJ-DOOR-GEOM-AC1378A2",
+        "OBJ-DOOR-GEOM-EDE8B7D5"
+      ],
+      "manually_reviewed_sample_windows": [
+        "OBJ-WINDOW-GEOM-77A2AED7",
+        "OBJ-WINDOW-GEOM-5D49BED3"
+      ],
+      "known_non_architectural_samples": [
+        "B49",
+        "5AA",
+        "2A6"
+      ],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "BASELINE_VERIFIED",
+      "registered_at": "2026-10-17T15:44:56.569313",
+      "notes": "Phase 1.5 approved regression baseline drawing (3,280 entities, 28 seed walls, 46 evaluated openings, 21 accepted gaps)."
+    },
+    "7F64D2CDFD824A9AC68A3FE1AFA82493E7F846BE00153CE6FDCFF036565E801E": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "7F64D2CDFD824A9AC68A3FE1AFA82493E7F846BE00153CE6FDCFF036565E801E",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T12:54:20.814237"
+    },
+    "854C0A990AF045A257342DB1029527AFE2D052AA10F5ECAE47C0EFF7B24FB1E6": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "854C0A990AF045A257342DB1029527AFE2D052AA10F5ECAE47C0EFF7B24FB1E6",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T16:36:15.178738"
+    },
+    "85F5A10B1AA1E1B3ABBDE3FAD7B3DDA1C370A944D9929E07A21A5316E2FCFD6B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "85F5A10B1AA1E1B3ABBDE3FAD7B3DDA1C370A944D9929E07A21A5316E2FCFD6B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:58:38.271344"
+    },
+    "865F7ECAAD4F6C09487A5FF69ED0F2DAC25CF5F863C33C5E9B429AA9F7F9AFDD": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "865F7ECAAD4F6C09487A5FF69ED0F2DAC25CF5F863C33C5E9B429AA9F7F9AFDD",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:55:04.853871"
+    },
+    "8883FB59D2284ACBDB71043B714C7C4D14ECFD543BF29C60599A496E49B6457D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "8883FB59D2284ACBDB71043B714C7C4D14ECFD543BF29C60599A496E49B6457D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T20:53:01.467332"
+    },
+    "896DE2AA8D928C5C2C54F065D47067A3B816B7EFFDFEA9BE3268B048F4BDFDC7": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "896DE2AA8D928C5C2C54F065D47067A3B816B7EFFDFEA9BE3268B048F4BDFDC7",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T02:03:43.264344"
+    },
+    "89711B546ED3AD406F90E4223379CCC156829F3EFFCD2110939C7AD3C34E27EB": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "89711B546ED3AD406F90E4223379CCC156829F3EFFCD2110939C7AD3C34E27EB",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:15:37.097565"
+    },
+    "8AFE615811967180B82E5ABDEF29B21353D6AA8CA44F0B1D5F17A1425EA9A2BE": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "8AFE615811967180B82E5ABDEF29B21353D6AA8CA44F0B1D5F17A1425EA9A2BE",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:29:02.329082"
+    },
+    "8E2BC6D423EE77994EF462164B49E848EC342034C9BEF13E021D40FB8D441039": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "8E2BC6D423EE77994EF462164B49E848EC342034C9BEF13E021D40FB8D441039",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T12:57:28.186583"
+    },
+    "8E465B709376C19BBB1A37BDA0CFBF67A2C382A8065772FFDD96D79C55A770BA": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "8E465B709376C19BBB1A37BDA0CFBF67A2C382A8065772FFDD96D79C55A770BA",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T02:49:01.424404"
+    },
+    "92BD6EE72759B2D9883B3D50E8F229CAB86E27FD1B8C0B09FFFC251FCC644E41": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "92BD6EE72759B2D9883B3D50E8F229CAB86E27FD1B8C0B09FFFC251FCC644E41",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:21:52.673385"
+    },
+    "97AC09401950A3D0A3B77B9F434F59176A519D94D74A6EB5E8B57E91F9070593": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "97AC09401950A3D0A3B77B9F434F59176A519D94D74A6EB5E8B57E91F9070593",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T18:57:44.402024"
+    },
+    "984188F75C1486961C4D23ABC83D4F7993DE6054C827225BDE08902EBFF9C910": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "984188F75C1486961C4D23ABC83D4F7993DE6054C827225BDE08902EBFF9C910",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T16:06:54.999658"
+    },
+    "98F4FF61C6397AEF8FB22616C83738CA6BDD47A36FF793F3838B32AAFBE14F7C": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "98F4FF61C6397AEF8FB22616C83738CA6BDD47A36FF793F3838B32AAFBE14F7C",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T15:44:59.487016"
+    },
+    "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2": {
+      "source_filename": "holdout_plan_03.dxf",
+      "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "preflight_classification": "SUPPORTED_WITH_LIMITATIONS",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry",
+        "Recurring wall thicknesses: 112mm, 56mm, 198mm, 234mm, 574mm"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:47:55.669059"
+    },
+    "9B4F049A760278E931CD433E0B39970B634E9DD1CF17CC25EDAEDBA8ACA4BE4B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "9B4F049A760278E931CD433E0B39970B634E9DD1CF17CC25EDAEDBA8ACA4BE4B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T13:27:17.920726"
+    },
+    "A2809B77EFFC8A48DC705F2045837C41C5F06A55014C36BC4E35C20E3C733841": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "A2809B77EFFC8A48DC705F2045837C41C5F06A55014C36BC4E35C20E3C733841",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T04:05:18.948456"
+    },
+    "A2EF24A8EF521F6176EF3331D9C32EA5F80FCDE1ABFBCE298011B2DA0CEB1F13": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "A2EF24A8EF521F6176EF3331D9C32EA5F80FCDE1ABFBCE298011B2DA0CEB1F13",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:13:10.082557"
+    },
+    "A3FC7810CA2F1354744C8DE214A73EE09E74697C6412A0C9D8FBA5F99A919ED2": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "A3FC7810CA2F1354744C8DE214A73EE09E74697C6412A0C9D8FBA5F99A919ED2",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:25:20.198944"
+    },
+    "A5E37665404A422CD091AEC43FFA6D14CE29CC60475A3127574488C96B52B03D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "A5E37665404A422CD091AEC43FFA6D14CE29CC60475A3127574488C96B52B03D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T04:52:41.902295"
+    },
+    "A67A5FA802DC7A1E7F664E334CB88CA1D3BC39AB17107B41EA76B591296AB26D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "A67A5FA802DC7A1E7F664E334CB88CA1D3BC39AB17107B41EA76B591296AB26D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:05:07.725484"
+    },
+    "A7B2D1503A6BC422A80CA8D84E8A925E664E44A5F81C1D3923E4178A0C328F41": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "A7B2D1503A6BC422A80CA8D84E8A925E664E44A5F81C1D3923E4178A0C328F41",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T12:57:39.953523"
+    },
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA": {
+      "source_filename": "test_drawing.dxf",
+      "source_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "preflight_classification": "SUPPORTED_HIGH_CONFIDENCE",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "BASELINE_VERIFIED",
+      "registered_at": "2026-12-05T16:20:10.237922"
+    },
+    "AB4C97071E5443817A994350C749D7A9B770787F0CEF8F95F244C4B69E8A7233": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "AB4C97071E5443817A994350C749D7A9B770787F0CEF8F95F244C4B69E8A7233",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T12:50:43.108653"
+    },
+    "B27F580E4731406CA2CC0FDAE000272D4B756D1A3BF0B8E5566997924BD9E505": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "B27F580E4731406CA2CC0FDAE000272D4B756D1A3BF0B8E5566997924BD9E505",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T15:29:23.045797"
+    },
+    "B5F980D83C6D1EFBA16E8B8E7059591EC492FAE3495CF24C2E96DF37028D125B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "B5F980D83C6D1EFBA16E8B8E7059591EC492FAE3495CF24C2E96DF37028D125B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T19:27:22.748019"
+    },
+    "B67FF56F7B827270086E94AD3399944F531CE8F4B4E04AFB2A658B650AFDF55C": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "B67FF56F7B827270086E94AD3399944F531CE8F4B4E04AFB2A658B650AFDF55C",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T03:58:06.533827"
+    },
+    "B7D21EF5F280BA68F7F8E9D7873CCFFCFA721BE971763D44099EE808ADF6A79D": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "B7D21EF5F280BA68F7F8E9D7873CCFFCFA721BE971763D44099EE808ADF6A79D",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:21:18.073387"
+    },
+    "BD0639B10C82D71956BD73CB81D65A04225AB8832089B9A59C51A79E5F41D7FE": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "BD0639B10C82D71956BD73CB81D65A04225AB8832089B9A59C51A79E5F41D7FE",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T03:27:58.220902"
+    },
+    "BF46AF1171F15E0ADACD2017BA02FA7C5277C4E2845E04A0C50E32A8EF04D641": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "BF46AF1171F15E0ADACD2017BA02FA7C5277C4E2845E04A0C50E32A8EF04D641",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-25T13:02:43.430864"
+    },
+    "C08FF1ADDDAA7E139431435726E1C7A89966A864F1DD69563D53C04856C4C4CB": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "C08FF1ADDDAA7E139431435726E1C7A89966A864F1DD69563D53C04856C4C4CB",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T14:40:45.821015"
+    },
+    "C474A3A4DC11513EA45C92C4CC0B7569486F8AEDE9A83682B1D40D722F6A19D3": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "C474A3A4DC11513EA45C92C4CC0B7569486F8AEDE9A83682B1D40D722F6A19D3",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-12-01T15:37:13.796780"
+    },
+    "C5B586DAE74C7CF4DB300A417C135BCFB6499163387CF9F973E7AB5ECCB9DA0F": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "C5B586DAE74C7CF4DB300A417C135BCFB6499163387CF9F973E7AB5ECCB9DA0F",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T19:00:16.704728"
+    },
+    "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486": {
+      "source_filename": "holdout_plan_02.dxf",
+      "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "preflight_classification": "SUPPORTED_WITH_LIMITATIONS",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry",
+        "Recurring wall thicknesses: 225mm, 52mm, 119mm, 70mm, 351mm"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-17T16:33:36.517874"
+    },
+    "C83E96FD94DFB42EDF14299F21172CF781B82852C20AF565718C081EBBEF7786": {
+      "source_filename": "floorplan.dxf",
+      "source_sha256": "C83E96FD94DFB42EDF14299F21172CF781B82852C20AF565718C081EBBEF7786",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [
+        "Sparse linear geometry (<15 primitives)"
+      ],
+      "manually_reviewed_sample_walls": [
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "manually_reviewed_sample_doors": [
+        "3A",
+        "3C"
+      ],
+      "manually_reviewed_sample_windows": [
+        "3B"
+      ],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-13T18:58:58",
+      "notes": "Minimal test floor plan (11 entities, unclosed or single-line wall layout)."
+    },
+    "CE084E210A65BA2E14D5EE2585D8C3C6A8E29B3DCCA933A5BDD7EB09BDACC797": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "CE084E210A65BA2E14D5EE2585D8C3C6A8E29B3DCCA933A5BDD7EB09BDACC797",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T07:11:45.586575"
+    },
+    "CE60C84F0C67266F9DD855BB7A4D223AE8AE70BDA501BFA19FDD170FF443CC3C": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "CE60C84F0C67266F9DD855BB7A4D223AE8AE70BDA501BFA19FDD170FF443CC3C",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-18T01:57:11.262272"
+    },
+    "CE65370E7D6BF8BF25E9569535E831370AA3C8D6141DE840B1F8A88567501189": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "CE65370E7D6BF8BF25E9569535E831370AA3C8D6141DE840B1F8A88567501189",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T08:58:51.047911"
+    },
+    "D39A485C59F1D64A50B8DB27B6583D4564CFB6AB0FE863AC8087AA4190BC6466": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "D39A485C59F1D64A50B8DB27B6583D4564CFB6AB0FE863AC8087AA4190BC6466",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-23T19:32:06.643910"
+    },
+    "D490435564754FB9B3CEC943A293049D07AC76C8B88F7A7C8B636D154AC64A96": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "D490435564754FB9B3CEC943A293049D07AC76C8B88F7A7C8B636D154AC64A96",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T13:26:32.334588"
+    },
+    "D7645925D2859EE66843D1864213B238D7C6BB13C643AD5E0E08112D418C60A9": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "D7645925D2859EE66843D1864213B238D7C6BB13C643AD5E0E08112D418C60A9",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-16T01:56:49.654505"
+    },
+    "D89A791210DA4FD671DF8CE17D34326F239CC1436B577CF146A6F5C8FF062694": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "D89A791210DA4FD671DF8CE17D34326F239CC1436B577CF146A6F5C8FF062694",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T17:22:43.929086"
+    },
+    "DAEB5871BA92BC4CE05EC94AA60D55A2E80FF78BA8C6847E6D758FDE35AC3885": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "DAEB5871BA92BC4CE05EC94AA60D55A2E80FF78BA8C6847E6D758FDE35AC3885",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-12-01T15:16:30.331585"
+    },
+    "DB99031203ECEBC0B5BA83ED37EA9B26B7462D10FC569877681086A473805DF0": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "DB99031203ECEBC0B5BA83ED37EA9B26B7462D10FC569877681086A473805DF0",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T14:12:19.521709"
+    },
+    "E276E3EB1A80C77BB283C14F3FEA505D56CDB10BAE2189196FEBC8116E0AB83C": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "E276E3EB1A80C77BB283C14F3FEA505D56CDB10BAE2189196FEBC8116E0AB83C",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:43:04.691516"
+    },
+    "E2953EA84F51A8C7401D2E9D9FAE00656960ADBD8CF7C0837944797B0CDBA4A5": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "E2953EA84F51A8C7401D2E9D9FAE00656960ADBD8CF7C0837944797B0CDBA4A5",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T17:25:36.697651"
+    },
+    "E5E2F3CC9664F5FB24E09FB603D3E7AEE544D97FDAED210DDF4EC153CFA1C82E": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "E5E2F3CC9664F5FB24E09FB603D3E7AEE544D97FDAED210DDF4EC153CFA1C82E",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-11-26T12:36:29.946524"
+    },
+    "EC8CD8EC7B759B04858EF6D566B9476E1CB72E2B45299941EDD844B73F3BFB08": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "EC8CD8EC7B759B04858EF6D566B9476E1CB72E2B45299941EDD844B73F3BFB08",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-22T01:35:02.075813"
+    },
+    "EFE1CB42CD12388B96E08966BA94EAAD59B420FA1BD31631A1B9B8E0C9EC123B": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "EFE1CB42CD12388B96E08966BA94EAAD59B420FA1BD31631A1B9B8E0C9EC123B",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T20:21:35.244645"
+    },
+    "F058E88D260C7AC542812F7E14863A1577959D280C7463FCF43749A7D52CAF62": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "F058E88D260C7AC542812F7E14863A1577959D280C7463FCF43749A7D52CAF62",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T14:25:02.658602"
+    },
+    "F0720A4DAC8CA7581ACCDF36DF32361D7671C09CE161A20A375E9E89EB504918": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "F0720A4DAC8CA7581ACCDF36DF32361D7671C09CE161A20A375E9E89EB504918",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-15T20:10:24.526587"
+    },
+    "F330C10A55DFBF59A2B3ADE4BC31D5E48DF746AEE8D85B9FD1EA93E0A4C3AA8A": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "F330C10A55DFBF59A2B3ADE4BC31D5E48DF746AEE8D85B9FD1EA93E0A4C3AA8A",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-24T04:11:14.975346"
+    },
+    "F9DF40F33E6CEB5DE332248655042DE757571EC99EF3B1CAFE1DB09D369D90C9": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "F9DF40F33E6CEB5DE332248655042DE757571EC99EF3B1CAFE1DB09D369D90C9",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-26T01:10:25.504965"
+    },
+    "FD24402F104292C14F5ABAF3F4A5AAE69EA8561AF0C539FAA995DB1495CCF861": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "FD24402F104292C14F5ABAF3F4A5AAE69EA8561AF0C539FAA995DB1495CCF861",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-25T12:45:50.647573"
+    },
+    "FEBA57F841BAEF03D118A2E9417BFA38257AEDC84DE475DB410DE1685DBC56E3": {
+      "source_filename": "cli_test_plan.dxf",
+      "source_sha256": "FEBA57F841BAEF03D118A2E9417BFA38257AEDC84DE475DB410DE1685DBC56E3",
+      "preflight_classification": "DIAGNOSTIC_ONLY",
+      "detected_units": "millimetres",
+      "supported_features": [
+        "Units: millimetres",
+        "Orthogonal 2D geometry"
+      ],
+      "unsupported_features": [],
+      "manually_reviewed_sample_walls": [],
+      "manually_reviewed_sample_doors": [],
+      "manually_reviewed_sample_windows": [],
+      "known_non_architectural_samples": [],
+      "expected_safe_stop_conditions": [],
+      "evaluation_status": "PENDING_REVIEW",
+      "registered_at": "2026-10-13T19:02:02.157807"
+    }
+  }
+}

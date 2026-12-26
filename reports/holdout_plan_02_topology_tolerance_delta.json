@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.1",
+  "phase": "Phase 1.5E2C2R3",
+  "drawing_stem": "holdout_plan_02",
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "decoupled_tolerances": {
+    "physical_endpoint_snap_tolerance_mm": 18.0,
+    "virtual_junction_max_extension_mm": 193.8,
+    "candidate_junction_evidence_tol_mm": 250.0,
+    "display_junction_snap_tol_mm": 56.2
+  },
+  "physical_topology": {
+    "description": "True coincident endpoint clustering within physical drafting noise (<= 18.0 mm)",
+    "wall_assembly_connected_components_count": 65,
+    "wall_nodes_count": 130,
+    "wall_edges_count": 65,
+    "corners_count": 0,
+    "t_junctions_count": 0,
+    "cross_junctions_count": 0,
+    "unresolved_endpoints_count": 130,
+    "degree_distribution": {
+      "1": 130
+    }
+  },
+  "virtual_junction_topology": {
+    "description": "Evidence-based virtual projection bounded by opposing wall thickness envelopes (<= 193.8 mm)",
+    "virtual_connected_components_count": 35,
+    "accepted_virtual_junctions_count": 26,
+    "corners_count": 18,
+    "t_junctions_count": 6,
+    "cross_junctions_count": 2,
+    "unresolved_endpoints_count": 44,
+    "unresolved_endpoint_ratio": 0.3385,
+    "component_reduction_pct": 46.2,
+    "rejected_hypotheses_count": 8447,
+    "aperture_conflicts_rejected_count": 2285,
+    "ambiguous_hypotheses_count": 5,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_for_downstream_synthesis": true
+  },
+  "wall_acceptance_invariance": {
+    "completed_walls_count": 65,
+    "newly_accepted_walls_count": 4,
+    "total_completed_wall_length_mm": 95798.5,
+    "total_unique_wall_primitives": 153,
+    "candidate_selection_ratio": 39.38,
+    "geometric_span_coverage_status": "NOT_AVAILABLE",
+    "status": "STRICTLY_INVARIANT",
+    "explanation": "Wall candidate proposal scoring uses candidate_junction_evidence_tol_mm (250.0 mm), completely decoupled from topology display or endpoint snap tolerances."
+  }
+}

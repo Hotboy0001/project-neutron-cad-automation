@@ -1,0 +1,39 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E3C1",
+    "evaluation_type": "WALL_NETWORK_APERTURE_INTERFERENCE_AUDIT",
+    "timestamp": "2026-10-25T18:19:53.276175+00:00",
+    "source_filename": "holdout_plan_03.dxf",
+    "source_sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "producing_command": "reconstruct-wall-network",
+    "producing_artifact": "reports/holdout_plan_03_wall_network.json",
+    "producing_artifact_sha256": "5D782DD6C73D07EF9ACDE148C0217E38295604ADE520DF57A8E70EABCD5C210E",
+    "schema_version": "1.0",
+    "reconstructed_wall_assemblies_evaluated": 20,
+    "openings_evaluated": 28,
+    "total_pairs_evaluated": 560
+  },
+  "interaction_counts": {
+    "proper centerline crossing": 0,
+    "collinear aperture-interior overlap": 0,
+    "permitted endpoint contact at a jamb": 14,
+    "safe/no contact": 546
+  },
+  "summary": {
+    "proper_centerline_crossings_count": 0,
+    "collinear_aperture_interior_overlaps_count": 0,
+    "permitted_endpoint_contacts_count": 14,
+    "safe_no_contact_count": 546,
+    "reconstructed_wall_crossings_count": 0,
+    "reconstructed_wall_overlaps_count": 0,
+    "audit_verdict": "PASSED_ZERO_WALL_APERTURE_INTERFERENCE",
+    "audit_description": "Zero aperture interference across reconstructed wall network (zero proper centerline crossings and zero collinear aperture-interior overlaps across 20 accepted reconstructed wall assemblies [15 unambiguous seeds and 6 corroborated reconstruction extensions] and 28 opening apertures).",
+    "reconstructed_walls_interference_summary": {
+      "crossings_count": 0,
+      "overlaps_count": 0,
+      "status": "PASSED"
+    }
+  },
+  "collinear_interior_overlaps": [],
+  "centerline_crossings": []
+}

@@ -1,0 +1,76 @@
+{
+  "manifest_type": "TWO_FLANK_APERTURE_SHADOW_ENGINE_VERIFICATION_MANIFEST",
+  "generated_utc": "2026-12-01T20:17:24.842547+00:00",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "invocation": "cad_automation export-two-flank-shadow --dxf input/holdout_plan_02.dxf --expected-dxf-sha256 C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486 --completion-json reports/holdout_plan_02_wall_network_completion.json --output-dir reports/holdout_02_two_flank_engine_evaluation/benchmarks/holdout_01",
+  "post_write_source_invariance_verified": true,
+  "verified_source_hashes": {
+    "input/holdout_plan_02.dxf": {
+      "expected": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "actual": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "matched": true
+    },
+    "reports/holdout_plan_02_wall_network_completion.json": {
+      "expected": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+      "actual": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+      "matched": true
+    },
+    "reports\\holdout_plan_02_wall_network.json": {
+      "expected": "B63869A6FCCAC6EC89C407EEBAE7700AFF3D60C48C1BF3B0648A302F72AE38C4",
+      "actual": "B63869A6FCCAC6EC89C407EEBAE7700AFF3D60C48C1BF3B0648A302F72AE38C4",
+      "matched": true
+    },
+    "reports\\holdout_plan_02_opening_clusters.json": {
+      "expected": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60",
+      "actual": "2F7331B6E11DEE977235887DBA484A56D2A75AC1E054FC977DDD6F15BF2FDA60",
+      "matched": true
+    },
+    "reports\\holdout_plan_02_opening_wall_associations.json": {
+      "expected": "2F8C59DBDAB37137A7B08DFF3500F8BD4F6464EBCA09D8276BDA6E1A7849344A",
+      "actual": "2F8C59DBDAB37137A7B08DFF3500F8BD4F6464EBCA09D8276BDA6E1A7849344A",
+      "matched": true
+    }
+  },
+  "summary": {
+    "evaluated_openings_count": 51,
+    "admitted_count": 0,
+    "verified_unprotected_two_flank_windows_count": 0,
+    "legacy_protected_gap_corroborated_count": 0,
+    "excluded_or_review_count": 51,
+    "stage_difference_count": 0,
+    "tolerances": {
+      "angular_tolerance_deg": 15.0,
+      "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+      "host_corridor_tolerance_mm": 150.0,
+      "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 225.0mm, bounded [75.0, 250.0]mm)",
+      "max_flank_endpoint_distance_mm": 350.0,
+      "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 225.0mm + 12.5mm, bounded [200.0, 500.0]mm)",
+      "aperture_interior_overlap_tolerance_mm": 5.0,
+      "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*225.0mm), bounded <= 15.0mm)",
+      "min_usable_flank_length_mm": 25.0,
+      "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*225.0mm), bounded <= 100.0mm)",
+      "unit_scale_used": 1.0,
+      "detected_unit": "millimetres",
+      "wall_thickness_band_used": "225_PRIMARY",
+      "default_wall_thickness_mm": 225.0
+    }
+  },
+  "wall_network_counts": {
+    "base_completed_walls_count": 65,
+    "evaluated_walls_count": 65,
+    "frozen_associations_count": 51,
+    "preserved_gaps_count": 49
+  },
+  "outputs": {
+    "two_flank_aperture_shadow.json": {
+      "path": "C:\\Users\\joema\\CAD-Automation\\reports\\holdout_02_two_flank_engine_evaluation\\benchmarks\\holdout_01\\two_flank_aperture_shadow.json",
+      "size_bytes": 28866,
+      "sha256": "08B26E9544599766CF3B96C27B28D492A33D33386F16C1CF4ADCDF126FA2F133"
+    },
+    "summary.md": {
+      "path": "C:\\Users\\joema\\CAD-Automation\\reports\\holdout_02_two_flank_engine_evaluation\\benchmarks\\holdout_01\\summary.md",
+      "size_bytes": 1001,
+      "sha256": "EBCA7A5DF4A3D1AFDF9F4FC4F34CE57593DEAC7672AF970CDDEDA5948D17CC40"
+    }
+  }
+}

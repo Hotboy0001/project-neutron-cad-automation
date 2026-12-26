@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "producing_command": "generalization-preflight",
+  "production_timestamp": "2026-10-13T18:58:58.505806",
+  "source_filename": "floorplan.dxf",
+  "source_sha256": "C83E96FD94DFB42EDF14299F21172CF781B82852C20AF565718C081EBBEF7786",
+  "file_size_bytes": 20345,
+  "dxf_version": "AC1024",
+  "capability_classification": "DIAGNOSTIC_ONLY",
+  "classification_reasons": [
+    "Sparse linear geometry (11 linear primitives). Insufficient density for automated wall assembly."
+  ],
+  "safe_stop_triggered": false,
+  "safe_stop_reason": null,
+  "units": {
+    "detected_unit": "millimetres",
+    "scale_to_mm": 1.0,
+    "raw_insunits": 4,
+    "raw_measurement": 1,
+    "raw_lunits": 2,
+    "is_determined": true,
+    "unit_confidence": "HIGH",
+    "warning_message": null
+  },
+  "entity_accounting": {
+    "total_entities_in_document": 11,
+    "model_space_count": 11,
+    "paper_space_count": 0,
+    "block_definition_count": 0,
+    "linear_primitive_count": 11,
+    "is_accounting_balanced": true
+  },
+  "coordinate_extents": {
+    "bounds_mm": [
+      0.0,
+      0.0,
+      5000.0,
+      4000.0
+    ],
+    "width_mm": 5000.0,
+    "height_mm": 4000.0,
+    "center_mm": [
+      2500.0,
+      2000.0
+    ],
+    "origin_offset_distance_mm": 3201.6,
+    "is_large_offset": false,
+    "has_valid_extents": true
+  },
+  "entity_type_distribution": {
+    "LINE": 11
+  },
+  "layer_inventory": [
+    {
+      "name": "A-WALL",
+      "entity_count_msp": 8,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "A-DOOR",
+      "entity_count_msp": 2,
+      "color": 1,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "A-WINDOW",
+      "entity_count_msp": 1,
+      "color": 3,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "0",
+      "entity_count_msp": 0,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    },
+    {
+      "name": "Defpoints",
+      "entity_count_msp": 0,
+      "color": 7,
+      "is_frozen": false,
+      "is_locked": false
+    }
+  ],
+  "block_inventory": [],
+  "model_space_vs_paper_space": {
+    "model_space_entity_count": 11,
+    "paper_space_layout_count": 1,
+    "paper_space_entity_count": 0,
+    "layouts": [
+      {
+        "name": "Layout1",
+        "entity_count": 0
+      }
+    ]
+  },
+  "dominant_geometric_orientations": {
+    "dominant_angles_deg": [
+      0.0,
+      90.0
+    ],
+    "principal_axes_deg": [
+      0.0,
+      90.0
+    ],
+    "plan_rotation_deg": 0.0,
+    "orthogonality_index": 1.0,
+    "is_predominantly_orthogonal": true,
+    "angle_distribution": {
+      "0deg": 16892.0,
+      "90deg": 9000.0
+    }
+  },
+  "recurring_parallel_offset_clusters": [],
+  "probable_drawing_regions": [
+    {
+      "region_id": "REGION-01",
+      "bounds": [
+        0.0,
+        0.0,
+        5000.0,
+        4000.0
+      ],
+      "width_mm": 5000.0,
+      "height_mm": 4000.0,
+      "centroid": [
+        2500.0,
+        2000.0
+      ],
+      "entity_count": 11,
+      "density": 1e-06,
+      "classification": "PRIMARY_ARCHITECTURAL_PLAN"
+    }
+  ],
+  "unsupported_entity_types": [],
+  "detected_risks_and_limitations": [
+    {
+      "category": "NO_RECURRING_WALL_THICKNESS",
+      "severity": "HIGH",
+      "description": "No recurring parallel-offset clusters detected between 50mm and 600mm. Wall face pairing requires dynamic candidate discovery."
+    }
+  ]
+}

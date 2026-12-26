@@ -1,0 +1,223 @@
+{
+  "snapshot_metadata": {
+    "engine_phase": "Phase 1.5E2A: Frozen-Engine Intake and Preflight Evaluation of Real Holdout 01",
+    "timestamp_iso": "2026-10-17T00:30:00Z",
+    "status": "ENGINE_FROZEN",
+    "confirmation": "No production files were modified during Phase 1.5E2A. Production engine is strictly frozen."
+  },
+  "test_baseline": {
+    "test_suite_status": "ALL_PASS",
+    "total_tests_collected": 202,
+    "total_tests_passed": 202,
+    "total_tests_failed": 0,
+    "command": ".venv\\Scripts\\python.exe -m pytest -v",
+    "execution_time_seconds": 8.74
+  },
+  "target_holdout": {
+    "target_name": "Holdout 01",
+    "declared_filename": "holdout_plan_02.dxf",
+    "relative_path": "input/holdout_plan_02.dxf",
+    "file_size_bytes": 962982,
+    "expected_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "pre_intake_verified_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+    "integrity_check": "MATCH_CONFIRMED"
+  },
+  "schema_and_engine_versions": {
+    "cad_automation_version": "1.5.0",
+    "calibration_engine_version": "1.0",
+    "source_manifest_schema_version": "1.0",
+    "evaluation_manifest_schema_version": "1.0",
+    "preflight_schema_version": "1.0"
+  },
+  "capability_gate_configuration": {
+    "supported_units": [
+      "millimetres",
+      "meters",
+      "inches",
+      "feet"
+    ],
+    "unit_confidence_threshold": 0.50,
+    "min_linear_primitive_count": 10,
+    "max_origin_offset_distance_mm": 50000000.0,
+    "min_orthogonality_index": 0.70,
+    "max_plan_rotation_deg": 15.0,
+    "max_unsupported_entity_fraction": 0.10
+  },
+  "production_source_files": [
+    {
+      "path": "src/cad_automation/cli.py",
+      "sha256": "87E4BDCD19BAD7B8221CF7CD4FAD9C1C78722141C1C313163387D82A2321D1A3",
+      "size_bytes": 56822
+    },
+    {
+      "path": "src/cad_automation/config.py",
+      "sha256": "0B9BA0000C955A26AA069C5DED48548A07F60528D36256CFB89CEAE5BFCB8A2A",
+      "size_bytes": 2305
+    },
+    {
+      "path": "src/cad_automation/engine.py",
+      "sha256": "23DB26647CF0EF5DD87F68C5A2C385557BF3B00076BE54D8196AB630158BA411",
+      "size_bytes": 5961
+    },
+    {
+      "path": "src/cad_automation/integrity.py",
+      "sha256": "ECF4DBADB352834513FA291BCB31003A1D27A997ABDD01BEC00C5DFC093E07F8",
+      "size_bytes": 18775
+    },
+    {
+      "path": "src/cad_automation/semantic_resolver.py",
+      "sha256": "25482C13EEAAB917FE92A3E272AB7731F90503047D8952C1DE9D37FCB1F2757A",
+      "size_bytes": 5529
+    },
+    {
+      "path": "src/cad_automation/units.py",
+      "sha256": "DF579C65863B9B3BACFBE0EC9DCAF5F165FB85356B6780E44743E7E61A78F791",
+      "size_bytes": 2856
+    },
+    {
+      "path": "src/cad_automation/__init__.py",
+      "sha256": "684F236C2F0E92364CFAF19669BC6BF72D76A7B0CD3633534D47CAEDF6D984ED",
+      "size_bytes": 88
+    },
+    {
+      "path": "src/cad_automation/__main__.py",
+      "sha256": "82B06DF491BD1CC9CEFF1FFC30F4EB46D0CAAC79AD84E29719DA8CBD601EA67F",
+      "size_bytes": 124
+    },
+    {
+      "path": "src/cad_automation/assembly/association_models.py",
+      "sha256": "4B41040F38A67CC06F9DCD02F934387E92CC735EBBF87F8AFC470ECDE707DB70",
+      "size_bytes": 17625
+    },
+    {
+      "path": "src/cad_automation/assembly/models.py",
+      "sha256": "7303755435D7B56F3E90FFDD1FC26942947D50F3721E214010A3D99C930EBB00",
+      "size_bytes": 15518
+    },
+    {
+      "path": "src/cad_automation/assembly/opening_clustering.py",
+      "sha256": "1259C6044C8E7DF53D2E4B7B7DF521B7DA7529A85EE96688C6897076AA6D8081",
+      "size_bytes": 104295
+    },
+    {
+      "path": "src/cad_automation/assembly/opening_wall_association.py",
+      "sha256": "851A4D3A3C13AFAB3D7C165C46B2174CE2DD0B7FCC57692AFD8418C217DB298F",
+      "size_bytes": 77975
+    },
+    {
+      "path": "src/cad_automation/assembly/wall_candidate.py",
+      "sha256": "AF968C4EC568B7B8A754D80EAAE657AC4CC855EF6B370C2FC8F05BF7EA57EDD7",
+      "size_bytes": 57315
+    },
+    {
+      "path": "src/cad_automation/assembly/wall_network.py",
+      "sha256": "BF20D9B760ED8123FEC067A0B028FB39EFA8563AC222621799345CCEE5F943B6",
+      "size_bytes": 72930
+    },
+    {
+      "path": "src/cad_automation/assembly/wall_network_completion.py",
+      "sha256": "279C9AA35EA8D027760CF5F685AEF0911721D076A78800AC01B0F1BA702DA7B4",
+      "size_bytes": 147060
+    },
+    {
+      "path": "src/cad_automation/assembly/__init__.py",
+      "sha256": "26F9BB6344FCA942C07691329A09E53FD5C4A1C5B11681361BDB918A4BB6EB66",
+      "size_bytes": 1695
+    },
+    {
+      "path": "src/cad_automation/generalization/calibration.py",
+      "sha256": "A67489DD580ED273080920737E139E794AF64004C52105DC00836560DF9874D5",
+      "size_bytes": 15352
+    },
+    {
+      "path": "src/cad_automation/generalization/manifest.py",
+      "sha256": "866526D0ADBB79536A33900C247211DF186D30BDA7E5A806A606948611B8A0FB",
+      "size_bytes": 5214
+    },
+    {
+      "path": "src/cad_automation/generalization/models.py",
+      "sha256": "59E1D1727B3241AF8BF442CB46E0506B118B1240EE4414AB0ED4FC8AC4F4C7A0",
+      "size_bytes": 11625
+    },
+    {
+      "path": "src/cad_automation/generalization/preflight.py",
+      "sha256": "6C609589871FE50F0F4EE1B1E81A0B7184DF2AE18480FA47C8E1516B0DC7B699",
+      "size_bytes": 38507
+    },
+    {
+      "path": "src/cad_automation/generalization/__init__.py",
+      "sha256": "E954BA08481564F7F638F30AA95B265BFD0DAF1A5F17A8F0CF6288DD25F14086",
+      "size_bytes": 1040
+    },
+    {
+      "path": "src/cad_automation/models/geometry.py",
+      "sha256": "E55247D93DC0CBBBD389F8D04B49BDB0FB39D8E97CBFDEA8E66C38B0853B0D53",
+      "size_bytes": 1795
+    },
+    {
+      "path": "src/cad_automation/models/issue.py",
+      "sha256": "9AA682604A8D416FF9F5D2F064B335417036D9135BE0B9E7A2C4B9A3A5E03058",
+      "size_bytes": 5280
+    },
+    {
+      "path": "src/cad_automation/models/__init__.py",
+      "sha256": "46C5AD1EBD7E350153AB49F4C68CD86CB05A39652CDA7028D6093D49C80DFBF4",
+      "size_bytes": 514
+    },
+    {
+      "path": "src/cad_automation/normalization/normalizer.py",
+      "sha256": "2D8F23618E26E36213F0269AD403CCE0886C48A209BBDF7F5725B675AD998580",
+      "size_bytes": 5408
+    },
+    {
+      "path": "src/cad_automation/normalization/__init__.py",
+      "sha256": "B92F39CF929B650A3220466244D6118631AA7DDA68C818F5122181E5927F9375",
+      "size_bytes": 143
+    },
+    {
+      "path": "src/cad_automation/parser/dxf_parser.py",
+      "sha256": "23EEF5CDAD607A9FFD5BC8EA2F70283A13CD2D4E9AC50281CEF0952FC1FA3965",
+      "size_bytes": 5845
+    },
+    {
+      "path": "src/cad_automation/parser/__init__.py",
+      "sha256": "D11A96FDC5BC440D9FD5EFF4CA38AEB05AAD2A07591D150122987F67DCC46D2D",
+      "size_bytes": 131
+    },
+    {
+      "path": "src/cad_automation/reporting/report_generator.py",
+      "sha256": "AFD33931A6D4B216849F50BBC4978947BC77DDD2F74314255FFF27AD396DD5AD",
+      "size_bytes": 6618
+    },
+    {
+      "path": "src/cad_automation/reporting/__init__.py",
+      "sha256": "7B3DE3DAD3E264AA766FBE2DA9D51E77478617963A410C4FBEC4E4F082BBFC64",
+      "size_bytes": 126
+    },
+    {
+      "path": "src/cad_automation/validators/base.py",
+      "sha256": "83EDEB46A42A1AE794D15FEF838BC11A7FE4CD90114EEDAEFB5C3F2D7A7E85CF",
+      "size_bytes": 2051
+    },
+    {
+      "path": "src/cad_automation/validators/duplicates.py",
+      "sha256": "EE946A838ECC8A250F7DDB17284B6CD71DA9A12C0159684EEC6CF8B4D85ADF14",
+      "size_bytes": 9573
+    },
+    {
+      "path": "src/cad_automation/validators/openings.py",
+      "sha256": "A38C03E9CD16BCC7535A2C78806104C2263CD738021675B5B48F800F2E16B635",
+      "size_bytes": 7647
+    },
+    {
+      "path": "src/cad_automation/validators/walls.py",
+      "sha256": "304C0E49E1F960F3959C57055B3C4C8F46B40C27FF8B11C60B76D3ABC61286AD",
+      "size_bytes": 10259
+    },
+    {
+      "path": "src/cad_automation/validators/__init__.py",
+      "sha256": "5F3FA915EAD867D79DC66636177844F7A7F8DEA90338B999A5280D5C5DB0E803",
+      "size_bytes": 431
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5301067.5 -7406120.0 19652.0 20825.0" width="1920" height="1080" style="background:#1e1e1e; font-family:monospace;">
+<defs>
+  <style>
+    .seed-wall { stroke: #666666; stroke-width: 40; stroke-linecap: round; opacity: 0.6; }
+    .retained-wall { stroke: #2ecc71; stroke-width: 50; stroke-linecap: round; opacity: 0.85; }
+    .restored-wall { stroke: #00bcd4; stroke-width: 55; stroke-linecap: round; opacity: 0.95; }
+    .demoted-wall { stroke: #e74c3c; stroke-width: 45; stroke-dasharray: 60,30; stroke-linecap: round; opacity: 0.9; }
+    .gap-confirmed { stroke: #f39c12; stroke-width: 60; stroke-linecap: square; }
+    .legend-text { fill: #ffffff; font-size: 320px; }
+  </style>
+</defs>
+<!-- Title & Legend -->
+<g transform="translate(5301567.5, -7404620.0)">
+  <text x="0" y="0" class="legend-text" font-weight="bold" font-size="450px" fill="#ffffff">PHASE 1.5E1R1: WALL-NETWORK DRIFT RECONCILIATION OVERLAY</text>
+  <line x1="0" y1="500" x2="800" y2="500" class="seed-wall" />
+  <text x="1000" y="550" class="legend-text">Immutable Seed Walls (28 assemblies)</text>
+  <line x1="0" y1="1000" x2="800" y2="1000" class="retained-wall" />
+  <text x="1000" y="1050" class="legend-text">Retained Accepted Walls (25 assemblies)</text>
+  <line x1="0" y1="1500" x2="800" y2="1500" class="restored-wall" />
+  <text x="1000" y="1550" class="legend-text">Restored Accepted Wall DD4CC979 (1 assembly, 1107mm)</text>
+  <line x1="0" y1="2000" x2="800" y2="2000" class="demoted-wall" />
+  <text x="1000" y="2050" class="legend-text">Demoted Objects -> REVIEW_REQUIRED (4544BF9D, 43170B3E, 60EABEDC, D8BFAA55, A7D1E9D4)</text>
+  <line x1="0" y1="2500" x2="800" y2="2500" class="gap-confirmed" />
+  <text x="1000" y="2550" class="legend-text">Preserved Opening Gaps (21 accepted)</text>
+</g>
+<!-- Geometry Layers -->
+<g id="seeds">
+  <line x1="5317994.5" y1="-7402832.5" x2="5316471.5" y2="-7402832.5" class="seed-wall"><title>WALL-WALL-GEOM-4A1F8D9E</title></line>
+  <line x1="5305937.5" y1="-7390821.5" x2="5307319.5" y2="-7390821.5" class="seed-wall"><title>WALL-WALL-GEOM-1D745344</title></line>
+  <line x1="5315372.0" y1="-7402832.5" x2="5313994.5" y2="-7402832.5" class="seed-wall"><title>WALL-WALL-GEOM-E6997F7E</title></line>
+  <line x1="5317994.5" y1="-7398832.5" x2="5316744.5" y2="-7398832.5" class="seed-wall"><title>WALL-WALL-GEOM-E12AEE5B</title></line>
+  <line x1="5317994.5" y1="-7393732.5" x2="5316744.5" y2="-7393732.5" class="seed-wall"><title>WALL-WALL-GEOM-D3F747BD</title></line>
+  <line x1="5303792.5" y1="-7394646.5" x2="5304894.5" y2="-7394646.5" class="seed-wall"><title>WALL-WALL-GEOM-68DE941F</title></line>
+  <line x1="5305780.0" y1="-7401359.0" x2="5305780.0" y2="-7402306.5" class="seed-wall"><title>WALL-WALL-GEOM-98887BED</title></line>
+  <line x1="5311195.0" y1="-7403507.5" x2="5310559.0" y2="-7403507.5" class="seed-wall"><title>WALL-WALL-GEOM-CD521B05</title></line>
+  <line x1="5312119.5" y1="-7403507.5" x2="5311499.0" y2="-7403507.5" class="seed-wall"><title>WALL-WALL-GEOM-FC2F6C0B</title></line>
+  <line x1="5308866.5" y1="-7403507.5" x2="5308251.5" y2="-7403507.5" class="seed-wall"><title>WALL-WALL-GEOM-B256A02C</title></line>
+  <line x1="5309677.2" y1="-7403620.0" x2="5309677.2" y2="-7405395.0" class="seed-wall"><title>WALL-WALL-GEOM-A3DFC121</title></line>
+  <line x1="5313769.8" y1="-7403620.0" x2="5313769.8" y2="-7405395.0" class="seed-wall"><title>WALL-WALL-GEOM-15111B69</title></line>
+  <line x1="5307544.5" y1="-7396631.5" x2="5310696.0" y2="-7396631.5" class="seed-wall"><title>WALL-WALL-GEOM-62258909</title></line>
+  <line x1="5315769.5" y1="-7393732.5" x2="5314394.5" y2="-7393732.5" class="seed-wall"><title>WALL-WALL-GEOM-840F06A1</title></line>
+  <line x1="5315769.5" y1="-7398832.5" x2="5314894.5" y2="-7398832.5" class="seed-wall"><title>WALL-WALL-GEOM-EE9D692B</title></line>
+  <line x1="5309157.0" y1="-7392184.0" x2="5309157.0" y2="-7391534.0" class="seed-wall"><title>WALL-WALL-GEOM-BBE37633</title></line>
+  <line x1="5316171.5" y1="-7402832.5" x2="5315672.0" y2="-7402832.5" class="seed-wall"><title>WALL-WALL-GEOM-79DCBC0F</title></line>
+  <line x1="5307947.5" y1="-7403507.5" x2="5307544.5" y2="-7403507.5" class="seed-wall"><title>WALL-WALL-GEOM-DE7F2A37</title></line>
+  <line x1="5310255.0" y1="-7403507.5" x2="5309170.5" y2="-7403507.5" class="seed-wall"><title>WALL-WALL-GEOM-5125B0A4</title></line>
+  <line x1="5318107.0" y1="-7392872.5" x2="5318107.0" y2="-7393620.0" class="seed-wall"><title>WALL-WALL-GEOM-B18C86EC</title></line>
+  <line x1="5305133.0" y1="-7390821.5" x2="5305637.5" y2="-7390821.5" class="seed-wall"><title>WALL-WALL-GEOM-29081C71</title></line>
+  <line x1="5313769.5" y1="-7403507.5" x2="5313319.5" y2="-7403507.5" class="seed-wall"><title>WALL-WALL-GEOM-03FD3BF0</title></line>
+  <line x1="5303792.5" y1="-7390821.5" x2="5304833.0" y2="-7390821.5" class="seed-wall"><title>WALL-WALL-GEOM-A9DA4A36</title></line>
+  <line x1="5318107.0" y1="-7391845.0" x2="5318107.0" y2="-7392572.5" class="seed-wall"><title>WALL-WALL-GEOM-8C345470</title></line>
+  <line x1="5318107.0" y1="-7391165.5" x2="5318107.0" y2="-7391620.0" class="seed-wall"><title>WALL-WALL-GEOM-51BAB92A</title></line>
+  <line x1="5318107.0" y1="-7390865.5" x2="5318107.0" y2="-7390506.5" class="seed-wall"><title>WALL-WALL-GEOM-E4D56ED3</title></line>
+  <line x1="5307432.0" y1="-7403395.0" x2="5307432.0" y2="-7402109.0" class="seed-wall"><title>WALL-WALL-GEOM-8E5DF748</title></line>
+  <line x1="5305780.0" y1="-7402606.5" x2="5305780.0" y2="-7403395.0" class="seed-wall"><title>WALL-WALL-GEOM-EFBAB984</title></line>
+</g>
+<g id="accepted_walls">
+  <line x1="5317994.5" y1="-7391732.5" x2="5313269.5" y2="-7391732.5" class="retained-wall"><title>WALL-WALL-GEOM-1E23A1A6 (4725.0mm)</title></line>
+  <line x1="5307544.5" y1="-7391421.5" x2="5309044.5" y2="-7391421.5" class="retained-wall"><title>WALL-WALL-GEOM-30DE925B (1500.0mm)</title></line>
+  <line x1="5309902.0" y1="-7405563.8" x2="5313656.5" y2="-7405563.8" class="retained-wall"><title>WALL-WALL-GEOM-7ECCB673 (3754.5mm)</title></line>
+  <line x1="5314282.0" y1="-7393845.0" x2="5314282.0" y2="-7397445.0" class="retained-wall"><title>WALL-WALL-GEOM-893ECE82 (3600.0mm)</title></line>
+  <line x1="5303680.0" y1="-7401134.0" x2="5303680.0" y2="-7390934.0" class="retained-wall"><title>WALL-WALL-GEOM-F03A30E9 (10200.0mm)</title></line>
+  <line x1="5315882.0" y1="-7391845.0" x2="5315882.0" y2="-7398720.0" class="retained-wall"><title>WALL-WALL-GEOM-41A23BF1 (6875.0mm)</title></line>
+  <line x1="5313882.0" y1="-7398720.0" x2="5313882.0" y2="-7403395.0" class="retained-wall"><title>WALL-WALL-GEOM-687AD5FD (4675.0mm)</title></line>
+  <line x1="5310657.0" y1="-7393259.0" x2="5310657.0" y2="-7387345.0" class="retained-wall"><title>WALL-WALL-GEOM-B512CD82 (5914.0mm)</title></line>
+  <line x1="5313157.0" y1="-7391620.0" x2="5313157.0" y2="-7387345.0" class="retained-wall"><title>WALL-WALL-GEOM-C28C2FD5 (4275.0mm)</title></line>
+  <line x1="5303792.5" y1="-7401246.5" x2="5307319.5" y2="-7401246.5" class="retained-wall"><title>WALL-WALL-GEOM-01D16CEC (3527.0mm)</title></line>
+  <line x1="5305757.0" y1="-7397534.0" x2="5305757.0" y2="-7394759.0" class="retained-wall"><title>WALL-WALL-GEOM-EA8CA35C (2775.0mm)</title></line>
+  <line x1="5315294.5" y1="-7397332.5" x2="5317994.5" y2="-7397332.5" class="retained-wall"><title>WALL-WALL-GEOM-0F21EFB8 (2700.0mm)</title></line>
+  <line x1="5316607.0" y1="-7388017.0" x2="5316607.0" y2="-7389745.0" class="retained-wall"><title>WALL-WALL-GEOM-04249DCA (1728.0mm)</title></line>
+  <line x1="5307544.5" y1="-7393146.5" x2="5309269.5" y2="-7393146.5" class="retained-wall"><title>WALL-WALL-GEOM-C869F583 (1725.0mm)</title></line>
+  <line x1="5310769.5" y1="-7389507.5" x2="5311856.0" y2="-7389507.5" class="retained-wall"><title>WALL-WALL-GEOM-4FEBA449 (1086.5mm)</title></line>
+  <line x1="5307544.5" y1="-7387907.5" x2="5317994.5" y2="-7387907.5" class="retained-wall"><title>WALL-WALL-GEOM-DF391AF4 (10450.0mm)</title></line>
+  <line x1="5307544.5" y1="-7387401.2" x2="5313044.5" y2="-7387401.2" class="retained-wall"><title>WALL-WALL-GEOM-D6B95FF2 (5500.0mm)</title></line>
+  <line x1="5303792.5" y1="-7397646.5" x2="5307319.5" y2="-7397646.5" class="retained-wall"><title>WALL-WALL-GEOM-146869C6 (3527.0mm)</title></line>
+  <line x1="5303792.5" y1="-7396146.5" x2="5305644.5" y2="-7396146.5" class="retained-wall"><title>WALL-WALL-GEOM-5667462E (1852.0mm)</title></line>
+  <line x1="5317994.5" y1="-7389632.5" x2="5316494.5" y2="-7389632.5" class="retained-wall"><title>WALL-WALL-GEOM-B62DACF3 (1500.0mm)</title></line>
+  <line x1="5305300.0" y1="-7392246.8" x2="5303945.0" y2="-7392246.8" class="retained-wall"><title>WALL-WALL-GEOM-83F8D292 (1355.0mm)</title></line>
+  <line x1="5305237.5" y1="-7396704.5" x2="5305237.5" y2="-7395597.5" class="restored-wall"><title>WALL-WALL-GEOM-DD4CC979 (1107.0mm)</title></line>
+  <line x1="5304352.5" y1="-7392702.5" x2="5304352.5" y2="-7400237.5" class="retained-wall"><title>WALL-WALL-GEOM-FEAE112E (7535.0mm)</title></line>
+  <line x1="5317438.5" y1="-7395166.0" x2="5317438.5" y2="-7400827.5" class="retained-wall"><title>WALL-WALL-GEOM-8FEFD371 (5661.5mm)</title></line>
+  <line x1="5309902.0" y1="-7405788.8" x2="5313656.5" y2="-7405788.8" class="retained-wall"><title>WALL-WALL-GEOM-1165AFCD (3754.5mm)</title></line>
+  <line x1="5304095.8" y1="-7395370.5" x2="5304095.8" y2="-7396970.0" class="retained-wall"><title>WALL-WALL-GEOM-A2F88B10 (1599.5mm)</title></line>
+</g>
+<g id="demoted_objects">
+  <line x1="5317614.2" y1="-7389412.0" x2="5317614.2" y2="-7389178.0" class="demoted-wall"><title>DEMOTED: WALL-WALL-GEOM-4544BF9D (76.5mm thk, 234.0mm len)</title></line>
+  <line x1="5316057.0" y1="-7391980.0" x2="5316057.0" y2="-7392263.5" class="demoted-wall"><title>DEMOTED: WALL-WALL-GEOM-43170B3E (80.0mm thk, 283.5mm len)</title></line>
+  <line x1="5316380.5" y1="-7391980.0" x2="5316380.5" y2="-7392263.5" class="demoted-wall"><title>DEMOTED: WALL-WALL-GEOM-60EABEDC (81.0mm thk, 283.5mm len)</title></line>
+  <line x1="5305124.8" y1="-7396601.0" x2="5305124.8" y2="-7395701.0" class="demoted-wall"><title>DEMOTED: WALL-WALL-GEOM-D8BFAA55 (100.5mm thk, 900.0mm len)</title></line>
+  <line x1="5304780.5" y1="-7395597.5" x2="5304780.5" y2="-7396601.0" class="demoted-wall"><title>DEMOTED: WALL-WALL-GEOM-A7D1E9D4 (102.0mm thk, 1003.5mm len)</title></line>
+</g>
+<g id="opening_gaps">
+  <line x1="5306164.4" y1="-7394646.5" x2="5306988.6" y2="-7394646.5" class="gap-confirmed"><title>GAP-EXP-002 (PROVISIONAL_GAP)</title></line>
+  <line x1="5314863.6" y1="-7398832.5" x2="5314039.4" y2="-7398832.5" class="gap-confirmed"><title>GAP-EXP-003 (PROVISIONAL_GAP)</title></line>
+  <line x1="5309157.0" y1="-7393004.8" x2="5309157.0" y2="-7392178.7" class="gap-confirmed"><title>GAP-EXP-009 (PROVISIONAL_GAP)</title></line>
+  <line x1="5305780.0" y1="-7402306.5" x2="5305780.0" y2="-7402609.5" class="gap-confirmed"><title>GAP-EXP-021 (CONFIRMED_GAP)</title></line>
+  <line x1="5304833.0" y1="-7390821.5" x2="5305133.0" y2="-7390821.5" class="gap-confirmed"><title>GAP-EXP-022 (CONFIRMED_GAP)</title></line>
+  <line x1="5305637.5" y1="-7390821.5" x2="5305937.5" y2="-7390821.5" class="gap-confirmed"><title>GAP-EXP-023 (CONFIRMED_GAP)</title></line>
+  <line x1="5308247.5" y1="-7403507.5" x2="5307947.5" y2="-7403507.5" class="gap-confirmed"><title>GAP-EXP-025 (CONFIRMED_GAP)</title></line>
+  <line x1="5309166.5" y1="-7403507.5" x2="5308866.5" y2="-7403507.5" class="gap-confirmed"><title>GAP-EXP-026 (CONFIRMED_GAP)</title></line>
+  <line x1="5310555.0" y1="-7403507.5" x2="5310255.0" y2="-7403507.5" class="gap-confirmed"><title>GAP-EXP-027 (CONFIRMED_GAP)</title></line>
+  <line x1="5311495.0" y1="-7403507.5" x2="5311195.0" y2="-7403507.5" class="gap-confirmed"><title>GAP-EXP-028 (CONFIRMED_GAP)</title></line>
+  <line x1="5315672.0" y1="-7402832.5" x2="5315372.0" y2="-7402832.5" class="gap-confirmed"><title>GAP-EXP-029 (CONFIRMED_GAP)</title></line>
+  <line x1="5311856.0" y1="-7389507.5" x2="5313056.0" y2="-7389507.5" class="gap-confirmed"><title>GAP-EXP-030 (CONFIRMED_GAP)</title></line>
+  <line x1="5316471.5" y1="-7402832.5" x2="5316171.5" y2="-7402832.5" class="gap-confirmed"><title>GAP-EXP-035 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7401036.0" x2="5318107.0" y2="-7401805.5" class="gap-confirmed"><title>GAP-EXP-036 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7395803.0" x2="5318107.0" y2="-7396732.5" class="gap-confirmed"><title>GAP-EXP-038 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7394628.0" x2="5318107.0" y2="-7395305.5" class="gap-confirmed"><title>GAP-EXP-039 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7400349.0" x2="5318107.0" y2="-7400649.0" class="gap-confirmed"><title>GAP-EXP-041 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7397800.5" x2="5318107.0" y2="-7398400.5" class="gap-confirmed"><title>GAP-EXP-042 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7392572.5" x2="5318107.0" y2="-7392875.5" class="gap-confirmed"><title>GAP-EXP-043 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7390865.5" x2="5318107.0" y2="-7391165.5" class="gap-confirmed"><title>GAP-EXP-044 (CONFIRMED_GAP)</title></line>
+  <line x1="5318107.0" y1="-7390206.5" x2="5318107.0" y2="-7390506.5" class="gap-confirmed"><title>GAP-EXP-045 (CONFIRMED_GAP)</title></line>
+</g>
+</svg>

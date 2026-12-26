@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0",
+  "producing_command": "generalization-preflight",
+  "production_timestamp": "2026-10-17T15:44:41.435413",
+  "source_filename": "holdout_plan_02.dxf",
+  "source_sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+  "file_size_bytes": 962982,
+  "dxf_version": "AC1032",
+  "audit_summary": {
+    "root_cause_of_original_discrepancy": "All 14 DIMENSION entities in model space had DXF group code 12 (block translation insert origin) set to (15018208.01, 6934757.88), which was erroneously parsed as a model-space bounding vertex rather than an anonymous block translation origin.",
+    "overall_graphical_bounds_mm": [
+      20521715.1,
+      -394950.5,
+      20537715.1,
+      -379124.4
+    ],
+    "overall_graphical_dimensions_mm": [
+      16000.0,
+      15826.0
+    ],
+    "architectural_linework_bounds_mm": [
+      20521715.1,
+      -394950.5,
+      20537715.1,
+      -380687.4
+    ],
+    "architectural_linework_dimensions_mm": [
+      16000.0,
+      14263.1
+    ],
+    "door_window_geometry_bounds_mm": [
+      20521715.1,
+      -394950.5,
+      20537715.1,
+      -380687.4
+    ],
+    "door_window_geometry_dimensions_mm": [
+      16000.0,
+      14263.1
+    ],
+    "annotation_control_point_bounds_mm": [
+      20521715.1,
+      -394462.4,
+      20537715.1,
+      -379124.4
+    ],
+    "annotation_control_point_dimensions_mm": [
+      16000.0,
+      15337.9
+    ],
+    "primary_architectural_region_bounds_mm": [
+      20521715.1,
+      -394687.4,
+      20537715.1,
+      -380687.4
+    ],
+    "primary_architectural_region_dimensions_mm": [
+      16000.0,
+      14000.0
+    ],
+    "primary_architectural_centroid_mm": [
+      20529715.1,
+      -387687.4
+    ],
+    "origin_offset_distance_mm": 20533375.4
+  },
+  "extreme_coordinate_sources": {
+    "min_x": {
+      "value_mm": 20521715.1,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "96",
+        "97",
+        "98",
+        "99",
+        "9A"
+      ]
+    },
+    "max_x": {
+      "value_mm": 20537715.1,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "79",
+        "7A",
+        "7B",
+        "7C",
+        "7D"
+      ]
+    },
+    "min_y": {
+      "value_mm": -394950.5,
+      "entity_type": "ARC",
+      "sample_handles": [
+        "1D7"
+      ]
+    },
+    "max_y": {
+      "value_mm": -379124.4,
+      "entity_type": "DIMENSION",
+      "sample_handles": [
+        "412"
+      ]
+    }
+  },
+  "architectural_extreme_coordinate_sources": {
+    "min_x": {
+      "value_mm": 20521715.1,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "96",
+        "97",
+        "98",
+        "99",
+        "9A"
+      ]
+    },
+    "max_x": {
+      "value_mm": 20537715.1,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "79",
+        "7A",
+        "7B",
+        "7C",
+        "7D"
+      ]
+    },
+    "min_y": {
+      "value_mm": -394950.5,
+      "entity_type": "ARC",
+      "sample_handles": [
+        "1D7"
+      ]
+    },
+    "max_y": {
+      "value_mm": -380687.4,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "79",
+        "A0",
+        "BA",
+        "BF",
+        "D4"
+      ]
+    }
+  },
+  "door_window_extreme_coordinate_sources": {
+    "min_x": {
+      "value_mm": 20521715.1,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "2CD",
+        "2CF",
+        "2D0",
+        "2D1",
+        "2D2"
+      ]
+    },
+    "max_x": {
+      "value_mm": 20537715.1,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "2D6",
+        "2D7",
+        "2D8",
+        "2D9",
+        "2DA"
+      ]
+    },
+    "min_y": {
+      "value_mm": -394950.5,
+      "entity_type": "ARC",
+      "sample_handles": [
+        "1D7"
+      ]
+    },
+    "max_y": {
+      "value_mm": -380687.4,
+      "entity_type": "LINE",
+      "sample_handles": [
+        "2E8",
+        "2E9",
+        "2EA",
+        "2EB",
+        "2EC"
+      ]
+    }
+  },
+  "annotation_extreme_coordinate_sources": {
+    "min_x": {
+      "value_mm": 20521715.1,
+      "entity_type": "DIMENSION",
+      "sample_handles": [
+        "412",
+        "423"
+      ]
+    },
+    "max_x": {
+      "value_mm": 20537715.1,
+      "entity_type": "DIMENSION",
+      "sample_handles": [
+        "412"
+      ]
+    },
+    "min_y": {
+      "value_mm": -394462.4,
+      "entity_type": "DIMENSION",
+      "sample_handles": [
+        "405"
+      ]
+    },
+    "max_y": {
+      "value_mm": -379124.4,
+      "entity_type": "DIMENSION",
+      "sample_handles": [
+        "412"
+      ]
+    }
+  },
+  "outlier_entities": [
+    {
+      "handle": "14C",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "15D",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "16C",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "17B",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3A8",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3B5",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3C2",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3CF",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3DE",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3EB",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "3F8",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "405",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "412",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    },
+    {
+      "handle": "423",
+      "entity_type": "DIMENSION",
+      "layer": "0",
+      "role": "DIMENSION_BLOCK_INSERTION_BASE_POINT",
+      "coordinates": [
+        15018208.0,
+        6934757.9
+      ],
+      "distance_from_primary_centroid_mm": 9164874.0,
+      "description": "AutoCAD dimension block transformation origin (group code 12) referencing anonymous block definition."
+    }
+  ],
+  "normalization_translation": {
+    "normalization_required": true,
+    "offset_x_mm": 20529715.1,
+    "offset_y_mm": -387687.4,
+    "formula": "world_coordinate = local_coordinate + normalization_offset",
+    "inverse_formula": "local_coordinate = world_coordinate - normalization_offset",
+    "reference_frame": "PRIMARY_ARCHITECTURAL_REGION_CENTROID"
+  }
+}

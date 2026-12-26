@@ -1,0 +1,109 @@
+{
+  "audit_metadata": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "evaluation_type": "WALL_NETWORK_COMPLETION_CONSISTENCY_AUDIT",
+    "timestamp": "2026-10-25T17:22:42.804582+00:00",
+    "source_filename": "favour_ground_floor.dxf",
+    "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+    "producing_command": "complete-wall-network",
+    "producing_artifact": "reports\\favour_ground_floor_wall_network_completion.json",
+    "producing_artifact_sha256": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+    "schema_version": "1.0"
+  },
+  "dependency_closure_audit": {
+    "status": "VERIFIED",
+    "total_dependencies_verified": 3,
+    "total_dependencies_required": 3,
+    "dependencies": {
+      "seed_wall_network": {
+        "path": "reports\\favour_ground_floor_wall_network.json",
+        "source_filename": "favour_ground_floor.dxf",
+        "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+        "artifact_sha256": "2BAF9ED16DBD40DFABAC68F5DE5A30999F503318738CBAA9773635EE5B8101F4",
+        "artifact_schema_version": "1.0.0",
+        "producing_command": "reconstruct-wall-network",
+        "verification_status": "VERIFIED",
+        "status": "VERIFIED"
+      },
+      "opening_clusters": {
+        "path": "reports\\favour_ground_floor_opening_clusters.json",
+        "source_filename": "favour_ground_floor.dxf",
+        "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+        "artifact_sha256": "41F5C7E85097CE9E2927ED5040B1F0BF4E4CA3C9232A0B847DE5CAC738518080",
+        "artifact_schema_version": "1.0.0",
+        "producing_command": "cluster-openings",
+        "verification_status": "VERIFIED",
+        "status": "VERIFIED"
+      },
+      "opening_wall_associations": {
+        "path": "reports\\favour_ground_floor_opening_wall_associations.json",
+        "source_filename": "favour_ground_floor.dxf",
+        "source_sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+        "artifact_sha256": "1793E840B13C3216723661D7DBEF7225DEF09CD1CDF1D2B336E2DAF0B1C121FC",
+        "artifact_schema_version": "1.0.0",
+        "producing_command": "associate-openings",
+        "verification_status": "VERIFIED",
+        "status": "VERIFIED"
+      }
+    },
+    "discrepancies": []
+  },
+  "geometry_reconciliation_audit": {
+    "seed_wall_count": 28,
+    "newly_accepted_wall_count": 28,
+    "total_completed_wall_count": 56,
+    "seed_centerline_length_mm": 28650.0,
+    "newly_accepted_centerline_length_mm": 87233.0,
+    "total_completed_centerline_length_mm": 115883.0,
+    "total_unique_wall_primitives": 214,
+    "status": "VERIFIED_EXACT_RECONCILIATION"
+  },
+  "coverage_truthfulness_audit": {
+    "status": "VERIFIED_TRUTHFUL",
+    "geometric_span_coverage_status": "NOT_AVAILABLE",
+    "geometric_span_coverage_pct": null,
+    "candidate_hypothesis_length_selection_ratio": 21.81,
+    "primitive_participation_coverage_pct": 23.34,
+    "description": "Candidate hypothesis selection ratio truthfully reported; geometric span coverage confirmed NOT_AVAILABLE with null numeric fields."
+  },
+  "gap_reconciliation_audit": {
+    "total_gap_records": 45,
+    "accepted_gaps_count": 5,
+    "ambiguous_gaps_count": 12,
+    "review_gaps_count": 16,
+    "rejected_geometry_gaps_count": 12,
+    "status": "VERIFIED_ACCEPTED_GAPS_PASS_INVARIANTS",
+    "discrepancies": []
+  },
+  "topology_reconciliation_audit": {
+    "status": "VERIFIED",
+    "applied_junction_snap_tol_mm": 56.5,
+    "wall_assembly_connected_components_count": 40,
+    "wall_nodes_count": 16,
+    "wall_edges_count": 16,
+    "corners_count": 7,
+    "t_junctions_count": 9,
+    "cross_junctions_count": 0,
+    "unresolved_endpoints_count": 89,
+    "degree_distribution": {},
+    "topology_agreement_with_completion_json": true,
+    "discrepancies": []
+  },
+  "overall_evaluation_conclusion": {
+    "phase": "Phase 1.5E2C2R3R1",
+    "status": "PASSED_WITH_REVIEW_FINDINGS",
+    "topology_agreement": true,
+    "dependencies_verified": true,
+    "accepted_gaps_count": 5,
+    "retained_seed_overlaps_count": 0,
+    "newly_accepted_walls_crossings_count": 0,
+    "newly_accepted_walls_overlaps_count": 0,
+    "review_gaps_count": 16,
+    "ambiguous_gaps_count": 12,
+    "rejected_geometry_gaps_count": 12,
+    "virtual_junctions_count": 16,
+    "virtual_connected_components_count": 40,
+    "topology_readiness_status": "RECONSTRUCTED_WITH_REVIEW_FINDINGS",
+    "readiness_for_downstream_synthesis": true
+  }
+}

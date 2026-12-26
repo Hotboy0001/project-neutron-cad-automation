@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "audit_phase": "Phase 1.5E3D2R2: Holdout-02 Completion Truthfulness and Fail-Closed Readiness Closure Audit",
+  "timestamp_iso": "2026-11-25T18:26:28.278229+00:00",
+  "target_drawing": {
+    "path": "input/holdout_plan_03.dxf",
+    "sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+    "match": true
+  },
+  "authorized_dxfs": {
+    "holdout_plan_03": {
+      "path": "input/holdout_plan_03.dxf",
+      "sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "match": true
+    },
+    "authorized_source_plan_03": {
+      "path": "C:/Users/joema/Documents/favour plan 03.dxf",
+      "sha256": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "match": true
+    },
+    "favour_ground_floor": {
+      "path": "input/favour_ground_floor.dxf",
+      "sha256": "7F50533552A8D90A2A2C20265A395664ED44A7D34FB939B17FF8E03C713F2CBD",
+      "match": true
+    },
+    "holdout_plan_02": {
+      "path": "input/holdout_plan_02.dxf",
+      "sha256": "C604C32983ECCCC64E32A80484BDB986C8E6E803113E206AA7897721BF254486",
+      "match": true
+    }
+  },
+  "completion_artifact": {
+    "path": "reports/holdout_plan_03_wall_network_completion.json",
+    "sha256": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+    "evaluation_phase": "Phase 1.5E3D2 / E3D2R2",
+    "geometry_and_metric_invariance": {
+      "seed_wall_count": 20,
+      "newly_accepted_wall_count": 9,
+      "total_completed_wall_count": 29,
+      "total_completed_wall_length_mm": 43838.5,
+      "total_unique_wall_primitives": 73,
+      "valid_preserved_gaps_count": 2,
+      "full_network_interference_crossings": 0,
+      "full_network_interference_overlaps": 0,
+      "non_drift_verified": true
+    }
+  },
+  "phase_label_closure": {
+    "obsolete_phase_absent_in_src": true,
+    "obsolete_phase_absent_in_holdout_02_audits": true,
+    "expected_phase_label": "Phase 1.5E3D2 / E3D2R2",
+    "dependent_audit_bindings": {
+      "reports/holdout_plan_03_gap_bracketing_geometry_audit.json": {
+        "sha256": "129DF4EF6B34596EC259A6A584C9422676A237B338291851CE708E0C3C399B97",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": true
+      },
+      "reports/holdout_plan_03_full_network_aperture_interference_audit.json": {
+        "sha256": "B4D0DE278C1E9CFB47141F5E9F2555F0B2328F9CA0EF4B1496C3C1FC354F8A92",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": true
+      },
+      "reports/holdout_plan_03_wall_network_completion_consistency_audit.json": {
+        "sha256": "3AF2404186370B677053540519DDB0EB6607B637796BEA7FF84BEFD8C7A6DF20",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": true
+      },
+      "reports/holdout_plan_03_virtual_junction_audit.json": {
+        "sha256": "CD8FFA77B4FC66155EF673DEFE2B1E53D6C112325D85E6375388F1CD3F6328BD",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": true
+      },
+      "reports/holdout_plan_03_topology_quality_audit.json": {
+        "sha256": "86B2808F5785A33D50C743F9630100C860B1FB1E18A1C2776437934445814521",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": true
+      },
+      "reports/holdout_plan_03_endpoint_incidence_audit.json": {
+        "sha256": "E49F08EB655B825CA85E27EF6A01B2973DB7A4CED6F78BA643BB24FB7D68E970",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": "N/A"
+      },
+      "reports/holdout_plan_03_aggregate_synthesis_readiness_audit.json": {
+        "sha256": "12FA31A38A60E29D6B402430A040BFD142F92193604214CD8A1FB720D0C656A3",
+        "phase": "Phase 1.5E3D2 / E3D2R2",
+        "producing_artifact_sha256_match": true
+      }
+    }
+  },
+  "pre_completion_association_baseline_verification": {
+    "dependency_artifact_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+    "serialized_dependency_sha256": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+    "canonical_content_hash": "2D9CE9E711C829468749C117F04B3E02B99623771767655F293CC320801034A1",
+    "record_count": 28,
+    "status_counts": {
+      "REJECTED_OPENING_REVIEW": 1,
+      "PROVISIONAL_HOST": 10,
+      "UNHOSTED_NETWORK_COVERAGE": 6,
+      "REJECTED_GEOMETRIC_MISMATCH": 10,
+      "AMBIGUOUS_HOST": 1
+    },
+    "all_28_records_equal_by_opening_id_and_canonical_json": true,
+    "per_record_checks": [
+      {
+        "index": 0,
+        "opening_id": "OBJ-DOOR-GEOM-5DD0CD64",
+        "status": "REJECTED_OPENING_REVIEW",
+        "canonical_sha256": "5955834D3FF948615230608975D18AC922D1A5A13B5E9107B61F8848866656C1",
+        "equal": true
+      },
+      {
+        "index": 1,
+        "opening_id": "OBJ-DOOR-GEOM-6264E427",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "057E5295EB99B66D622F2CEFBEE70D6ADE13450C4E9A39FBDAB28E1A012891DD",
+        "equal": true
+      },
+      {
+        "index": 2,
+        "opening_id": "OBJ-DOOR-GEOM-D0EB6D75",
+        "status": "UNHOSTED_NETWORK_COVERAGE",
+        "canonical_sha256": "3658E55110A2D69DF371E88050B284A2F79C410C0A22015E7C5911D52BC4576A",
+        "equal": true
+      },
+      {
+        "index": 3,
+        "opening_id": "OBJ-DOOR-GEOM-B286295C",
+        "status": "UNHOSTED_NETWORK_COVERAGE",
+        "canonical_sha256": "41593A67902BCFAF65DE7DBC97231FDF8853D076745630F0E7704DE52407D530",
+        "equal": true
+      },
+      {
+        "index": 4,
+        "opening_id": "OBJ-DOOR-GEOM-69B6B179",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "72585889B704721321A885A800DD6AF58AD55F26501157DABE9280C558E84797",
+        "equal": true
+      },
+      {
+        "index": 5,
+        "opening_id": "OBJ-DOOR-GEOM-9D7CB3FA",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "B57EAC52650954AF35FE8EFC8485EA84C241D8C447CE2A3107FBBFE440DFEEBE",
+        "equal": true
+      },
+      {
+        "index": 6,
+        "opening_id": "OBJ-DOOR-GEOM-CF82FF57",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "623C720AD4223A0E5BA042D4001556C827339816E2EF5BF7E66AEE4DAC24DD7F",
+        "equal": true
+      },
+      {
+        "index": 7,
+        "opening_id": "OBJ-DOOR-GEOM-A5A1281C",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "E63813E84213D43F0D11A435DD8D5E16627B9412775B001D84F9962AAEE3AA3C",
+        "equal": true
+      },
+      {
+        "index": 8,
+        "opening_id": "OBJ-DOOR-GEOM-216C7A8A",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "BA65AEFA530538FB33D30ECBC3262D1ACB53FEFA21F6AE852DD615247B7AA13E",
+        "equal": true
+      },
+      {
+        "index": 9,
+        "opening_id": "OBJ-DOOR-GEOM-3301C152",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "A2E4E4FC38B313953DB1C5E580327B058AF06805F2E47AA0BB03AC4C012E7AAB",
+        "equal": true
+      },
+      {
+        "index": 10,
+        "opening_id": "OBJ-DOOR-GEOM-EFDD232D",
+        "status": "UNHOSTED_NETWORK_COVERAGE",
+        "canonical_sha256": "D5D827117EF72FF7CEA80F8C630E9C96B5409B8FDB19242C7554F130D529A536",
+        "equal": true
+      },
+      {
+        "index": 11,
+        "opening_id": "OBJ-DOOR-GEOM-27DC1DCA",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "49D4F66C783882BD1A3DF03AB8D5FE6D26D513D86FDF39DA658710B66DC6058E",
+        "equal": true
+      },
+      {
+        "index": 12,
+        "opening_id": "OBJ-WINDOW-GEOM-EC862C6C",
+        "status": "UNHOSTED_NETWORK_COVERAGE",
+        "canonical_sha256": "DE3B251CF51C327645435AC377010DF3A28DA57F12C7D144932F5F5DB8D92D26",
+        "equal": true
+      },
+      {
+        "index": 13,
+        "opening_id": "OBJ-WINDOW-GEOM-B87BE43E",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "E566FD2BE081E0426CBAFF9D93B48228A0D491E095B5A3801AB1AA7EDA20459E",
+        "equal": true
+      },
+      {
+        "index": 14,
+        "opening_id": "OBJ-WINDOW-GEOM-4FA42B65",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "75DA7C933EE24DCB29CA8BC557528364E88893A9B627713B00BB817658D339F7",
+        "equal": true
+      },
+      {
+        "index": 15,
+        "opening_id": "OBJ-WINDOW-GEOM-A0C09B7C",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "66444AE8657B779ED241400E8E37D37DBDD9D9EE7B28A27B56510F502BD50C54",
+        "equal": true
+      },
+      {
+        "index": 16,
+        "opening_id": "OBJ-WINDOW-GEOM-8C98AF93",
+        "status": "UNHOSTED_NETWORK_COVERAGE",
+        "canonical_sha256": "F5E6E96B06C91386CA08654AD9D7E806372B45D2B9B0BD99AADF25355136A878",
+        "equal": true
+      },
+      {
+        "index": 17,
+        "opening_id": "OBJ-WINDOW-GEOM-10D7B59F",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "34241DA4C2D9155C589D7CA007D5DE921F938365BC22B0CA1D89104FEAF37097",
+        "equal": true
+      },
+      {
+        "index": 18,
+        "opening_id": "OBJ-WINDOW-GEOM-581C2A07",
+        "status": "AMBIGUOUS_HOST",
+        "canonical_sha256": "38F60CADCD3EB3E6519C8256C440EBFB29F20F9688913C6448C7C1F2D2F299B8",
+        "equal": true
+      },
+      {
+        "index": 19,
+        "opening_id": "OBJ-WINDOW-GEOM-B29710D2",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "51684E500E4134DA10BEB894A77C09DB40CBB288DC13567E91E5E8B1D0F27248",
+        "equal": true
+      },
+      {
+        "index": 20,
+        "opening_id": "OBJ-WINDOW-GEOM-F5C2DE6F",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "73B3207FFBE9AFB8F6D8EB189418472EB8A5392675435DF6FD56876E50D23DB1",
+        "equal": true
+      },
+      {
+        "index": 21,
+        "opening_id": "OBJ-WINDOW-GEOM-61774476",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "E34272C501392457AC7BEF3C22AC230D135243019873DB646F637A1EF952B314",
+        "equal": true
+      },
+      {
+        "index": 22,
+        "opening_id": "OBJ-WINDOW-GEOM-05E20792",
+        "status": "REJECTED_GEOMETRIC_MISMATCH",
+        "canonical_sha256": "E8054AD767AFC5F2A3547F5A7D0CA1701E1B57C177435CB8166647CEE881410A",
+        "equal": true
+      },
+      {
+        "index": 23,
+        "opening_id": "OBJ-WINDOW-GEOM-851A3F7D",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "E672222DE75F9B68EE489BB68F488340A489BBE98549ADC03B44C02C25271833",
+        "equal": true
+      },
+      {
+        "index": 24,
+        "opening_id": "OBJ-WINDOW-GEOM-AFE6CD09",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "C69D1DAA458D70A2FF323338AFB6D6B5F1CF3951191DFAF9520C06ACF9329802",
+        "equal": true
+      },
+      {
+        "index": 25,
+        "opening_id": "OBJ-WINDOW-GEOM-7952E1A3",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "F525FB877645D92636880F7C8C7F325FB3D32EA89DD367351EF3B30063C66F41",
+        "equal": true
+      },
+      {
+        "index": 26,
+        "opening_id": "OBJ-WINDOW-GEOM-E9B1A295",
+        "status": "PROVISIONAL_HOST",
+        "canonical_sha256": "C5574F82F8A981BE7B3FB00533664AC732E58B64EB07C47C124298984674BF33",
+        "equal": true
+      },
+      {
+        "index": 27,
+        "opening_id": "OBJ-WINDOW-GEOM-709122E9",
+        "status": "UNHOSTED_NETWORK_COVERAGE",
+        "canonical_sha256": "6620DC14CB6B7046C849021051C9F38A7C41046899B9D5B93809CD98FA63AF19",
+        "equal": true
+      }
+    ]
+  },
+  "fail_closed_readiness_verification": {
+    "shadow_completion_geometry_status": "SHADOW_COMPLETION_GEOMETRY_PASSED",
+    "overall_synthesis_ready": false,
+    "downstream_semantic_synthesis_ready": false,
+    "downstream_semantic_synthesis_status": "REVIEW_REQUIRED",
+    "downstream_automatic_correction_allowed": false,
+    "readiness_verdict": "REVIEW_REQUIRED",
+    "topology_review_findings": [
+      "35/58 physical endpoints remain unresolved (ratio=0.6034)",
+      "15 virtual connected component(s) remain",
+      "5 isolated single-wall component(s) require manual/visual topology review"
+    ],
+    "is_geometry_collision_failure": false
+  },
+  "hypothesis_count_qualification_verification": {
+    "legacy_unqualified_field_removed": true,
+    "qualified_field_name": "rejected_virtual_junction_aperture_conflict_hypotheses_count",
+    "rejected_virtual_junction_aperture_conflict_hypotheses_count": 317,
+    "final_network_improper_interactions_count": 0
+  },
+  "regression_and_holdout_01_invariance": {
+    "favour_ground_floor_completion_sha256": "88733AFC7926C3A4A4B899110ED028FBD00DBB75945FA375D78D1FF0B16E8EC3",
+    "holdout_plan_02_completion_sha256": "9D5D6FACA2B451DB520ED507A5DA0FBE20AF4256AC3FBD1585CE045538EBA93F",
+    "live_metrics": {
+      "favour_ground_floor": {
+        "total_completed_wall_count": 56,
+        "total_completed_wall_length_mm": 115883.0,
+        "total_unique_wall_primitives": 214
+      },
+      "holdout_plan_02": {
+        "total_completed_wall_count": 65,
+        "total_completed_wall_length_mm": 95798.5,
+        "total_unique_wall_primitives": 153
+      }
+    },
+    "invariant_verified": true
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "manifest_type": "TWO_FLANK_APERTURE_SHADOW_ENGINE_VERIFICATION_MANIFEST",
+  "generated_utc": "2026-12-01T20:37:50.108761+00:00",
+  "production_readiness_gate": "REVIEW_REQUIRED",
+  "invocation": "cad_automation export-two-flank-shadow --dxf input/holdout_plan_03.dxf --expected-dxf-sha256 9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2 --completion-json reports/holdout_plan_03_wall_network_completion.json --output-dir reports/holdout_02_two_flank_engine_evaluation_v2 --shadow-comparison-json reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json --expected-shadow-comparison-sha256 A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+  "post_write_source_invariance_verified": true,
+  "verified_source_hashes": {
+    "input/holdout_plan_03.dxf": {
+      "expected": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "actual": "9956A3BAF1EEACCAA6AF1ABF440117F59836CC4A81323687BA4C557D5B0C11F2",
+      "matched": true
+    },
+    "reports/holdout_plan_03_wall_network_completion.json": {
+      "expected": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+      "actual": "97269B9563C3D92840273D86EE314A9097554192DEE8488366A4073D4AFC5CD4",
+      "matched": true
+    },
+    "reports\\holdout_plan_03_wall_network.json": {
+      "expected": "5D782DD6C73D07EF9ACDE148C0217E38295604ADE520DF57A8E70EABCD5C210E",
+      "actual": "5D782DD6C73D07EF9ACDE148C0217E38295604ADE520DF57A8E70EABCD5C210E",
+      "matched": true
+    },
+    "reports\\holdout_plan_03_opening_clusters.json": {
+      "expected": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+      "actual": "FB0CD2F5A52FF9EDD7A5BDEDBF5BD4F0065D19CCE44E5E1FA5ED0A9C331B5A0F",
+      "matched": true
+    },
+    "reports\\holdout_plan_03_opening_wall_associations.json": {
+      "expected": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "actual": "D37B2B13CD66488CA0CFEBF1BCA3F28ADB3BF0833F2A507A5DE69A23B4423334",
+      "matched": true
+    },
+    "reports/holdout_02_window_gate_fix_codex_verify/holdout_plan_03_shadow_comparison.json": {
+      "expected": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+      "actual": "A2BECE1A0AC7DC18A3B98791A02CC609316A1717150D6B7C41BFED3AC4C9AEA4",
+      "matched": true
+    }
+  },
+  "summary": {
+    "evaluated_openings_count": 28,
+    "admitted_count": 9,
+    "verified_unprotected_two_flank_windows_count": 7,
+    "legacy_protected_gap_corroborated_count": 2,
+    "excluded_or_review_count": 19,
+    "stage_difference_count": 6,
+    "tolerances": {
+      "angular_tolerance_deg": 15.0,
+      "angular_tolerance_provenance": "calibration.tolerances.opening_wall_angle_tolerance_deg (bounded [5.0, 25.0] deg)",
+      "host_corridor_tolerance_mm": 75.6,
+      "host_corridor_tolerance_provenance": "Derived from active wall thickness band ((2/3) * 113.4mm, bounded [75.0, 250.0]mm)",
+      "max_flank_endpoint_distance_mm": 200.0,
+      "max_flank_endpoint_distance_provenance": "Derived from active wall thickness band (1.5 * 113.4mm + 12.5mm, bounded [200.0, 500.0]mm)",
+      "aperture_interior_overlap_tolerance_mm": 5.0,
+      "aperture_interior_overlap_tolerance_provenance": "Derived from drafting alignment threshold (max(5.0mm, 0.022*113.4mm), bounded <= 15.0mm)",
+      "min_usable_flank_length_mm": 25.0,
+      "min_usable_flank_length_provenance": "Derived from minimum wall fragment threshold (max(25.0mm, 0.1*113.4mm), bounded <= 100.0mm)",
+      "unit_scale_used": 1.0,
+      "detected_unit": "millimetres",
+      "wall_thickness_band_used": "113_PRIMARY",
+      "default_wall_thickness_mm": 113.4
+    }
+  },
+  "wall_network_counts": {
+    "base_completed_walls_count": 29,
+    "evaluated_walls_count": 35,
+    "frozen_associations_count": 28,
+    "preserved_gaps_count": 26
+  },
+  "outputs": {
+    "two_flank_aperture_shadow.json": {
+      "path": "C:\\Users\\joema\\CAD-Automation\\reports\\holdout_02_two_flank_engine_evaluation_v2\\two_flank_aperture_shadow.json",
+      "size_bytes": 63325,
+      "sha256": "553856503A03CC14303D820115E91DF311846089FF820B42D680C94CB2DA8533"
+    },
+    "summary.md": {
+      "path": "C:\\Users\\joema\\CAD-Automation\\reports\\holdout_02_two_flank_engine_evaluation_v2\\summary.md",
+      "size_bytes": 3555,
+      "sha256": "C2DC2C6162EA2BC290B635949E555E222026A460F39FE875021156E03ADD7F7D"
+    }
+  }
+}
